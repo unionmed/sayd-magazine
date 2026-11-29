@@ -1,21 +1,21 @@
 {
   "memory_after_door": "science",
   "featured": [
+    "لبنان-رسوم-رخص-الصيد-والطابع-2026",
     "العين-الصيد-والفروسية-2026",
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
-    "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
-    "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026"
+    "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026"
   ],
   "latest": [
     "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
+    "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
     "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
     "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
     "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
     "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs",
     "رادار-صيد-العربي-تشرين-الأول-2026",
-    "مونديال-الرماية-قطر-2026",
-    "ناتالي-دينولف-ثقة-العقاب-وذكاء-الجوارح"
+    "مونديال-الرماية-قطر-2026"
   ],
   "omit_from_home": [
     "صيد-تعود-بحلة-جديدة-ورؤية-اوسع",
@@ -610,12 +610,13 @@
       "from-the-poem-to-the-maqnas"
     ],
     "مقابلات": [
+      "ناتالي-دينولف-ثقة-العقاب-وذكاء-الجوارح",
       "شيرين-بو-رفول-مكافحة-الصيد-الجائر",
       "ألكسندرا-cabs-الصيد-غير-القانوني",
-      "الصيادة-ريتا-حبيب-الشعار-مقتنعة-بهواي",
-      "الصيادة-اللبنانية-سارة-عقيقي-الصيد-هو"
+      "الصيادة-ريتا-حبيب-الشعار-مقتنعة-بهواي"
     ],
     "Interviews": [
+      "nathalie-denolf-eagle-trust-raptor-intelligence",
       "shireen-bou-rafoul-anti-poaching-interview",
       "alexandra-cabs-illegal-hunting-interview"
     ]
@@ -660,22 +661,22 @@
   ],
   "taxonomy_note": "قوانين is for legislative hunting-law texts only. Season open/close executive decisions stay under صيد. Do not recategorize season stories into قوانين. While the قوانين landing has no post-2022 texts, it stays out of nav, the footer category cloud, and the sitemap. The door returns when those texts exist.",
   "ia_slots": {
-    "main": "العين-الصيد-والفروسية-2026",
+    "main": "لبنان-رسوم-رخص-الصيد-والطابع-2026",
     "important": [
+      "العين-الصيد-والفروسية-2026",
       "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
       "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
-      "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
-      "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026"
+      "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026"
     ],
     "latest": [
       "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
+      "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
       "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
       "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
       "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
       "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs",
       "رادار-صيد-العربي-تشرين-الأول-2026",
-      "مونديال-الرماية-قطر-2026",
-      "ناتالي-دينولف-ثقة-العقاب-وذكاء-الجوارح"
+      "مونديال-الرماية-قطر-2026"
     ]
   },
   "ia_door_sections": [
@@ -695,10 +696,10 @@
     {
       "door": "interviews",
       "slugs": [
+        "ناتالي-دينولف-ثقة-العقاب-وذكاء-الجوارح",
         "شيرين-بو-رفول-مكافحة-الصيد-الجائر",
         "ألكسندرا-cabs-الصيد-غير-القانوني",
-        "الصيادة-ريتا-حبيب-الشعار-مقتنعة-بهواي",
-        "الصيادة-اللبنانية-سارة-عقيقي-الصيد-هو"
+        "الصيادة-ريتا-حبيب-الشعار-مقتنعة-بهواي"
       ]
     },
     {
@@ -1049,7 +1050,8 @@
     "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026": "wildlife",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026": "equestrian",
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور": "hunting",
-    "العين-الصيد-والفروسية-2026": "hunting"
+    "العين-الصيد-والفروسية-2026": "hunting",
+    "لبنان-رسوم-رخص-الصيد-والطابع-2026": "hunting"
   },
   "demotion": "Approved trafficking main lead. Former main retained beneath main alongside Riyadh, Adonis and European warning, ordered by original publication date; displaced Malwah moved into eight Updates.",
   "approved_home_repeats": [],
@@ -1068,6 +1070,7 @@
     "tv_selections": 3
   },
   "ticker_slugs": [
+    "لبنان-رسوم-رخص-الصيد-والطابع-2026",
     "العين-الصيد-والفروسية-2026",
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
@@ -1076,8 +1079,7 @@
     "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
     "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
     "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
-    "بروكسل-مؤتمر-مكافحة-تهريب-الأسلحة-الصيد-الرماية-2026",
-    "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026"
+    "بروكسل-مؤتمر-مكافحة-تهريب-الأسلحة-الصيد-الرماية-2026"
   ],
   "card_image_overrides": {
     "الصمت-الذي-يتكلمه-الخيل": {
@@ -3269,11 +3271,28 @@
         "en": "A wide view of the Emirates Falconers’ Club pavilion at the 2026 Al Ain Hunting and Equestrian Exhibition.",
         "fr": "Vue d’ensemble du pavillon de l’Emirates Falconers’ Club au Salon de la chasse et de l’équitation d’Al Ain 2026."
       }
+    },
+    "لبنان-رسوم-رخص-الصيد-والطابع-2026": {
+      "image": "media/publications/lebanon-hunting-fees-20261129/hunting-cover.jpg",
+      "position": "50% 50%",
+      "alt": {
+        "ar": "صياد يوجّه بندقية صيد نحو السماء في مشهد ميداني؛ صورة تعبيرية.",
+        "en": "A hunter aims a shotgun skyward in an outdoor scene; illustrative photograph.",
+        "fr": "Un chasseur pointe un fusil vers le ciel en plein air ; photographie d’illustration."
+      }
     }
   },
   "tv_channel_config": "content/tv-channel.json",
   "video_cards": {},
   "ticker_entries": [
+    {
+      "slug": "لبنان-رسوم-رخص-الصيد-والطابع-2026",
+      "titles": {
+        "ar": "لبنان يرفع رسم رخصة صيد الطيور إلى 6 ملايين ليرة والحيوانات الموبرة إلى 9 ملايين، ويحدّد قيمة طابع الصيد بثلاثة ملايين.",
+        "en": "Lebanon raises bird-hunting licence fees to LBP 6 million and fur-bearing game fees to LBP 9 million; the hunting stamp is set at LBP 3 million.",
+        "fr": "Le Liban relève le permis de chasse à 6 millions de livres pour les oiseaux et à 9 millions pour le gibier à poil ; le timbre passe à 3 millions."
+      }
+    },
     {
       "slug": "العين-الصيد-والفروسية-2026",
       "titles": {
@@ -3344,14 +3363,6 @@
         "ar": "بروكسل: مؤتمر يناقش مكافحة تهريب الأسلحة وأثر القواعد المقترحة في الصيد والرماية.",
         "en": "Brussels conference to examine firearms trafficking rules and their impact on hunting and sport shooting.",
         "fr": "Bruxelles : une conférence examine les règles contre le trafic d’armes et leurs effets sur la chasse et le tir sportif."
-      }
-    },
-    {
-      "slug": "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
-      "titles": {
-        "ar": "سوريا تتسلّم جوارح جوسية المضبوطة للرعاية والتأهيل تمهيدًا لإطلاق المؤهل منها.",
-        "en": "Syria takes in raptors seized at Jousiyeh for care and rehabilitation ahead of possible release.",
-        "fr": "Syrie : les rapaces saisis à Jousiyeh pris en charge pour soins et réhabilitation en vue d’une éventuelle remise en liberté."
       }
     }
   ],

@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "لبنان-رسوم-رخص-الصيد-والطابع-2026",
+      "titles": {
+        "ar": "لبنان يرفع رسم رخصة صيد الطيور إلى 6 ملايين ليرة والحيوانات الموبرة إلى 9 ملايين، ويحدّد قيمة طابع الصيد بثلاثة ملايين.",
+        "en": "Lebanon raises bird-hunting licence fees to LBP 6 million and fur-bearing game fees to LBP 9 million; the hunting stamp is set at LBP 3 million.",
+        "fr": "Le Liban relève le permis de chasse à 6 millions de livres pour les oiseaux et à 9 millions pour le gibier à poil ; le timbre passe à 3 millions."
+      },
+      "title": "لبنان يرفع رسم رخصة صيد الطيور إلى 6 ملايين ليرة والحيوانات الموبرة إلى 9 ملايين، ويحدّد قيمة طابع الصيد بثلاثة ملايين."
+    },
+    {
       "slug": "العين-الصيد-والفروسية-2026",
       "titles": {
         "ar": "العين تجمع عشّاق الصيد والفروسية: 1,020 عارضًا وعلامة تجارية من 50 دولة وتجارب للصقارة وحياة البر.",
@@ -81,15 +90,6 @@
         "fr": "Bruxelles : une conférence examine les règles contre le trafic d’armes et leurs effets sur la chasse et le tir sportif."
       },
       "title": "بروكسل: مؤتمر يناقش مكافحة تهريب الأسلحة وأثر القواعد المقترحة في الصيد والرماية."
-    },
-    {
-      "slug": "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
-      "titles": {
-        "ar": "سوريا تتسلّم جوارح جوسية المضبوطة للرعاية والتأهيل تمهيدًا لإطلاق المؤهل منها.",
-        "en": "Syria takes in raptors seized at Jousiyeh for care and rehabilitation ahead of possible release.",
-        "fr": "Syrie : les rapaces saisis à Jousiyeh pris en charge pour soins et réhabilitation en vue d’une éventuelle remise en liberté."
-      },
-      "title": "سوريا تتسلّم جوارح جوسية المضبوطة للرعاية والتأهيل تمهيدًا لإطلاق المؤهل منها."
     }
   ]
 }
