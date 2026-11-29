@@ -1,0 +1,248 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "lebanon-hunting-fees-20261129",
+  "expected_base": "bdd85353a89278704fda21452bb0078764cae851",
+  "approval_reference": "private:nayef-lebanon-fees-publication-20261129; explicit approval to publish as homepage lead with ticker and two separate Facebook posts, fees and Lebanese Army raids; latest exact cover attachment selected with instruction to use it. Arabic draft approved, aligned English/French prepared in Library libfile_7cc6f57f4db48191bc196f88d7fdd41c version 2.",
+  "bank_search_reference": "Sayd photo bank searched first: Hunting folder had UAE images only; Social & Screenshots folder linked by Nayef was empty. Archival alternatives were displayed and rejected, including due to visible text. Nayef then supplied and selected the exact cover image. Army press photos retained in the monitoring bank; no other image or inferred location used.",
+  "photos": [
+    {
+      "id": "hunting-cover",
+      "path": "docs/media/publications/lebanon-hunting-fees-20261129/hunting-cover.jpg",
+      "sha256": "bf2d8c313c48130d66fc385b5ef36496751047da0cf44e00176516967e718d82",
+      "source_sha256": "bf2d8c313c48130d66fc385b5ef36496751047da0cf44e00176516967e718d82",
+      "source_reference": "User attachment 1000570214.jpg, Library libfile_4e78ccabaa7081918d8e197152e3c81a; explicit instruction to use this image on 29 November 2026. Original bytes preserved; used as an illustration without location, date or licence claims.",
+      "rights": {
+        "status": "user_selected_source_unresolved",
+        "statement": "User supplied and explicitly selected this exact photograph for the homepage lead and approved fees Facebook post on 29 November 2026. External copyright and photographic authenticity have not been independently verified. No licence, ownership, exact location, date or legal status of the depicted hunt is asserted.",
+        "evidence_reference": "private:nayef-hunting-photo-selection-20261129-1000570214",
+        "user_supplied": true,
+        "external_rights_verified": false,
+        "authenticity_verified": false,
+        "editorial_authorization_reference": "private:nayef-hunting-photo-selection-20261129-1000570214"
+      },
+      "alt": {
+        "ar": "صياد يوجّه بندقية صيد نحو السماء في مشهد ميداني؛ صورة تعبيرية.",
+        "en": "A hunter aims a shotgun skyward in an outdoor scene; illustrative photograph.",
+        "fr": "Un chasseur pointe un fusil vers le ciel en plein air ; photographie d’illustration."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "army-cartridges",
+      "path": "docs/media/publications/lebanon-hunting-fees-20261129/army-cartridges.jpg",
+      "sha256": "bcff979c675b564fdb5adefe1b92146b31f8d4cb0dd8ba85fb3db1c1ff5fe345",
+      "source_sha256": "bcff979c675b564fdb5adefe1b92146b31f8d4cb0dd8ba85fb3db1c1ff5fe345",
+      "source_reference": "Official Lebanese Army raids press-photo bank, LB-ARMY-HUNT-AMMO-20261128-2.jpg. Previously reviewed and selected by Nayef for the Army paragraph and standalone Army Facebook post. The original linked ZIP is currently unavailable; no fresh byte match against the ZIP is claimed.",
+      "rights": {
+        "status": "permission",
+        "statement": "Official Lebanese Army press photographs distributed with the public raids statement, used solely to report that statement with attribution to the Lebanese Army Directorate of Orientation. No open licence or separate commercial reuse is asserted.",
+        "evidence_reference": "Official Lebanese Army statement of 28 November 2026 and its press-photo link, with copies retained in the monitoring photo bank. libfile_766b1d45e3a88191830412b1c7155347"
+      },
+      "alt": {
+        "ar": "رفوف تحوي عبوات خرطوش في صورة نشرها الجيش اللبناني مع بيان المداهمات في 28 نوفمبر 2026.",
+        "en": "Shelves of cartridge boxes in a photograph released by the Lebanese Army with its 28 November 2026 raids statement.",
+        "fr": "Des étagères de boîtes de cartouches sur une photo diffusée par l’armée libanaise avec son communiqué du 28 novembre 2026."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      },
+      "source_url": "https://lebanesearmy.gov.lb/ar/content/الجيش-يختم-بالشمع-الأحمر-أماكن-تصنيع-خرطوش-الصيد-غير-المطابق-للمواصفات-القانونية-وبيعه-في"
+    },
+    {
+      "id": "army-boxes",
+      "path": "docs/media/publications/lebanon-hunting-fees-20261129/army-boxes.jpg",
+      "sha256": "5981acf39c7e88a3839d7ddb3430dc659519c3a1530a58869d12826aff8b7782",
+      "source_sha256": "5981acf39c7e88a3839d7ddb3430dc659519c3a1530a58869d12826aff8b7782",
+      "source_reference": "Official Lebanese Army raids press-photo bank, LB-ARMY-HUNT-AMMO-20261128-1.jpg. Previously reviewed and selected by Nayef for the Army paragraph and standalone Army Facebook post. The original linked ZIP is currently unavailable; no fresh byte match against the ZIP is claimed.",
+      "rights": {
+        "status": "permission",
+        "statement": "Official Lebanese Army press photographs distributed with the public raids statement, used solely to report that statement with attribution to the Lebanese Army Directorate of Orientation. No open licence or separate commercial reuse is asserted.",
+        "evidence_reference": "Official Lebanese Army statement of 28 November 2026 and its press-photo link, with copies retained in the monitoring photo bank. libfile_27576b804d348191a43949c8f3cff11e"
+      },
+      "alt": {
+        "ar": "عبوات خرطوش مكدسة في أحد المواقع التي شملها بيان الجيش اللبناني عن المداهمات.",
+        "en": "Stacks of cartridge boxes at a site covered by the Lebanese Army’s statement on the raids.",
+        "fr": "Des boîtes de cartouches empilées sur un site visé par le communiqué de l’armée libanaise sur les perquisitions."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      },
+      "source_url": "https://lebanesearmy.gov.lb/ar/content/الجيش-يختم-بالشمع-الأحمر-أماكن-تصنيع-خرطوش-الصيد-غير-المطابق-للمواصفات-القانونية-وبيعه-في"
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "لبنان-رسوم-رخص-الصيد-والطابع-2026",
+        "en": "lebanon-hunting-licence-fees-stamp-2026",
+        "fr": "liban-droits-permis-chasse-timbre-2026"
+      },
+      "published": "2026-11-29",
+      "author": {
+        "ar": "صيد",
+        "en": "Sayd",
+        "fr": "Sayd"
+      },
+      "primary_door": "hunting",
+      "archives": [
+        "hunting"
+      ],
+      "kind": "article",
+      "photos": [
+        "hunting-cover",
+        "army-cartridges",
+        "army-boxes"
+      ],
+      "photo_placements": [
+        {
+          "photo_id": "army-cartridges",
+          "after_section": 1
+        },
+        {
+          "photo_id": "army-boxes",
+          "after_section": 1
+        }
+      ],
+      "translations": {
+        "ar": {
+          "title": "لبنان يرفع رسوم رخص الصيد: 6 ملايين للطيور و9 ملايين للحيوانات الموبرة",
+          "subtitle": "طابع الصيد البري بثلاثة ملايين ليرة، والجيش اللبناني يختم بالشمع الأحمر مواقع لتصنيع خرطوش مخالف وبيعه في جديتا وشتورة وبرج البراجنة.",
+          "meta_description": "طابع الصيد البري بثلاثة ملايين ليرة، والجيش اللبناني يختم بالشمع الأحمر مواقع لتصنيع خرطوش مخالف وبيعه في جديتا وشتورة وبرج البراجنة.",
+          "sections": [
+            {
+              "paragraphs": [
+                "رفعت وزارة المالية رسم رخصة الصيد البري السنوية إلى ستة ملايين ليرة لبنانية لصيد الطيور، وتسعة ملايين ليرة لصيد الحيوانات الموبرة المسموح صيدها خلال موسم واحد، وحدّدت قيمة «طابع الصيد البري» بثلاثة ملايين ليرة.",
+                "وجاء التعديل بموجب القرارين رقم 907/1 و908/1، الصادرين عن وزير المالية ياسين جابر بتاريخ 28 تشرين الأول 2026، بناءً على اقتراح وزير البيئة بصفته وزير الوصاية على المجلس الأعلى للصيد البري. ونُشر القراران في العدد 48 من الجريدة الرسمية بتاريخ 5 تشرين الثاني 2026.",
+                "وحدّد القرار 907/1 رسم الرخصة السنوية وفق نوع الطرائد، ونصّ على العمل به اعتبارًا من تاريخ نشره. أما القرار 908/1 فعدّل قيمة الطابع الخاص بالصيد البري وإصداره إلى ثلاثة ملايين ليرة، وفق التصميم الذي توافق عليه وزارة المالية.",
+                "وبحسب المادة 21 من قانون نظام الصيد البري في لبنان، يُستوفى رسم رخصة الصيد بموجب هذا الطابع الخاص. وتبقى الرخصة شخصية وسنوية، وتصدر عن وزارة البيئة بعد استيفاء الشروط القانونية."
+              ]
+            },
+            {
+              "heading": "مداهمات لخرطوش صيد مخالف",
+              "paragraphs": [
+                "ومن جهة أخرى، أعلنت قيادة الجيش اللبناني – مديرية التوجيه، في بيان بتاريخ 28 تشرين الثاني 2026، أن وحدات من الجيش اللبناني دهمت معملًا لتصنيع خرطوش الصيد في جديتا، ومخزنًا تابعًا له في شتورة بقضاء زحلة، ومحلًّا في برج البراجنة.",
+                "وأوضح الجيش اللبناني أن المداهمات أسفرت عن ضبط كمية كبيرة من خرطوش الصيد غير المطابق للمواصفات القانونية وختم المواقع بالشمع الأحمر، بعد عمليات رصد ومتابعة لأماكن تصنيع خرطوش وصفه بأنه شديد الخطورة. وأضاف أن المتابعة مستمرة لتوقيف المتورطين."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "القرار 907/1، الجريدة الرسمية، العدد 48، 5 نوفمبر 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "القرار 908/1، الجريدة الرسمية، العدد 48، 5 نوفمبر 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "وزارة البيئة: قانون نظام الصيد البري رقم 580/2004",
+              "url": "https://www.moe.gov.lb/الوزارة/القوانين-والانظمة/القوانين/قانون-رقم-580-نظام-الصيد-البري-في-لبنان.aspx"
+            },
+            {
+              "label": "قيادة الجيش اللبناني – مديرية التوجيه، بيان 28 نوفمبر 2026",
+              "url": "https://lebanesearmy.gov.lb/ar/content/الجيش-يختم-بالشمع-الأحمر-أماكن-تصنيع-خرطوش-الصيد-غير-المطابق-للمواصفات-القانونية-وبيعه-في"
+            }
+          ],
+          "photo_credit": "الصورة الرئيسية مقدّمة إلى «صيد». صور المداهمات: الجيش اللبناني – مديرية التوجيه.",
+          "ticker_title": "لبنان يرفع رسم رخصة صيد الطيور إلى 6 ملايين ليرة والحيوانات الموبرة إلى 9 ملايين، ويحدّد قيمة طابع الصيد بثلاثة ملايين."
+        },
+        "en": {
+          "title": "Lebanon raises annual hunting licence fees to LBP 6 million for birds and LBP 9 million for fur-bearing game",
+          "subtitle": "The hunting stamp is set at LBP 3 million; the Lebanese Army seals sites linked to non-compliant hunting cartridges in Jdita, Chtaura and Bourj el-Barajneh.",
+          "meta_description": "The hunting stamp is set at LBP 3 million; the Lebanese Army seals sites linked to non-compliant hunting cartridges in Jdita, Chtaura and Bourj el-Barajneh.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Lebanon’s Ministry of Finance has raised the annual hunting licence fee to LBP 6 million for birds and LBP 9 million for fur-bearing game legally permitted to be hunted during one season. The face value of the special hunting stamp has been set at LBP 3 million.",
+                "Finance Minister Yassine Jaber issued Decisions 907/1 and 908/1 on 28 October 2026, following a proposal by the environment minister, who oversees the Higher Council for Hunting. Both decisions were published in Official Gazette issue 48 on 5 November 2026.",
+                "Decision 907/1 sets the annual licence fee according to the type of game and took effect upon publication. Decision 908/1 changes the value and issuance of the special hunting stamp to LBP 3 million, using a design approved by the Ministry of Finance.",
+                "Under Article 21 of Lebanon’s hunting law, the licence fee is collected through this special stamp. The licence remains personal and annual and is issued by the Ministry of Environment after the legal requirements are met."
+              ]
+            },
+            {
+              "heading": "Lebanese Army raids over non-compliant hunting cartridges",
+              "paragraphs": [
+                "Separately, the Lebanese Army’s Directorate of Orientation announced on 28 November 2026 that army units had raided a hunting-cartridge factory in Jdita, an associated warehouse in Chtaura in Zahle district, and a shop in Bourj el-Barajneh.",
+                "The army said it seized a large quantity of hunting cartridges that did not comply with legal specifications and sealed the sites with red wax. The raids followed surveillance of sites manufacturing cartridges the Lebanese Army described as highly dangerous. Efforts to arrest those involved were continuing."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Decision 907/1, Official Gazette issue 48, 5 November 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "Decision 908/1, Official Gazette issue 48, 5 November 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "Ministry of Environment: Hunting Law 580/2004",
+              "url": "https://www.moe.gov.lb/الوزارة/القوانين-والانظمة/القوانين/قانون-رقم-580-نظام-الصيد-البري-في-لبنان.aspx"
+            },
+            {
+              "label": "Lebanese Army – Directorate of Orientation, 28 November 2026 statement",
+              "url": "https://lebanesearmy.gov.lb/ar/content/الجيش-يختم-بالشمع-الأحمر-أماكن-تصنيع-خرطوش-الصيد-غير-المطابق-للمواصفات-القانونية-وبيعه-في"
+            }
+          ],
+          "photo_credit": "Cover photograph supplied to Sayd. Raid photographs: Lebanese Army – Directorate of Orientation.",
+          "ticker_title": "Lebanon raises bird-hunting licence fees to LBP 6 million and fur-bearing game fees to LBP 9 million; the hunting stamp is set at LBP 3 million."
+        },
+        "fr": {
+          "title": "Le Liban relève les droits du permis de chasse à 6 millions de livres pour les oiseaux et à 9 millions pour le gibier à poil",
+          "subtitle": "Le timbre de chasse est fixé à 3 millions de livres ; l’armée libanaise met sous scellés des sites liés à des cartouches non conformes à Jdita, Chtaura et Bourj el-Barajneh.",
+          "meta_description": "Le timbre de chasse est fixé à 3 millions de livres ; l’armée libanaise met sous scellés des sites liés à des cartouches non conformes à Jdita, Chtaura et Bourj el-Barajneh.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Le ministère libanais des Finances a relevé le droit annuel du permis de chasse à 6 millions de livres libanaises pour les oiseaux et à 9 millions pour le gibier à poil dont la chasse est autorisée pendant une saison. La valeur faciale du timbre spécial de chasse est fixée à 3 millions de livres.",
+                "Le ministre des Finances, Yassine Jaber, a signé les décisions 907/1 et 908/1 le 28 octobre 2026, sur proposition du ministre de l’Environnement en sa qualité de ministre de tutelle du Conseil supérieur de la chasse. Les deux décisions ont été publiées au Journal officiel, numéro 48, le 5 novembre 2026.",
+                "La décision 907/1 fixe le droit annuel selon le type de gibier et entre en vigueur à sa publication. La décision 908/1 porte à 3 millions de livres la valeur et l’émission du timbre spécial de chasse, selon un modèle approuvé par le ministère des Finances.",
+                "L’article 21 de la loi libanaise sur la chasse prévoit que le droit du permis est perçu au moyen de ce timbre spécial. Le permis reste personnel et annuel ; il est délivré par le ministère de l’Environnement après satisfaction des conditions légales."
+              ]
+            },
+            {
+              "heading": "Des perquisitions visant des cartouches de chasse non conformes",
+              "paragraphs": [
+                "Par ailleurs, la direction de l’Orientation de l’armée libanaise a annoncé le 28 novembre 2026 que des unités avaient perquisitionné une usine de cartouches de chasse à Jdita, un entrepôt associé à Chtaura, dans le district de Zahlé, et un magasin à Bourj el-Barajneh.",
+                "L’armée libanaise indique avoir saisi une importante quantité de cartouches non conformes aux spécifications légales et placé les sites sous scellés. Les opérations ont suivi une surveillance de lieux fabriquant des cartouches qu’elle qualifie de très dangereuses. Les recherches se poursuivent pour arrêter les personnes impliquées."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Décision 907/1, Journal officiel no 48, 5 novembre 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "Décision 908/1, Journal officiel no 48, 5 novembre 2026",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "Ministère de l’Environnement : loi sur la chasse 580/2004",
+              "url": "https://www.moe.gov.lb/الوزارة/القوانين-والانظمة/القوانين/قانون-رقم-580-نظام-الصيد-البري-في-لبنان.aspx"
+            },
+            {
+              "label": "Armée libanaise – direction de l’Orientation, communiqué du 28 novembre 2026",
+              "url": "https://lebanesearmy.gov.lb/ar/content/الجيش-يختم-بالشمع-الأحمر-أماكن-تصنيع-خرطوش-الصيد-غير-المطابق-للمواصفات-القانونية-وبيعه-في"
+            }
+          ],
+          "photo_credit": "Photographie de couverture fournie à Sayd. Photos des perquisitions : armée libanaise – direction de l’Orientation.",
+          "ticker_title": "Le Liban relève le permis de chasse à 6 millions de livres pour les oiseaux et à 9 millions pour le gibier à poil ; le timbre passe à 3 millions."
+        }
+      },
+      "distribution": {
+        "placement": "lead",
+        "ticker": true
+      }
+    }
+  ]
+}
