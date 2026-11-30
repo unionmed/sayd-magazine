@@ -301,6 +301,30 @@ class HoneyScienceRotationTests(unittest.TestCase):
             self.config_path.write_text(json.dumps(self.config))
             with self.assertRaises(AssertionError): self.honey.honey_browser_rotation('ar', self.proof)
 
+    def test_verified_overflow_keeps_four_cards_without_pinning_history(self):
+        self.config['ia_door_sections'][0]['slugs'] = ['new', 'second', 'third', 'fourth']
+        self.config_path.write_text(json.dumps(self.config))
+        for lang in ('ar', 'en', 'fr'):
+            rel = 'docs/' + ('' if lang == 'ar' else lang + '/') + 'index.html'
+            self.pages[rel] = self.pages[rel].replace(self.article['slugs'][lang], 'second')
+            (self.root / rel).write_text(self.pages[rel])
+        for lang in ('ar', 'en', 'fr'):
+            cards, index = self.honey.honey_browser_rotation(lang, self.proof)
+            self.assertIsNone(index)
+            self.assertEqual(len(cards), 4)
+            self.assertEqual(cards[1]['title'], 'second')
+        # Overflow still requires the independently verified config and page.
+        with self.assertRaises(AssertionError): self.honey.honey_browser_rotation('ar')
+        (self.root / 'docs/index.html').write_text(self.pages['docs/index.html'] + 'changed')
+        with self.assertRaises(AssertionError): self.honey.honey_browser_rotation('ar', self.proof)
+
+    def test_overflow_cannot_hide_a_rendered_historical_card(self):
+        self.config['ia_door_sections'][0]['slugs'] = ['new', 'second', 'third', 'fourth']
+        self.config_path.write_text(json.dumps(self.config))
+        # Matching proof bytes do not excuse a card/config identity mismatch.
+        with self.assertRaisesRegex(AssertionError, 'card/config mismatch'):
+            self.honey.honey_browser_rotation('ar', self.proof)
+
     def test_rendered_order_image_and_duplicate_mutations_rejected(self):
         rel = 'docs/index.html'; original = self.pages[rel]
         first_start = original.index('<article>'); first_end = original.index('</article>') + len('</article>')
