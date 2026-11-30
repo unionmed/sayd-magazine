@@ -482,7 +482,8 @@
     "الغطاس-أحمر-الرقبة",
     "الغطاس-المقرن",
     "السلوقي-العربي-في-محاكاة-الصيد-2026",
-    "الصقارة-والسلوقي-جناح-نادي-صقاري-الإمارات-2026"
+    "الصقارة-والسلوقي-جناح-نادي-صقاري-الإمارات-2026",
+    "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة"
   ],
   "omit_from_ticker_and_latest": [
     "البجع-الأبيض-الكبير-great-white-pelican-بعدسة-نايف-ك",
@@ -723,10 +724,10 @@
     {
       "door": "science",
       "slugs": [
+        "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة",
         "بحيرة-المندفن-الصيد-الجزيرة-العربية-الخضراء",
         "فرصة-للتعافي-أنواع-قاربت-الانقراض",
-        "طيور-تتعطر-بالنمل",
-        "حوام-العسل-هجرة-بولندا-3750-كيلومترا"
+        "طيور-تتعطر-بالنمل"
       ]
     },
     {
@@ -1051,7 +1052,8 @@
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026": "equestrian",
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور": "hunting",
     "العين-الصيد-والفروسية-2026": "hunting",
-    "لبنان-رسوم-رخص-الصيد-والطابع-2026": "hunting"
+    "لبنان-رسوم-رخص-الصيد-والطابع-2026": "hunting",
+    "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة": "science"
   },
   "demotion": "Approved trafficking main lead. Former main retained beneath main alongside Riyadh, Adonis and European warning, ordered by original publication date; displaced Malwah moved into eight Updates.",
   "approved_home_repeats": [],
@@ -3279,6 +3281,15 @@
         "ar": "صياد يوجّه بندقية صيد نحو السماء في مشهد ميداني؛ صورة تعبيرية.",
         "en": "A hunter aims a shotgun skyward in an outdoor scene; illustrative photograph.",
         "fr": "Un chasseur pointe un fusil vers le ciel en plein air ; photographie d’illustration."
+      }
+    },
+    "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة": {
+      "image": "media/publications/electric-animals-20261130/electric-eel.jpg",
+      "position": "50% 50%",
+      "alt": {
+        "ar": "أنقليس كهربائي يسبح مواجهًا الكاميرا في حوض أكواريوم غدينيا في بولندا.",
+        "en": "An electric eel faces the camera in an aquarium tank at Gdynia Oceanarium, Poland.",
+        "fr": "Un gymnote électrique fait face à l’appareil dans un bassin de l’aquarium de Gdynia, en Pologne."
       }
     }
   },
