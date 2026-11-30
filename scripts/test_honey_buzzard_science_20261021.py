@@ -237,7 +237,7 @@ def test_rendered_negative_guards(base, old, current):
 
 
 def honey_browser_rotation(lang, proof=None):
-    """Allow a retained historical card to move only in an exact verified tree."""
+    """Follow exact verified Science slots; historical articles remain tested."""
     from urllib.parse import urljoin, urlsplit
     config = json.loads((ROOT / 'content/homepage.json').read_text())
     slugs = next(d['slugs'] for d in config['ia_door_sections'] if d['door'] == 'science')
@@ -248,7 +248,7 @@ def honey_browser_rotation(lang, proof=None):
     # kind permits no changed config or homepage: exact equality below remains
     # mandatory, including for a verified desk-restoration proof.
     assert getattr(proof, 'kind', None) in {'compiled-publication', 'baseline-publication', 'verified-editorial-revision', 'verified-desk-restoration'}, 'Unsupported Science rotation proof'
-    assert len(slugs) == 4 and slugs.count(AR) == 1, 'Historical Science card must remain present'
+    assert len(slugs) == len(set(slugs)) == 4, 'Four distinct Science cards required'
     prefix = '' if lang == 'ar' else lang + '/'
     rel = 'docs/' + prefix + 'index.html'
     expected = proof.read(rel)
@@ -269,9 +269,11 @@ def honey_browser_rotation(lang, proof=None):
                        'image': unquote(urlsplit(urljoin(origin, images[0].get('src'))).path),
                        'alt': images[0].get('alt')})
     historical = '/' + prefix + 'posts/' + package()['slugs'][lang] + '/index.html'
-    assert [card['href'] for card in result].count(historical) == 1
-    assert result[slugs.index(AR)]['href'] == historical
-    return result, slugs.index(AR)
+    historical_index = slugs.index(AR) if AR in slugs else None
+    assert [card['href'] for card in result].count(historical) == int(historical_index is not None), 'Historical card/config mismatch'
+    if historical_index is not None:
+        assert result[historical_index]['href'] == historical
+    return result, historical_index
 
 
 def test_honey_browser(context, origin, output, proof=None):
@@ -303,18 +305,24 @@ def test_honey_browser(context, origin, output, proof=None):
                         assert unquote(urlsplit(urljoin(page.url, card.locator('h3 a').get_attribute('href'))).path) == expected['href']
                         assert unquote(urlsplit(urljoin(page.url, card.locator('img').get_attribute('src'))).path) == expected['image']
                         expect(card.locator('img')).to_have_attribute('alt', expected['alt'])
-                    first = cards.nth(historical_index)
+                    first = cards.nth(historical_index) if historical_index is not None else None
                 else:
                     first = cards.first
-                expect(first.locator('h3 a')).to_have_text(a['translations'][lang]['title'])
-                href = first.locator('h3 a').get_attribute('href')
-                assert unquote(urlsplit(urljoin(page.url, href)).path) == route
-                first.locator('img').scroll_into_view_if_needed()
-                first.locator('img').evaluate('(img) => img.decode()')
-                assert first.locator('img').evaluate('(img) => img.complete && img.naturalWidth > 0')
+                for image in cards.locator('img').all():
+                    image.scroll_into_view_if_needed()
+                    image.evaluate('(img) => img.decode()')
+                    assert image.evaluate('(img) => img.complete && img.naturalWidth > 0')
                 section.screenshot(path=str(output / f'honey-science-{lang}-{width}.png'))
-                first.locator('h3 a').click()
-                page.wait_for_url(lambda url: unquote(urlsplit(url).path) == route)
+                if first is not None:
+                    expect(first.locator('h3 a')).to_have_text(a['translations'][lang]['title'])
+                    href = first.locator('h3 a').get_attribute('href')
+                    assert unquote(urlsplit(urljoin(page.url, href)).path) == route
+                    first.locator('h3 a').click()
+                    page.wait_for_url(lambda url: unquote(urlsplit(url).path) == route)
+                else:
+                    # Overflow removes a homepage slot, never the historical
+                    # article or its unchanged three-photo browser checks below.
+                    page.goto(origin + route, wait_until='networkidle')
                 expect(page.locator('h1')).to_have_text(a['translations'][lang]['title'])
                 expect(page.locator('header.article-header a.badge')).to_have_text(LABELS[lang])
                 figures = page.locator('article.article-content > figure')
