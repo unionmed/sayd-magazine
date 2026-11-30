@@ -1,0 +1,375 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "electric-animals-20261130",
+  "expected_base": "4c5afa03695a042dfca2e4f3d69e827546116e1b",
+  "approval_reference": "private:nayef-electric-animals-publication-20261130; explicit instruction to provide a suitable image and publish the supplied complete article in Science cards. Covers image selection and trilingual publication in the Science door only; no lead, side, Updates, ticker or social approval inferred.",
+  "bank_search_reference": "Searched Sayd Library first for electric eel/electric ray/Torpedo/electric catfish and Arabic equivalents; results were unrelated and no suitable verified image was found. Repository media filename search found no relevant electric-fish photograph. Selected a genuine, openly licensed Wikimedia Commons photograph, stored locally without semantic edits. No claim that the pictured individual is E. voltai or was photographed in Lebanon.",
+  "photos": [
+    {
+      "id": "electric-eel",
+      "path": "docs/media/publications/electric-animals-20261130/electric-eel.jpg",
+      "sha256": "5980d1f3823d1a0f9d5baa819812534765b25435bcc33180da9a3cf1aac532d7",
+      "source_sha256": "5980d1f3823d1a0f9d5baa819812534765b25435bcc33180da9a3cf1aac532d7",
+      "source_reference": "Wikimedia Commons: Electrophorus electricus in Gdynia Oceanarium.jpg, Oleksandr (Alex) Zakletsky, photographed 19 December 2017 at Gdynia Oceanarium, Poland. Published bytes are the Wikimedia-served 1280 x 854 preview, downloaded unchanged from https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Electrophorus_electricus_in_Gdynia_Oceanarium.jpg/1280px-Electrophorus_electricus_in_Gdynia_Oceanarium.jpg ; source_sha256 identifies that exact provider preview, not the 6016-pixel camera original.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_in_Gdynia_Oceanarium.jpg",
+      "rights": {
+        "status": "licensed",
+        "statement": "Author Oleksandr (Alex) Zakletsky releases the photograph under Creative Commons Attribution 4.0 International. The downloaded provider preview is unchanged; author, source and licence are credited in each language, with a public licence link. This is an electric eel illustration, not evidence that the individual produced the E. voltai record voltage.",
+        "evidence_reference": "Commons source description and Licensing section read on 30 November 2026, revision oldid1227400720; author and CC BY 4.0 explicitly stated.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "alt": {
+        "ar": "أنقليس كهربائي يسبح مواجهًا الكاميرا في حوض أكواريوم غدينيا في بولندا.",
+        "en": "An electric eel faces the camera in an aquarium tank at Gdynia Oceanarium, Poland.",
+        "fr": "Un gymnote électrique fait face à l’appareil dans un bassin de l’aquarium de Gdynia, en Pologne."
+      },
+      "caption": {
+        "ar": "أنقليس كهربائي من جنس Electrophorus في أكواريوم غدينيا، بولندا.",
+        "en": "An electric eel of the genus Electrophorus at Gdynia Oceanarium, Poland.",
+        "fr": "Un gymnote électrique du genre Electrophorus à l’aquarium de Gdynia, en Pologne."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة",
+        "en": "electric-animals-natures-power-generators",
+        "fr": "animaux-electriques-generateurs-naturels"
+      },
+      "published": "2026-11-30",
+      "author": {
+        "ar": "صيد",
+        "en": "Sayd",
+        "fr": "Sayd"
+      },
+      "primary_door": "science",
+      "archives": [
+        "science"
+      ],
+      "kind": "article",
+      "photos": [
+        "electric-eel"
+      ],
+      "photo_placements": [],
+      "translations": {
+        "ar": {
+          "title": "الحيوانات الكهربائية... حين تتحوّل الطبيعة إلى محطة لتوليد الطاقة",
+          "subtitle": "كائنات تصطاد بالصعق، وترى بالكهرباء، وتتواصل من دون صوت!",
+          "meta_description": "كيف تولّد بعض الأسماك الكهرباء وتستخدمها للصيد والتواصل؟ من الأنقليس ذي تفريغ 860 فولت إلى الرعّاد الرخامي المسجّل في مياه لبنان.",
+          "sections": [
+            {
+              "paragraphs": [
+                "قبل أن يكتشف الإنسان أسرار الكهرباء ويبتكر البطاريات والمولدات الكهربائية، كانت الطبيعة قد طوّرت، منذ ملايين السنين، كائنات قادرة على إنتاج الكهرباء داخل أجسامها والتحكّم بها واستخدامها في الصيد والدفاع عن النفس والتواصل واستكشاف محيطها.",
+                "ففي البحار والأنهار، تعيش كائنات تمتلك قدرات تبدو للوهلة الأولى أقرب إلى الخيال العلمي، لكنها في الواقع من أروع مظاهر التطور البيولوجي."
+              ]
+            },
+            {
+              "heading": "كيف تولّد الحيوانات الكهرباء؟",
+              "paragraphs": [
+                "تمتلك بعض الأسماك أعضاء كهربائية تتكوّن من آلاف الخلايا المتخصصة، المعروفة باسم الخلايا الكهربائية (Electrocytes)، التي تنشأ في معظم هذه الأسماك من خلايا عضلية معدّلة، وتعمل بطريقة تشبه البطاريات الصغيرة المتصلة ببعضها.",
+                "وعندما يرسل الجهاز العصبي إشارة إلى هذه الخلايا، تتحرك الأيونات عبر أغشيتها، فتُنتج تفريغًا كهربائيًا متزامنًا يمكن أن يصل إلى مئات الفولتات خلال لحظات."
+              ]
+            },
+            {
+              "heading": "أبرز الكائنات التي تولّد الكهرباء",
+              "paragraphs": [
+                "الأنقليس الكهربائي (Electric Eel): يعيش في المياه العذبة في أميركا الجنوبية. وقد وصف العلماء عام 2019 نوعًا يُعرف باسم Electrophorus voltai، سجّلوا لدى أحد أفراده تفريغًا يصل إلى 860 فولت، وهي أعلى قيمة موثّقة لدى حيوان معروف. ويستخدم الأنقليس الكهرباء لشلّ حركة فرائسه والدفاع عن نفسه واستكشاف محيطه.",
+                "سمكة الرعّاد الكهربائي (Electric Ray): سمكة بحرية مسطّحة تمتلك عضوين كهربائيين على جانبي رأسها، ويمكن لبعض أنواعها، مثل الرعّاد الأطلسي، توليد صعقات تصل إلى 220 فولت. وتستخدم هذه القدرة لمباغتة فرائسها والدفاع عن نفسها ضد الحيوانات المفترسة.",
+                "السلّور الكهربائي (Electric Catfish): يعيش في الأنهار والمياه العذبة الأفريقية، ومنها نهر النيل. ويستطيع توليد صعقات تصل إلى نحو 350 فولت، مستخدمًا الكهرباء للصيد والحماية من المفترسات.",
+                "سمكة أنف الفيل (Elephantnose Fish): لا تحتاج هذه السمكة إلى صعقات قوية، بل تولّد مجالًا كهربائيًا ضعيفًا حول جسمها، تستخدمه لاكتشاف العوائق والفرائس والتنقّل في المياه العكرة والتواصل مع أفراد نوعها."
+              ]
+            },
+            {
+              "heading": "حيوانات ترى بالكهرباء!",
+              "paragraphs": [
+                "ليست جميع الحيوانات التي تستخدم الكهرباء قادرة على توليد صعقات، فبعضها يمتلك حاسة إضافية تُعرف علميًا باسم الاستقبال الكهربائي (Electroreception)، تتيح له استشعار المجالات الكهربائية المحيطة به.",
+                "أسماك القرش (Sharks): تمتلك مستقبلات كهربائية دقيقة تُعرف بأمبولات لورينزيني، تستطيع بواسطتها اكتشاف الإشارات الكهربائية الناتجة عن النشاط العضلي لفرائسها من مسافة قريبة، حتى عندما تكون مختبئة تحت الرمال أو في ظروف تنعدم فيها الرؤية.",
+                "خلد الماء (Platypus): يُعدّ من الثدييات التي تمتلك قدرة مذهلة على استشعار الإشارات الكهربائية بواسطة مستقبلات موجودة في منقاره، ما يساعده على العثور على الفرائس تحت الماء، حتى عندما يغلق عينيه وأذنيه أثناء الغوص."
+              ]
+            },
+            {
+              "heading": "هل توجد أسماك كهربائية في لبنان؟",
+              "paragraphs": [
+                "نعم، فالبحر الأبيض المتوسط يحتضن عدة أنواع من أسماك الرعّاد الكهربائي، من بينها الرعّاد الرخامي (Torpedo marmorata)، الذي يورد دليل اللجنة الدولية للاستكشاف العلمي للبحر المتوسط (CIESM) سجلًا لوجوده في لبنان عام 2013.",
+                "وعلى الرغم من أن هذه الأسماك لا تهاجم الإنسان عادةً، فإنها تستطيع إطلاق صعقات كهربائية دفاعية عند شعورها بالخطر.",
+                "لذلك، ينبغي للصيادين والغواصين تجنّب لمسها أو التعامل معها مباشرة. وإذا وقعت عرضًا في شباك الصيد، تُراعى سلامة الأشخاص عند إعادتها إلى البحر، مع الاستعانة بذوي الخبرة وتجنّب الملامسة المباشرة."
+              ]
+            },
+            {
+              "heading": "هل تستطيع هذه الحيوانات قتل الإنسان؟",
+              "paragraphs": [
+                "يمكن للصعقات الكهربائية القوية أن تشكّل خطرًا على الإنسان، خصوصًا داخل المياه، إذ قد تؤدي إلى تقلّص العضلات والارتباك وفقدان القدرة على السباحة، ما يزيد من خطر الغرق.",
+                "ولا تتحدد خطورة الصعقة بمقدار الجهد الكهربائي وحده، بل أيضًا بشدة التيار ومدة التعرّض له ومسار مروره في الجسم."
+              ]
+            },
+            {
+              "heading": "الطبيعة سبقت التكنولوجيا",
+              "paragraphs": [
+                "ما يحاول الإنسان تطويره اليوم من بطاريات حيوية وأجهزة استشعار وأنظمة ذكية لاستكشاف المحيط، نجد له نماذج بيولوجية مذهلة في عالم الحيوان.",
+                "فالكهرباء في الطبيعة ليست مجرّد وسيلة لإنتاج الطاقة، بل لغة للتواصل، وحاسة للاستكشاف، وسلاح للدفاع، وأداة للبقاء.",
+                "وكلّما اكتشفنا المزيد من أسرار الطبيعة، أدركنا أن حماية التنوع البيولوجي ليست حماية للكائنات الحيّة فحسب، بل حماية لمكتبة هائلة من المعرفة والابتكار، لم يقرأ الإنسان بعد سوى صفحات قليلة منها.",
+                "فكم من اختراع ينتظر الإنسان اكتشافه، فيما كانت الطبيعة قد ابتكرته منذ ملايين السنين؟"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "دراسة Nature Communications: الأنقليس الكهربائي و860 فولت، 2019",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736962/"
+            },
+            {
+              "label": "المتحف الأسترالي: كيف تولّد أسماك الرعّاد الكهرباء؟",
+              "url": "https://australian.museum/learn/animals/fishes/how-do-electric-rays-produce-electricity/"
+            },
+            {
+              "label": "متحف فلوريدا: الرعّاد الأطلسي والصعق الكهربائي",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/atlantic-torpedo/"
+            },
+            {
+              "label": "جامعة ميشيغان – Animal Diversity Web: السلّور الكهربائي",
+              "url": "https://animaldiversity.org/accounts/Malapterurus_electricus/"
+            },
+            {
+              "label": "دراسة الاستشعار الكهربائي لدى سمكة أنف الفيل",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760544/"
+            },
+            {
+              "label": "متحف فلوريدا: حواس أسماك القرش",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+            },
+            {
+              "label": "San Diego Zoo Wildlife Alliance: حواس خلد الماء",
+              "url": "https://ielc.libguides.com/sdzg/factsheets/platypus/characteristics"
+            },
+            {
+              "label": "دليل CIESM: الرعّاد الرخامي وسجل لبنان",
+              "url": "https://ciesm.org/marine/programs/skatesandrays/torpedo-marmorata/"
+            },
+            {
+              "label": "دراسة Nature: مصدر طاقة مستوحى من الأنقليس الكهربائي، 2017",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436395/"
+            },
+            {
+              "label": "ترخيص الصورة: CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "photo_credit": "الصورة: Oleksandr (Alex) Zakletsky / Wikimedia Commons، بترخيص CC BY 4.0. نسخة المعاينة من المصدر، دون تعديل في المحتوى."
+        },
+        "en": {
+          "title": "Electric animals: when nature becomes a power station",
+          "subtitle": "Creatures that hunt with shocks, sense their surroundings through electricity and communicate without sound.",
+          "meta_description": "How fish generate electricity to hunt, navigate and communicate, from the 860-volt electric eel to electric rays recorded in Lebanese waters.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Long before humans began to understand electricity and invent batteries and generators, nature had spent millions of years developing animals capable of producing electricity inside their bodies, controlling it and using it to hunt, defend themselves, communicate and explore their surroundings.",
+                "In seas and rivers, creatures possess abilities that may initially seem closer to science fiction. In reality, they are among the most remarkable outcomes of biological evolution."
+              ]
+            },
+            {
+              "heading": "How do animals generate electricity?",
+              "paragraphs": [
+                "Some fish have electric organs made up of thousands of specialised cells called electrocytes. In most of these fish, the cells develop from modified muscle cells and work rather like small batteries connected together.",
+                "When the nervous system sends a signal to these cells, ions move across their membranes, producing a synchronised electrical discharge that can reach hundreds of volts in an instant."
+              ]
+            },
+            {
+              "heading": "Some of nature’s electricity generators",
+              "paragraphs": [
+                "Electric eel: These fish live in South American fresh waters. In 2019, scientists described a species called Electrophorus voltai and recorded a discharge reaching 860 volts in one individual—the highest voltage documented in any known animal. Electric eels use electricity to immobilise prey, defend themselves and explore their surroundings.",
+                "Electric ray: These flattened marine fish have a pair of electric organs on either side of the head. Some species, such as the Atlantic torpedo, can deliver shocks reaching 220 volts. They use this ability to ambush prey and defend themselves against predators.",
+                "Electric catfish: These fish live in African rivers and fresh waters, including the Nile. They can generate shocks reaching around 350 volts, using electricity to hunt and protect themselves from predators.",
+                "Elephantnose fish: This fish does not rely on powerful shocks. Instead, it generates a weak electric field around its body to detect obstacles and prey, navigate murky water and communicate with members of its species."
+              ]
+            },
+            {
+              "heading": "Animals that “see” with electricity",
+              "paragraphs": [
+                "Not every animal that uses electricity can deliver an electric shock. Some possess an additional sense known as electroreception, which allows them to detect electrical fields around them.",
+                "Sharks: Tiny sensory organs called the ampullae of Lorenzini detect the electrical signals produced by their prey’s muscle activity at close range, even when prey are hidden beneath sand or visibility is absent.",
+                "Platypus: This mammal has an extraordinary ability to detect electrical signals through receptors in its bill. The sense helps it find prey underwater, even with its eyes and ears closed while diving."
+              ]
+            },
+            {
+              "heading": "Are there electric fish in Lebanon?",
+              "paragraphs": [
+                "Yes. The Mediterranean is home to several species of electric ray, including the marbled electric ray, Torpedo marmorata. The guide published by the Mediterranean Science Commission (CIESM) lists a record of this species in Lebanon in 2013.",
+                "Although these fish do not normally attack people, they can deliver defensive electric shocks when threatened.",
+                "Fishers and divers should therefore avoid touching or handling them directly. If a ray is caught accidentally in fishing gear, people’s safety must be considered when returning it to the sea, with help from experienced handlers and without direct contact."
+              ]
+            },
+            {
+              "heading": "Can these animals kill a person?",
+              "paragraphs": [
+                "Strong electric shocks can endanger people, particularly in water. They may cause muscle contractions, disorientation and an inability to swim, increasing the risk of drowning.",
+                "The danger of a shock depends not only on voltage, but also on current, exposure duration and the path the current takes through the body."
+              ]
+            },
+            {
+              "heading": "Nature was there before technology",
+              "paragraphs": [
+                "The living world offers remarkable biological models for the bio-batteries, sensors and intelligent systems for exploring our surroundings that humans are working to develop today.",
+                "In nature, electricity is more than a means of generating energy: it is a language for communication, a sense for exploration, a defensive weapon and a tool for survival.",
+                "The more we discover about nature, the clearer it becomes that protecting biodiversity also protects a vast library of knowledge and innovation. Humanity has read only a few of its pages.",
+                "How many inventions still await human discovery, while nature developed their foundations millions of years ago?"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Nature Communications: electric eel diversity and the 860 V record, 2019",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736962/"
+            },
+            {
+              "label": "Australian Museum: how electric rays produce electricity",
+              "url": "https://australian.museum/learn/animals/fishes/how-do-electric-rays-produce-electricity/"
+            },
+            {
+              "label": "Florida Museum: Atlantic torpedo and electric shocks",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/atlantic-torpedo/"
+            },
+            {
+              "label": "University of Michigan – Animal Diversity Web: electric catfish",
+              "url": "https://animaldiversity.org/accounts/Malapterurus_electricus/"
+            },
+            {
+              "label": "Research on the elephantnose fish’s electric sense",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760544/"
+            },
+            {
+              "label": "Florida Museum: shark senses",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+            },
+            {
+              "label": "San Diego Zoo Wildlife Alliance: platypus senses",
+              "url": "https://ielc.libguides.com/sdzg/factsheets/platypus/characteristics"
+            },
+            {
+              "label": "CIESM guide: marbled electric ray and Lebanon record",
+              "url": "https://ciesm.org/marine/programs/skatesandrays/torpedo-marmorata/"
+            },
+            {
+              "label": "Nature: an electric-eel-inspired power source, 2017",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436395/"
+            },
+            {
+              "label": "Image licence: CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "photo_credit": "Photo: Oleksandr (Alex) Zakletsky / Wikimedia Commons, CC BY 4.0. Source-provided preview; image content unchanged."
+        },
+        "fr": {
+          "title": "Animaux électriques : quand la nature devient une centrale électrique",
+          "subtitle": "Des créatures qui chassent par décharge électrique, perçoivent leur environnement grâce à l’électricité et communiquent sans bruit.",
+          "meta_description": "Comment les poissons produisent de l’électricité pour chasser, s’orienter et communiquer, du gymnote de 860 volts aux raies présentes au Liban.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Bien avant que l’être humain ne commence à comprendre l’électricité et à inventer piles et générateurs, la nature avait développé, au fil de millions d’années, des animaux capables de produire de l’électricité dans leur corps, de la contrôler et de l’utiliser pour chasser, se défendre, communiquer et explorer leur environnement.",
+                "Dans les mers et les rivières vivent des créatures dont les capacités semblent, au premier abord, relever de la science-fiction. Elles comptent pourtant parmi les manifestations les plus remarquables de l’évolution biologique."
+              ]
+            },
+            {
+              "heading": "Comment les animaux produisent-ils de l’électricité ?",
+              "paragraphs": [
+                "Certains poissons possèdent des organes électriques composés de milliers de cellules spécialisées, appelées électrocytes. Chez la plupart de ces poissons, elles proviennent de cellules musculaires modifiées et fonctionnent un peu comme de petites piles reliées entre elles.",
+                "Lorsque le système nerveux leur envoie un signal, des ions traversent leurs membranes, produisant une décharge électrique synchronisée qui peut atteindre plusieurs centaines de volts en un instant."
+              ]
+            },
+            {
+              "heading": "Quelques animaux qui produisent de l’électricité",
+              "paragraphs": [
+                "Le gymnote électrique, couramment appelé anguille électrique : il vit dans les eaux douces d’Amérique du Sud. En 2019, des scientifiques ont décrit une espèce nommée Electrophorus voltai et mesuré chez un individu une décharge atteignant 860 volts, la tension la plus élevée documentée chez un animal connu. Ces poissons utilisent l’électricité pour immobiliser leurs proies, se défendre et explorer leur environnement.",
+                "La raie électrique : ce poisson marin aplati possède deux organes électriques, de part et d’autre de la tête. Certaines espèces, comme la torpille noire, peuvent produire des décharges atteignant 220 volts. Cette capacité leur permet de surprendre leurs proies et de se défendre contre les prédateurs.",
+                "Le poisson-chat électrique : il vit dans les rivières et les eaux douces africaines, notamment dans le Nil. Il peut produire des décharges atteignant environ 350 volts, utilisant l’électricité pour chasser et se protéger des prédateurs.",
+                "Le poisson-éléphant : il n’a pas besoin de décharges puissantes. Il crée autour de son corps un faible champ électrique qui lui permet de détecter obstacles et proies, de se déplacer dans les eaux troubles et de communiquer avec ses congénères."
+              ]
+            },
+            {
+              "heading": "Des animaux qui « voient » grâce à l’électricité",
+              "paragraphs": [
+                "Tous les animaux qui utilisent l’électricité ne sont pas capables de produire des chocs électriques. Certains possèdent un sens supplémentaire, l’électroréception, qui leur permet de percevoir les champs électriques environnants.",
+                "Les requins : de minuscules organes sensoriels, les ampoules de Lorenzini, leur permettent de détecter à courte distance les signaux électriques produits par l’activité musculaire de leurs proies, même lorsque celles-ci sont cachées sous le sable ou que la visibilité est nulle.",
+                "L’ornithorynque : ce mammifère possède une remarquable capacité à percevoir les signaux électriques grâce à des récepteurs situés dans son bec. Ce sens l’aide à trouver ses proies sous l’eau, même lorsqu’il ferme les yeux et les oreilles en plongée."
+              ]
+            },
+            {
+              "heading": "Existe-t-il des poissons électriques au Liban ?",
+              "paragraphs": [
+                "Oui. La Méditerranée abrite plusieurs espèces de raies électriques, dont la torpille marbrée, Torpedo marmorata. Le guide de la Commission internationale pour l’exploration scientifique de la Méditerranée (CIESM) mentionne une observation de cette espèce au Liban en 2013.",
+                "Ces poissons n’attaquent généralement pas l’être humain, mais ils peuvent produire des décharges électriques défensives lorsqu’ils se sentent menacés.",
+                "Pêcheurs et plongeurs doivent donc éviter de les toucher ou de les manipuler directement. Si une raie est capturée accidentellement dans un engin de pêche, sa remise à l’eau doit tenir compte de la sécurité des personnes, avec l’aide de personnes expérimentées et sans contact direct."
+              ]
+            },
+            {
+              "heading": "Ces animaux peuvent-ils tuer un être humain ?",
+              "paragraphs": [
+                "Les décharges électriques puissantes peuvent présenter un danger pour l’être humain, surtout dans l’eau. Elles peuvent provoquer des contractions musculaires, une désorientation et une incapacité à nager, augmentant ainsi le risque de noyade.",
+                "La gravité d’un choc ne dépend pas seulement de la tension électrique, mais aussi de l’intensité du courant, de la durée d’exposition et du trajet du courant dans le corps."
+              ]
+            },
+            {
+              "heading": "La nature a précédé la technologie",
+              "paragraphs": [
+                "Le monde animal offre des modèles biologiques remarquables pour les piles biologiques, les capteurs et les systèmes intelligents d’exploration de notre environnement que l’être humain cherche aujourd’hui à développer.",
+                "Dans la nature, l’électricité est plus qu’un moyen de produire de l’énergie : elle est un langage de communication, un sens d’exploration, une arme de défense et un outil de survie.",
+                "Plus nous découvrons les secrets de la nature, plus nous comprenons que protéger la biodiversité, c’est aussi préserver une immense bibliothèque de connaissances et d’innovations dont l’être humain n’a encore lu que quelques pages.",
+                "Combien d’inventions attendent encore d’être découvertes par l’être humain, alors que la nature en avait développé les fondements il y a des millions d’années ?"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Nature Communications : diversité des gymnotes et record de 860 V, 2019",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736962/"
+            },
+            {
+              "label": "Australian Museum : production d’électricité chez les raies",
+              "url": "https://australian.museum/learn/animals/fishes/how-do-electric-rays-produce-electricity/"
+            },
+            {
+              "label": "Florida Museum : torpille noire et décharges électriques",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/atlantic-torpedo/"
+            },
+            {
+              "label": "Université du Michigan – Animal Diversity Web : poisson-chat électrique",
+              "url": "https://animaldiversity.org/accounts/Malapterurus_electricus/"
+            },
+            {
+              "label": "Étude du sens électrique du poisson-éléphant",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760544/"
+            },
+            {
+              "label": "Florida Museum : les sens des requins",
+              "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+            },
+            {
+              "label": "San Diego Zoo Wildlife Alliance : les sens de l’ornithorynque",
+              "url": "https://ielc.libguides.com/sdzg/factsheets/platypus/characteristics"
+            },
+            {
+              "label": "Guide CIESM : torpille marbrée et observation au Liban",
+              "url": "https://ciesm.org/marine/programs/skatesandrays/torpedo-marmorata/"
+            },
+            {
+              "label": "Nature : une source d’énergie inspirée du gymnote, 2017",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436395/"
+            },
+            {
+              "label": "Licence de la photographie : CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/"
+            }
+          ],
+          "photo_credit": "Photo : Oleksandr (Alex) Zakletsky / Wikimedia Commons, CC BY 4.0. Aperçu fourni par la source ; contenu de l’image inchangé."
+        }
+      },
+      "distribution": {
+        "placement": "door",
+        "ticker": false
+      }
+    }
+  ]
+}
