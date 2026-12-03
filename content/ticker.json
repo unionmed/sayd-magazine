@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "رادار-صيد-العربي-نوفمبر-2026",
+      "titles": {
+        "ar": "رادار صيد العربي / نوفمبر 2026 — ضبط مخالفات ومكافحة الاتجار غير القانوني واطلاق الاف الطيور.",
+        "en": "Sayd Arab Radar / November 2026 — Enforcement against violations and illegal trade, and the release of thousands of birds.",
+        "fr": "Radar arabe Sayd / Novembre 2026 — Contrôles des infractions, lutte contre le commerce illégal et remise en liberté de milliers d’oiseaux."
+      },
+      "title": "رادار صيد العربي / نوفمبر 2026 — ضبط مخالفات ومكافحة الاتجار غير القانوني واطلاق الاف الطيور."
+    },
+    {
       "slug": "لبنان-رسوم-رخص-الصيد-والطابع-2026",
       "titles": {
         "ar": "لبنان يرفع رسم رخصة صيد الطيور إلى 6 ملايين ليرة والحيوانات الموبرة إلى 9 ملايين، ويحدّد قيمة طابع الصيد بثلاثة ملايين.",
@@ -81,15 +90,6 @@
         "fr": "Interpellations, véhicules immobilisés et armes et matériel de chasse saisis dans le Koura, au Liban-Nord"
       },
       "title": "توقيف مخالفين وحجز سيارات وضبط أسلحة ومعدات صيد في الكورة- شمال لبنان"
-    },
-    {
-      "slug": "بروكسل-مؤتمر-مكافحة-تهريب-الأسلحة-الصيد-الرماية-2026",
-      "titles": {
-        "ar": "بروكسل: مؤتمر يناقش مكافحة تهريب الأسلحة وأثر القواعد المقترحة في الصيد والرماية.",
-        "en": "Brussels conference to examine firearms trafficking rules and their impact on hunting and sport shooting.",
-        "fr": "Bruxelles : une conférence examine les règles contre le trafic d’armes et leurs effets sur la chasse et le tir sportif."
-      },
-      "title": "بروكسل: مؤتمر يناقش مكافحة تهريب الأسلحة وأثر القواعد المقترحة في الصيد والرماية."
     }
   ]
 }
