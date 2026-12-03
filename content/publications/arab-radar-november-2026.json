@@ -1,0 +1,1203 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "arab-radar-november-2026",
+  "expected_base": "d7f26039879892e62fbae88db26e8cbf3cb76b1a",
+  "approval_reference": "private:nayef-radar-november-publication-20261203",
+  "bank_search_reference": "Reviewed exact nine original event images already saved with November report and source-image manifest libfile_35b452ec2f2881919dc19711e64950bd; selected falcon-release photograph expressly approved as cover by Nayef on3December2026. No substitute image or new unrelated event illustration.",
+  "photos": [
+    {
+      "id": "sy-yarmouk",
+      "path": "docs/media/publications/arab-radar-november-2026/sy-yarmouk.jpg",
+      "sha256": "2fdb83ce7efaa50a556ed751b63c00d5ac821907d2f385bf52a54c898e29f368",
+      "source_sha256": "2fdb83ce7efaa50a556ed751b63c00d5ac821907d2f385bf52a54c898e29f368",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://thawra.sy/local/بعد-إحباط-تهريبها-إطلاق-الصقور-المصاد/; original dimensions (1191, 794); original bytes retained, no upscale or crop",
+      "source_url": "https://thawra.sy/local/بعد-إحباط-تهريبها-إطلاق-الصقور-المصاد/",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://thawra.sy/local/بعد-إحباط-تهريبها-إطلاق-الصقور-المصاد/ ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "إطلاق صقر في وادي اليرموك، من الصور المنشورة مع بيان ١٨ نوفمبر.",
+        "en": "A falcon released in the Yarmouk Valley, from the images published with the 18 November announcement.",
+        "fr": "Remise en liberté d'un faucon dans la vallée du Yarmouk, parmi les images publiées avec le communiqué du 18 novembre."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "sa-madinah",
+      "path": "docs/media/publications/arab-radar-november-2026/sa-madinah.webp",
+      "sha256": "93eeb5ff263dee74b442f493bcb44e268b06a303e45bd5585bc8780041b2a275",
+      "source_sha256": "08c96775ce4cbf52d69ba38c914d5da0dfbb84b7bc2fb9eddf82b4ce42a9bced",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf; original dimensions (1200, 1694); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من الإنفوغراف الأصلي المرفق ببيان المدينة المنورة المنشور في ٨ نوفمبر.",
+        "en": "The original infographic accompanying the Madinah statement published on 8 November.",
+        "fr": "Infographie originale accompagnant le communiqué de Médine publié le 8 novembre."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "sa-gazelles",
+      "path": "docs/media/publications/arab-radar-november-2026/sa-gazelles.webp",
+      "sha256": "83d933e7618292d27631a2ac3da5fdba261378c166e43fa70759901e26c0e002",
+      "source_sha256": "bd21e859b532009c327cfc1d4b7f588ce60620a8b7706b4d7a3fed0c15aed947",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://spa.gov.sa/N2729509; original dimensions (1600, 1066); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://spa.gov.sa/N2729509",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://spa.gov.sa/N2729509 ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من صور بيان رصد ولادتين للغزال العربي في محمية الملك سلمان.",
+        "en": "An image accompanying the announcement of two Arabian gazelle births in the King Salman reserve.",
+        "fr": "Image accompagnant l'annonce de deux naissances de gazelles d'Arabie dans la réserve du roi Salman."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "dz-setif",
+      "path": "docs/media/publications/arab-radar-november-2026/dz-setif.webp",
+      "sha256": "67c734046ccc5769a4463fcd01571d017d504613aef31ac989974c4c1a085160",
+      "source_sha256": "723093d1c63ecfbc2554783d3574473dae82ba319f4fca6ad7fff9c5829244c7",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl; original dimensions (963, 1280); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من الصور المرتبطة ببيان حجز الحساسين في سطيف.",
+        "en": "An image linked to the statement on the goldfinch seizure in Sétif.",
+        "fr": "Image liée au communiqué sur la saisie de chardonnerets à Sétif."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "lb-dinniyeh",
+      "path": "docs/media/publications/arab-radar-november-2026/lb-dinniyeh.webp",
+      "sha256": "82cdf3d5e5886c0181211675718626d094c45359476123fe8761ed37f9dbf553",
+      "source_sha256": "992ec9e8dc62819c3ece51c91189406207f1c81fb52d7bda62b5706c8fc5f30c",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl; original dimensions (2000, 900); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl",
+      "rights": {
+        "status": "permission",
+        "statement": "MECShap event photographs republished under Nayef’s standing MECShap authorization and express approval of these report images on 3 December 2026.",
+        "evidence_reference": "https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من حملة مكافحة الصيد الليلي في الضنية، منشور ٢٤ نوفمبر.",
+        "en": "An image from the night-hunting operation in Dinniyeh, published on 24 November.",
+        "fr": "Image de l'opération contre la chasse nocturne dans le Dinniyeh, publiée le 24 novembre."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "lb-hbaline",
+      "path": "docs/media/publications/arab-radar-november-2026/lb-hbaline.webp",
+      "sha256": "5ae9d4aa59e6aa0c1e47320c263f33de7da03793ba8d44b2fac16dee3d24cc5d",
+      "source_sha256": "860b5b023936cbe86a0ba8adb01e9bc05cd6263bacc0f37bd9eb1723a627e718",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil; original dimensions (4000, 1800); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil",
+      "rights": {
+        "status": "permission",
+        "statement": "MECShap event photographs republished under Nayef’s standing MECShap authorization and express approval of these report images on 3 December 2026.",
+        "evidence_reference": "https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "الفريق الميداني خلال مهمة إزالة شباك الصيد في حبالين–جبيل.",
+        "en": "The field team during the removal of bird-trapping nets in Hbaline–Jbeil.",
+        "fr": "L'équipe de terrain lors du retrait de filets de capture d'oiseaux à Hbaline–Jbeil."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "ly-baniwalid",
+      "path": "docs/media/publications/arab-radar-november-2026/ly-baniwalid.webp",
+      "sha256": "006612aba917c6fd18bed70ec296093b888795bf2859953e489fb27650b63ea4",
+      "source_sha256": "210af39a0b16c2397637017af12fa42c4447f006eac3a62ee590a94af9b24c13",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://lana.gov.ly/post.php?id=370557&lang=ar; original dimensions (1368, 911); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://lana.gov.ly/post.php?id=370557&lang=ar",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://lana.gov.ly/post.php?id=370557&lang=ar ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من الصورة المنشورة مع خبر إطلاق الدفعة الخامسة في أودية بني وليد.",
+        "en": "The image published with the report on the fifth release batch in Bani Walid's valleys.",
+        "fr": "Image publiée avec l'information sur la cinquième opération de lâcher dans les vallées de Bani Walid."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "jo-fifa",
+      "path": "docs/media/publications/arab-radar-november-2026/jo-fifa.webp",
+      "sha256": "78b55cc325a32ecd2e92ce896743d3fb61525811fe4b4e8316e6d21de2514b01",
+      "source_sha256": "191a01937eb8b14aa57b90c4b87bff92340f37c3183bbc0d6e5e722721c5d7cb",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا; original dimensions (2311, 1300); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من مناسبة افتتاح مشروع تعافي غابات الإثل في فيفا.",
+        "en": "The launch of the tamarisk woodland recovery project at Fifa.",
+        "fr": "Lancement du projet de restauration des boisements de tamaris à Fifa."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "eg-turtles",
+      "path": "docs/media/publications/arab-radar-november-2026/eg-turtles.webp",
+      "sha256": "533e2742ff160327c830dccc37575ed11a7b99be7f419e6846ee307bec09bba8",
+      "source_sha256": "65506b4394b6af483719f4b7694608da651fb50e042cdcbc469c2aca61060c2f",
+      "source_reference": "Existing November report image, Library libfile_60eb259306a481919e97e64e2a6a12a0 version2; source: https://www.eeaa.gov.eg/News/24179/Details; original dimensions (1204, 1254); web delivery format conversion; original preserved in report archive; no content alteration",
+      "source_url": "https://www.eeaa.gov.eg/News/24179/Details",
+      "rights": {
+        "status": "permission",
+        "statement": "Original event press photograph distributed with the source report, used only to illustrate this attributed news report under Nayef’s express publication instruction. No open licence, copyright ownership or unrelated commercial reuse is claimed.",
+        "evidence_reference": "https://www.eeaa.gov.eg/News/24179/Details ; private:nayef-radar-november-publication-20261203"
+      },
+      "alt": {
+        "ar": "من صورة البيان المصري عن ضبط الترستين وتسليمهما لمركز الإنقاذ.",
+        "en": "The image accompanying the Egyptian statement on the two turtles' seizure and transfer to the rescue centre.",
+        "fr": "Image du communiqué égyptien sur la saisie des deux tortues et leur transfert au centre de sauvetage."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "رادار-صيد-العربي-نوفمبر-2026",
+        "en": "sayd-arab-radar-november-2026",
+        "fr": "radar-arabe-sayd-novembre-2026"
+      },
+      "published": "2026-12-03",
+      "author": {
+        "ar": "صيد",
+        "en": "Sayd",
+        "fr": "Sayd"
+      },
+      "primary_door": "hunting",
+      "archives": [
+        "hunting"
+      ],
+      "kind": "article",
+      "photos": [
+        "sy-yarmouk",
+        "sa-madinah",
+        "sa-gazelles",
+        "dz-setif",
+        "lb-dinniyeh",
+        "lb-hbaline",
+        "ly-baniwalid",
+        "jo-fifa",
+        "eg-turtles"
+      ],
+      "photo_placements": [
+        {
+          "photo_id": "sa-madinah",
+          "after_section": 1
+        },
+        {
+          "photo_id": "sa-gazelles",
+          "after_section": 1
+        },
+        {
+          "photo_id": "dz-setif",
+          "after_section": 2
+        },
+        {
+          "photo_id": "lb-dinniyeh",
+          "after_section": 3
+        },
+        {
+          "photo_id": "lb-hbaline",
+          "after_section": 3
+        },
+        {
+          "photo_id": "ly-baniwalid",
+          "after_section": 6
+        },
+        {
+          "photo_id": "jo-fifa",
+          "after_section": 11
+        },
+        {
+          "photo_id": "eg-turtles",
+          "after_section": 13
+        }
+      ],
+      "translations": {
+        "ar": {
+          "title": "رادار صيد العربي / نوفمبر 2026",
+          "subtitle": "ضبط مخالفات ومكافحة الاتجار غير القانوني وإطلاق آلاف الكائنات الفطرية.",
+          "meta_description": "ضبط مخالفات ومكافحة الاتجار غير القانوني وإطلاق آلاف الكائنات الفطرية. حصيلة عربية لوقائع الضبط والإطلاق وحماية الحياة البرية في نوفمبر 2026.",
+          "sections": [
+            {
+              "paragraphs": [
+                "من حجز مئات الحساسين في الجزائر إلى إعادة الصقور إلى وادي اليرموك في سوريا، جمعت أخبار الحياة البرية العربية في نوفمبر بين إنفاذ القوانين وإنقاذ الكائنات واستعادة موائلها. وتصدّر المشهد ضبط ٧٤٣ حسونًا في سطيف، و١٠٧ كائنات فطرية مصيدة في سبع وقائع أعلنتها السلطات السعودية، إلى جانب حملات لبنانية ضد الصيد الليلي والشباك، وبرامج لإطلاق الغزلان ورصد الطيور وتنظيم تراخيص الصيد.",
+                "في هذا العدد، يجمع «رادار صيد العربي» أبرز ما أعلنته الجهات الرسمية والمؤسسات الميدانية خلال تشرين الثاني/نوفمبر ٢٠٢٦، من عمليات الضبط والإطلاق إلى الإكثار والمسوح والتشريعات."
+              ]
+            },
+            {
+              "paragraphs": [
+                "أعلنت القوات الخاصة للأمن البيئي خلال نوفمبر سبع وقائع للصيد دون ترخيص في المدينة المنورة وحائل والمنطقة الشرقية ومحمية الإمام تركي بن عبدالله الملكية. وبلغ مجموع المضبوطات فيها ١٠٧ كائنات فطرية مصيدة، وعشر بنادق هوائية، و١٣٦٧ ذخيرة هوائية، إضافة إلى مسدس ناري و٦٤٥ ذخيرة متنوعة.",
+                "بيان ١ نوفمبر — المدينة المنورة: الأشخاص: ١؛ الكائنات المصيدة: ٢٠؛ البنادق الهوائية: ٢؛ الذخائر: ١٢٣ هوائية.",
+                "بيان ٣ نوفمبر — حائل: الأشخاص: ١؛ الكائنات المصيدة: ٢٠؛ البنادق الهوائية: ١؛ الذخائر: ٢٥٠ هوائية.",
+                "بيان ٥ نوفمبر — المنطقة الشرقية: الأشخاص: ٤؛ الكائنات المصيدة: ٨؛ البنادق الهوائية: ١؛ الذخائر: ٤٥٠ هوائية.",
+                "بيان ٨ نوفمبر — المدينة المنورة: الأشخاص: ١؛ الكائنات المصيدة: ٣٠؛ البنادق الهوائية: ١؛ الذخائر: ٤٤ هوائية.",
+                "بيان ١٢ نوفمبر — حائل: الأشخاص: ٢؛ الكائنات المصيدة: ١٩؛ البنادق الهوائية: ١؛ الذخائر: ٥٠٠ هوائية.",
+                "بيان ١٥ نوفمبر — المنطقة الشرقية: الأشخاص: ٣؛ الكائنات المصيدة: ٦؛ البنادق الهوائية: ٣؛ الذخائر: ٦٤٥ متنوعة.",
+                "بيان ١٩ نوفمبر — محمية الإمام تركي بن عبدالله الملكية: الأشخاص: ١؛ الكائنات المصيدة: ٤؛ البنادق الهوائية: ١.",
+                "وفي محمية الملك سلمان بن عبدالعزيز الملكية، أعلنت الهيئة في ٤ نوفمبر تسجيل ٢٩٦ نوعًا من الطيور، وأفادت في ١٧ نوفمبر برصد ولادتين للغزال العربي خلال الشهر. كما أعلنت القوات الخاصة للأمن البيئي في ٢٦ نوفمبر ضبط ثلاثة مواطنين لدخول المحمية دون ترخيص.",
+                "وعلى مستوى برامج الحياة الفطرية، أعلنت وزارة البيئة والمياه والزراعة في ٢٦ نوفمبر حصيلة شملت إعادة توطين وإطلاق أكثر من ١٠٬٧٣١ كائنًا فطريًا من أكثر من ٨٠ نوعًا في أكثر من ٦٠ موقعًا. وشملت الحصيلة تصحيح الأوضاع النظامية وتوثيقها لأكثر من ١٧٬٠٣٠ كائنًا، وإصدار ٦٨٬٢٩٨ ترخيصًا وتصريحًا لأنشطة الحياة الفطرية عبر منصة «فطري»."
+              ],
+              "heading": "السعودية: ١٠٧ كائنات مصيدة في سبع وقائع"
+            },
+            {
+              "paragraphs": [
+                "كشفت محافظة الغابات لولاية سطيف، في ٣٠ نوفمبر، عن حجز ٧٤٣ فردًا من طائر «الحسون الشوكي» داخل محل لبيع طيور الزينة. ونفذت العملية مقاطعة الغابات بالعلمة بالتنسيق مع فرقة البيئة والعمران بالأمن الوطني، واتُّخذت الإجراءات القانونية بحضور ضباط الشرطة القضائية وبالتنسيق مع وكيل الجمهورية."
+              ],
+              "heading": "الجزائر: ٧٤٣ حسونًا داخل محل لبيع الطيور في سطيف"
+            },
+            {
+              "paragraphs": [
+                "برزت في لبنان حملات مشتركة بين القوى الأمنية ووحدة مكافحة الصيد الجائر وشركائها، طالت الناعمة والكورة والعريضة وبينو والضنية. ووثّق مركز الشرق الأوسط للصيد المستدام ومكافحة الصيد الجائر «مكشاب» عمليات توقيف مخالفين وحجز سيارات وضبط أسلحة ومعدات صيد في مواد نشرها في ٥ و١٣ و١٧ نوفمبر.",
+                "وفي الضنية، أعلن المركز في ٢٤ نوفمبر نتائج حملة لمفرزة استقصاء الشمال بالتعاون مع فريق APU–CABS، شملت توقيف مخالفين ومصادرة بنادق ومعدات للصيد الليلي، وتسطير عشرات الوثائق الأمنية.",
+                "وفي حبالين–جبيل، أزال الفريق الميداني، بالتعاون مع فصيلة جبيل، ٣٥٠ مترًا مربعًا من شباك صيد الطيور غير القانونية، وفق إعلان «مكشاب» في ١٤ نوفمبر.",
+                "أما في المسيلحة، فقادت استجابة لبلاغ من صيادي رأس نحاش إلى إنقاذ ضبع عالق في فخ للخنازير البرية. وشملت العملية التنسيق مع وزارة الزراعة والاستعانة بطبيب بيطري لعلاج الحيوان وإعادته إلى الطبيعة، وفق المادة التي نشرتها «صيد» في ١٧ نوفمبر.",
+                "وفي ملف الذخائر، أعلن الجيش اللبناني في ٢٨ نوفمبر ختم معمل لتصنيع خرطوش الصيد في جديتا، ومخزن تابع له في شتورة، ومحل في برج البراجنة، بعد ضبط خرطوش غير مطابق للمواصفات القانونية.",
+                "وحمل الشهر مستجدات في رسوم الصيد، مع نشر الجريدة الرسمية في ٥ نوفمبر القرارين ٩٠٧ و٩٠٨ الصادرين في ٢٨ أكتوبر. وحددا رسوم الرخص السنوية وطابع الصيد على النحو الآتي:",
+                "رخصة صيد الطيور السنوية — ٦٬٠٠٠٬٠٠٠ ليرة لبنانية.",
+                "رخصة صيد الحيوانات الموبرة السنوية — ٩٬٠٠٠٬٠٠٠ ليرة لبنانية.",
+                "طابع الصيد البري — ٣٬٠٠٠٬٠٠٠ ليرة لبنانية.",
+                "وبحث وفد من «مكشاب» مع رئيس مجلس النواب نبيه بري رفع غرامات مخالفات الصيد، في خبر نشرته «صيد» في ٢٣ نوفمبر، في إطار جهود تعزيز الردع وحماية الحياة البرية."
+              ],
+              "heading": "لبنان: حملات ضد الصيد الليلي وإزالة ٣٥٠ مترًا مربعًا من الشباك"
+            },
+            {
+              "paragraphs": [
+                "عادت تسعة صقور إلى الطبيعة في وادي اليرموك بمحافظة درعا، بعد رعايتها وتأهيلها إثر إحباط محاولة تهريب طيور جارحة عبر منفذ جوسية باتجاه لبنان. وأُعلن إحباط التهريب وتوقيف سائق المركبة في ١٢ نوفمبر، ثم إطلاق الصقور في ١٨ منه.",
+                "وفي حمص، أعلنت مديرية الإعلام في ٢٣ نوفمبر إطلاق نحو ألف حسون أوراسي في ضهر القصير، بعد مصادرتها، ضمن تعاون بين مديرية البيئة والجهات الجمركية لحماية التنوع الحيوي ومكافحة الاتجار بالطيور.",
+                "وعلى صعيد الإنفاذ، أصدرت وزارة الإدارة المحلية والبيئة في ١٠ نوفمبر تعميمًا إلى المحافظين لضبط الصيد الجائر خلال الهجرة الخريفية، واتخاذ الإجراءات القانونية بحق المخالفين بالتنسيق مع الجهات المعنية."
+              ],
+              "heading": "سوريا: صقور إلى اليرموك ونحو ألف حسون إلى برية حمص"
+            },
+            {
+              "paragraphs": [
+                "أعلنت وزارة الداخلية العراقية في ١٤ نوفمبر أن شرطة البيئة ضبطت ٤٥٠٠ طائر وحيوان بري منذ مطلع ٢٠٢٦، ضمن جهود مكافحة الصيد الجائر والاتجار بالحياة البرية.",
+                "وبالتوازي، كشفت شرطة البيئة، في تصريح نشرته شبكة الإعلام العراقي في ١١ نوفمبر، عن سعيها لإعداد مراكز إيواء للحيوانات المصادرة في ذي قار والأنبار ونينوى وبغداد. وأورد التصريح تسجيل نحو ٨٧ حالة صيد خلال العام في النجف وصلاح الدين، شملت مخالفات صيد الأسماك بالصعق الكهربائي."
+              ],
+              "heading": "العراق: ضبط ٤٥٠٠ طائر وحيوان بري خلال ٢٠٢٦"
+            },
+            {
+              "paragraphs": [
+                "شهدت سرت ومحيطها إعلان حظر صيد الحيوانات والطيور البرية لمدة ثلاث سنوات من صدور القرار، يشمل المناطق البرية والساحلية والمحميات، وفق خبر نُشر في ٥ نوفمبر. وتبع ذلك إعلان في ٦ نوفمبر عن إطلاق حبارى في محميات سرت.",
+                "وفي أودية بني وليد، أُطلق ٢٠ غزالًا ضمن الدفعة الخامسة من برنامج إعادة التوطين، بحسب إعلان وكالة الأنباء الليبية في ٢٢ نوفمبر."
+              ],
+              "heading": "ليبيا: حظر لثلاث سنوات في سرت وإطلاق ٢٠ غزالًا في بني وليد"
+            },
+            {
+              "paragraphs": [
+                "أعلنت وزارة الداخلية ضبط عشرة متهمين وست مركبات وستة طيور في محمية أم قدير، في قضية تتعلق بالدخول المخالف والإضرار بالمحمية. وشملت الإجراءات كبس المركبات، وإطلاق الطيور، وإحالة المتهمين إلى جهة الاختصاص بعد إيداعهم السجن المركزي، وفق البيان المنشور لدى مجلس وزراء الداخلية العرب في ٢٢ نوفمبر.",
+                "وفي التنوع الحيوي، أعلنت الهيئة العامة للبيئة في ٥ نوفمبر إضافة القارية الخضراء الآسيوية إلى قائمة طيور الكويت."
+              ],
+              "heading": "الكويت: ضبط عشرة متهمين وإطلاق ستة طيور في أم قدير"
+            },
+            {
+              "paragraphs": [
+                "أظهرت مؤشرات قطاع الحماية والمحميات الطبيعية للربع الثالث من ٢٠٢٦ نشاطًا في تنظيم تداول الحياة الفطرية ورعايتها والإكثار منها. ونشرت وكالة الأنباء القطرية في ١٧ نوفمبر حصيلة وزارة البيئة والتغير المناخي للفترة من يوليو إلى سبتمبر، وشملت الأرقام الآتية:",
+                "استيراد الكائنات الفطرية الحية — ٢٣٬٦٧٧ كائنًا.",
+                "استيراد المنتجات والمشتقات والمحنطات — ١٥٨٢ قطعة.",
+                "وثائق عبور الصقور — ٢٢٨٨ وثيقة.",
+                "تسجيل بيانات تربية الصقور — ١٢ معاملة.",
+                "شهادات سايتس — ٨٧٧ للاستيراد، و١٠ للتصدير، و٢٦٩ لإعادة التصدير، و٥٢ لتسجيل البيانات.",
+                "تصاريح الكائنات غير المدرجة بسايتس — ٢٤٨ للاستيراد، و١٢ للتصدير.",
+                "التحكم بأعداد طيور المينا — اصطياد ٨١٠٣ طيور.",
+                "الرعاية العلاجية — ١٦٤ معاملة.",
+                "الفحوص — ٢٤ حيوانًا.",
+                "الإكثار في الأسر — ٣١ مولودًا حيوانيًا، و٩ طيور مفرخة.",
+                "جولات المحميات — ١٨٩٠ جولة.",
+                "إجراءات المحميات — ٣٣٠ مخالفة، و١١ محضرًا، و١٩١ تصريحًا.",
+                "وفي مكافحة الاتجار بالعاج، أُعلن في ٤ نوفمبر تنفيذ ٩٣٪ من إجراءات الخطة الوطنية المعتمدة في ٢٠١٨. وأشار التقييم الرسمي إلى تراجع يفوق ٩٩٪ في كميات العاج غير المشروع المضبوطة في دول أخرى والمرتبطة بشحنات عبرت قطر، مقارنة بالسنوات الثماني السابقة لبدء الخطة.",
+                "كما نشرت الجريدة الرسمية في ١٨ نوفمبر القانون رقم ١٨ لسنة ٢٠٢٦ بشأن الرفق بالحيوان، الصادر في ٤ نوفمبر. وتناولت مادته السادسة عشرة فعاليات الصيد والقنص بالحيوانات والطيور الجارحة، مستثنيةً الفعاليات التي تنظمها المؤسسات المعتمدة والأفراد المسجلون بالجمعيات أو المؤسسات المعتمدة من حظر اقتتال الحيوانات الوارد في المادة."
+              ],
+              "heading": "قطر: آلاف الكائنات والوثائق في حصيلة الربع الثالث"
+            },
+            {
+              "paragraphs": [
+                "أُعلن خلال نوفمبر إطلاق منصة متوسطية لتوثيق القتل والأسر والاتجار غير المشروع بالطيور، بهدف توحيد جمع الأدلة وتحديد بؤر الاعتداءات على امتداد مسارات الهجرة.",
+                "وبحسب إعلان «تور دو فالا» في ١٧ نوفمبر، تشمل المنصة ثمانية بلدان: المغرب والجزائر وتونس وليبيا وألبانيا وصربيا ومقدونيا الشمالية وتركيا.",
+                "وفي ٢٣ نوفمبر، عرضت وكالة تونس إفريقيا للأنباء بروتوكولًا مشتركًا للرصد خرجت به ورشة عُقدت في تونس بين ١٦ و١٨ أكتوبر، ضمن جهود تطوير التعاون وتبادل البيانات في مكافحة الاعتداءات على الطيور."
+              ],
+              "heading": "تونس والتعاون المتوسطي: منصة لتوثيق الاعتداءات على الطيور"
+            },
+            {
+              "paragraphs": [
+                "صادرت السلطات الإيطالية في بولونيا طيور شحرور أسود وعندليب شائع من مسافر قادم من المغرب، بسبب غياب التصاريح والوثائق الصحية اللازمة. وأوضحت قيادة الكارابينييري في بيانها الصادر في ٢٧ نوفمبر أن الطيور وُضعت في الحجر، ثم أُودعت مركز إنقاذ تديره «ليبو»."
+              ],
+              "heading": "المغرب: مصادرة طيور على رحلة إلى بولونيا"
+            },
+            {
+              "paragraphs": [
+                "أطلقت الجمعية الملكية لحماية الطبيعة وشركة البوتاس العربية في ٤ نوفمبر مشروعًا لتعافي غابات الإثل في محمية فيفا بالأغوار الجنوبية، بما يدعم موائل عصفور البحر الميت والسبد النوبي.",
+                "ويشمل المشروع مسوحًا لتوزيع الإثل وصحته وتجدده الطبيعي، ودراسة أثر الرعي، وتعزيز الرقابة على موائله."
+              ],
+              "heading": "الأردن: استعادة غابات الإثل لدعم طيور فيفا"
+            },
+            {
+              "paragraphs": [
+                "أعلنت حظيرة حوض آرغين في ٢٤ نوفمبر برنامج مسح لغزال دوركاس في جزيرة تيدرة، للفترة من ٢١ إلى ٢٦ نوفمبر. وقُسّم العمل إلى خمس مجموعات رصد موزعة على تيسوت وإيويك، ضمن متابعة الحياة البرية في الحظيرة."
+              ],
+              "heading": "موريتانيا: خمس مجموعات لرصد غزال دوركاس في تيدرة"
+            },
+            {
+              "paragraphs": [
+                "ضبط جهاز شئون البيئة ترستين بحريتين داخل محل لبيع الأسماك في منية النصر بمحافظة الدقهلية، وسلّمهما إلى مركز إنقاذ السلاحف البحرية بمحمية أشتوم الجميل في بورسعيد، وفق إعلانه في ٩ نوفمبر.",
+                "وشملت الاستجابة إخضاع الترستين للفحص والرعاية والترقيم تمهيدًا لإطلاقهما إلى بيئتهما الطبيعية."
+              ],
+              "heading": "مصر: إنقاذ ترستين بحريتين من محل أسماك"
+            }
+          ],
+          "sources": [
+            {
+              "label": "1 — المصدر الأصلي",
+              "url": "https://www.spa.gov.sa/N2715390"
+            },
+            {
+              "label": "2 — المصدر الأصلي",
+              "url": "https://www.spa.gov.sa/N2717138"
+            },
+            {
+              "label": "3 — المصدر الأصلي",
+              "url": "https://www.spa.gov.sa/N2718770"
+            },
+            {
+              "label": "4 — المصدر الأصلي",
+              "url": "https://spa.gov.sa/N2725086"
+            },
+            {
+              "label": "5 — المصدر الأصلي",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf"
+            },
+            {
+              "label": "6 — المصدر الأصلي",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-16.pdf"
+            },
+            {
+              "label": "7 — المصدر الأصلي",
+              "url": "https://spa.gov.sa/ar/N2731572?type=news&uuid=N2731572"
+            },
+            {
+              "label": "8 — المصدر الأصلي",
+              "url": "https://www.spa.gov.sa/N2718039"
+            },
+            {
+              "label": "9 — المصدر الأصلي",
+              "url": "https://spa.gov.sa/N2729509"
+            },
+            {
+              "label": "10 — المصدر الأصلي",
+              "url": "https://spa.gov.sa/N2736744"
+            },
+            {
+              "label": "11 — المصدر الأصلي",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/mewa-sectors-development-indicators-2026.aspx"
+            },
+            {
+              "label": "12 — المصدر الأصلي",
+              "url": "https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl"
+            },
+            {
+              "label": "13 — المصدر الأصلي",
+              "url": "https://www.mecshap.org/articles/night-hunting-violations-addressed-in-naameh-suspects-arrested-vehicles-impounded-and-hunting-weapons-and-equipment-seized"
+            },
+            {
+              "label": "14 — المصدر الأصلي",
+              "url": "https://www.mecshap.org/articles/night-hunting-crackdown-in-koura-arrests-vehicles-impounded-and-hunting-equipment-seized/ar"
+            },
+            {
+              "label": "15 — المصدر الأصلي",
+              "url": "https://www.mecshap.org/articles/joint-operations-by-the-isf-north-investigation-unit-and-the-anti-poaching-unit-in-arida-and-bino"
+            },
+            {
+              "label": "16 — المصدر الأصلي",
+              "url": "https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl"
+            },
+            {
+              "label": "17 — المصدر الأصلي",
+              "url": "https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil"
+            },
+            {
+              "label": "18 — المصدر الأصلي",
+              "url": "https://sayd-magazine.com/posts/المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026/index.html"
+            },
+            {
+              "label": "19 — المصدر الأصلي",
+              "url": "https://lebarmy.gov.lb/ar/content/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%AE%D8%AA%D9%85-%D8%A8%D8%A7%D9%84%D8%B4%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D8%AE%D8%B1%D8%B7%D9%88%D8%B4-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D9%82-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A8%D9%8A%D8%B9%D9%87-%D9%81%D9%8A"
+            },
+            {
+              "label": "20 — المصدر الأصلي",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "21 — المصدر الأصلي",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "22 — المصدر الأصلي",
+              "url": "https://sayd-magazine.com/posts/وفد-مكشاب-بري-رفع-غرامات-الصيد-2026/index.html"
+            },
+            {
+              "label": "23 — المصدر الأصلي",
+              "url": "https://sana.sy/locals/2633829/"
+            },
+            {
+              "label": "24 — المصدر الأصلي",
+              "url": "https://sana.sy/en/syria/2359680/"
+            },
+            {
+              "label": "25 — المصدر الأصلي",
+              "url": "https://www.homsmd.sy/news/fy-itar-aljhwd-almshtrkh-lhmayh-altnwa-alhywy-walhyah-albryh-qamt-mdyryh-albyeh-fy-hms-baltaawn-ma-alhyeh-alaamh-llmnafth-waljmark-mdyryh-aldhabth-aljmrkyh-almntqh-alwsta-bitlaq-nhw-1000-tyr-mn-tywr-alhswn-alawrasy-fy-byetha-altbyayh"
+            },
+            {
+              "label": "26 — المصدر الأصلي",
+              "url": "https://sana.sy/locals/2631189/"
+            },
+            {
+              "label": "27 — المصدر الأصلي",
+              "url": "https://t.me/moiiraqi/73996"
+            },
+            {
+              "label": "28 — المصدر الأصلي",
+              "url": "https://news.imn.iq/42406-عقوبات-تصل-للسجن-3-سنوات-شرطة-البيئة-87-حالة-صيد-جائر-خلال-2026.html"
+            },
+            {
+              "label": "29 — المصدر الأصلي",
+              "url": "https://www.lananews.com/ar/?p=511943"
+            },
+            {
+              "label": "30 — المصدر الأصلي",
+              "url": "https://www.w.almustaqbal.ly/news/6044"
+            },
+            {
+              "label": "31 — المصدر الأصلي",
+              "url": "https://lana.gov.ly/post.php?id=370557&lang=ar"
+            },
+            {
+              "label": "32 — المصدر الأصلي",
+              "url": "https://www.aim-council.org/accidents-and-issues/accidents-and-issues/71051/"
+            },
+            {
+              "label": "33 — المصدر الأصلي",
+              "url": "https://epa.gov.kw/ar-KW/NewsArchive/Id/3627"
+            },
+            {
+              "label": "34 — المصدر الأصلي",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=17%2F11%2F2026&id=%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-58-%D8%A7%D9%84%D9%81-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1-%D9%88%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D9%86-2026"
+            },
+            {
+              "label": "35 — المصدر الأصلي",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=4%2F11%2F2026&id=اللجنة-الدايمة-لاتفاقية-سايتس-تثمن-جهود-قطر-الدولية-في-مكافحة-جرايم-الحياة-الفطرية"
+            },
+            {
+              "label": "36 — المصدر الأصلي",
+              "url": "https://officialgazette.gov.qa/legislations/0fb1ec3c-e766-4b49-8d88-1f0911617b29"
+            },
+            {
+              "label": "37 — المصدر الأصلي",
+              "url": "https://tourduvalat.org/en/actualites-en/launch-of-the-first-web-platform-dedicated-to-illegal-killing-of-birds-ikb-in-the-mediterranean/"
+            },
+            {
+              "label": "38 — المصدر الأصلي",
+              "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20831616-environnement"
+            },
+            {
+              "label": "39 — المصدر الأصلي",
+              "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/cites-importava-illegalmente-dal-marocco-avifauna-selvatica-denunciato"
+            },
+            {
+              "label": "40 — المصدر الأصلي",
+              "url": "https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا"
+            },
+            {
+              "label": "41 — المصدر الأصلي",
+              "url": "https://pnba.mr/comptage-des-gazelles-dorcas-au-pnba/"
+            },
+            {
+              "label": "42 — المصدر الأصلي",
+              "url": "https://www.eeaa.gov.eg/News/24179/Details"
+            }
+          ],
+          "photo_credit": "مصادر الصور: «الثورة» السورية، ١٨ نوفمبر؛ «واس» والجهات السعودية المعنية؛ محافظة الغابات بسطيف، ٣٠ نوفمبر؛ «مكشاب»، حبالين ١٤ نوفمبر والضنية ٢٤ نوفمبر؛ وكالة الأنباء الليبية، ٢٢ نوفمبر؛ «بترا»، ٤ نوفمبر؛ جهاز شئون البيئة المصري، ٩ نوفمبر ٢٠٢٦.",
+          "ticker_title": "رادار صيد العربي / نوفمبر 2026 — ضبط مخالفات ومكافحة الاتجار غير القانوني وإطلاق آلاف الكائنات الفطرية."
+        },
+        "en": {
+          "title": "Sayd Arab Radar / November 2026",
+          "subtitle": "Enforcement against violations and illegal trade, and the release of thousands of wild animals.",
+          "meta_description": "Enforcement against violations and illegal trade, and the release of thousands of wild animals. Arab wildlife enforcement, releases and conservation announcements in November 2026.",
+          "sections": [
+            {
+              "paragraphs": [
+                "From the seizure of hundreds of goldfinches in Algeria to the return of falcons to Syria's Yarmouk Valley, November's Arab wildlife news combined law enforcement, animal rescue and habitat restoration. The leading stories included 743 goldfinches seized in Sétif, 107 hunted wild animals in seven cases announced by Saudi authorities, Lebanese operations against night hunting and trapping nets, and programmes to release gazelles, monitor birds and regulate hunting licences.",
+                "In this edition, Sayd Arab Radar brings together the main announcements made by official authorities and field organisations during November 2026, covering seizures, releases, breeding, surveys and legislation."
+              ]
+            },
+            {
+              "paragraphs": [
+                "During November, the Special Forces for Environmental Security announced seven cases of hunting without a licence in Madinah, Ha'il, the Eastern Province and the Imam Turki bin Abdullah Royal Reserve. Seizures totalled 107 hunted wild animals, ten air rifles and 1,367 rounds of airgun ammunition, along with one handgun and 645 assorted rounds of ammunition.",
+                "1 November announcement — Madinah: People: 1; hunted wild animals: 20; air rifles: 2; ammunition: 123 airgun rounds.",
+                "3 November announcement — Ha'il: People: 1; hunted wild animals: 20; air rifles: 1; ammunition: 250 airgun rounds.",
+                "5 November announcement — Eastern Province: People: 4; hunted wild animals: 8; air rifles: 1; ammunition: 450 airgun rounds.",
+                "8 November announcement — Madinah: People: 1; hunted wild animals: 30; air rifles: 1; ammunition: 44 airgun rounds.",
+                "12 November announcement — Ha'il: People: 2; hunted wild animals: 19; air rifles: 1; ammunition: 500 airgun rounds.",
+                "15 November announcement — Eastern Province: People: 3; hunted wild animals: 6; air rifles: 3; ammunition: 645 assorted rounds.",
+                "19 November announcement — Imam Turki bin Abdullah Royal Reserve: People: 1; hunted wild animals: 4; air rifles: 1.",
+                "At the King Salman bin Abdulaziz Royal Reserve, the authority announced on 4 November that 296 bird species had been recorded. On 17 November, it reported two Arabian gazelle births observed during the month. The Special Forces for Environmental Security also announced on 26 November that three Saudi citizens had been apprehended for entering the reserve without a permit.",
+                "In wildlife programmes, the Ministry of Environment, Water and Agriculture announced on 26 November a tally including the reintroduction and release of more than 10,731 wild animals representing over 80 species at more than 60 sites. The figures also included regularising and documenting the legal status of more than 17,030 animals, and issuing 68,298 licences and permits for wildlife activities through the Fitri platform."
+              ],
+              "heading": "Saudi Arabia: 107 hunted wild animals in seven cases"
+            },
+            {
+              "paragraphs": [
+                "On 30 November, the Sétif Forestry Conservation authority announced the seizure of 743 birds identified in its statement as “spiny goldfinches” from an ornamental bird shop. The operation was carried out by the El Eulma forestry district in coordination with the National Security service's environmental and urban policing unit. Legal proceedings were initiated in the presence of judicial police officers and in coordination with the public prosecutor."
+              ],
+              "heading": "Algeria: 743 goldfinches seized at a bird shop in Sétif"
+            },
+            {
+              "paragraphs": [
+                "Joint operations by security forces, the Anti-Poaching Unit and its partners covered Naameh, Koura, Arida, Bino and Dinniyeh. The Middle East Center for Sustainable Hunting and Anti-Poaching, MECShap, documented arrests, impounded vehicles and the seizure of hunting weapons and equipment in reports published on 5, 13 and 17 November.",
+                "In Dinniyeh, the centre announced on 24 November the results of an operation by the North Investigation Unit in cooperation with the APU–CABS team. It included arrests, the confiscation of rifles and night-hunting equipment, and the filing of dozens of security documents.",
+                "In Hbaline–Jbeil, a field team working with the Jbeil police station removed 350 square metres of illegal bird-trapping nets, according to MECShap's announcement on 14 November.",
+                "In Mseilha, a report from hunters in Ras Nhach led to the rescue of a hyena caught in a wild-boar trap. The operation involved coordination with the Ministry of Agriculture and a veterinarian who treated the animal before its return to the wild, according to the story published by Sayd on 17 November.",
+                "On ammunition enforcement, the Lebanese Army announced on 28 November that it had sealed a hunting-cartridge factory in Jdita, an associated warehouse in Shtoura and a shop in Burj al-Barajneh after finding cartridges that did not meet legal specifications.",
+                "The month also brought changes to hunting fees. On 5 November, the Official Gazette published Decisions 907 and 908, issued on 28 October, setting annual licence and hunting-stamp fees as follows:",
+                "Annual bird-hunting licence — 6,000,000 LBP.",
+                "Annual licence for hunting furred animals — 9,000,000 LBP.",
+                "Hunting stamp — 3,000,000 LBP.",
+                "A MECShap delegation also discussed higher penalties for hunting violations with Parliament Speaker Nabih Berri, in a story published by Sayd on 23 November, as part of efforts to strengthen deterrence and protect wildlife."
+              ],
+              "heading": "Lebanon: night-hunting operations and 350 square metres of nets removed"
+            },
+            {
+              "paragraphs": [
+                "Nine falcons returned to the wild in the Yarmouk Valley in Daraa Governorate after receiving care and rehabilitation following a foiled attempt to smuggle birds of prey through the Jousiyeh crossing towards Lebanon. The smuggling interception and the driver's arrest were announced on 12 November, followed by the falcons' release on 18 November.",
+                "In Homs, the Directorate of Information announced on 23 November the release of around a thousand Eurasian goldfinches in Dahr al-Qusayr after their confiscation. The release formed part of cooperation between the Environment Directorate and customs authorities to protect biodiversity and combat bird trafficking.",
+                "On enforcement, the Ministry of Local Administration and Environment issued a circular to governors on 10 November calling for action against poaching during the autumn migration and legal measures against offenders in coordination with the relevant authorities."
+              ],
+              "heading": "Syria: falcons return to the Yarmouk and around a thousand goldfinches to the Homs countryside"
+            },
+            {
+              "paragraphs": [
+                "The Iraqi Ministry of Interior announced on 14 November that environmental police had seized 4,500 birds and wild animals since the beginning of 2026 as part of efforts to combat poaching and wildlife trafficking.",
+                "In parallel, environmental police outlined plans to prepare shelters for confiscated animals in Dhi Qar, Anbar, Nineveh and Baghdad, in remarks published by the Iraqi Media Network on 11 November. The statement also reported around 87 hunting and fishing cases recorded during the year in Najaf and Salah al-Din, including fishing with electric shocks."
+              ],
+              "heading": "Iraq: 4,500 birds and wild animals seized in 2026"
+            },
+            {
+              "paragraphs": [
+                "A ban on hunting wild animals and birds in Sirte and its surroundings was announced for three years from the decision's issuance, covering wilderness areas, coastal areas and reserves, according to a report published on 5 November. An announcement on 6 November followed on the release of houbara bustards in Sirte's reserves.",
+                "In the valleys of Bani Walid, 20 gazelles were released in the fifth batch of a reintroduction programme, according to the Libyan News Agency's announcement on 22 November."
+              ],
+              "heading": "Libya: three-year hunting ban in Sirte and 20 gazelles released in Bani Walid"
+            },
+            {
+              "paragraphs": [
+                "The Ministry of Interior announced the apprehension of ten suspects and the seizure of six vehicles and six birds in Umm Qudair Reserve in a case involving unauthorised entry and damage to the reserve. Measures included crushing the vehicles, releasing the birds, and referring the suspects to the competent authority after their placement in the central prison, according to the statement published by the Council of Arab Interior Ministers on 22 November.",
+                "In biodiversity news, the Environment Public Authority announced on 5 November the addition of the Asian Green Bee-eater to Kuwait's bird list."
+              ],
+              "heading": "Kuwait: ten suspects apprehended and six birds released in Umm Qudair"
+            },
+            {
+              "paragraphs": [
+                "Figures for the Protection and Nature Reserves sector for the third quarter of 2026 reflected activity in regulating wildlife trade, care and breeding. On 17 November, the Qatar News Agency published the Ministry of Environment and Climate Change's figures for July–September, including:",
+                "Imports of live wildlife — 23,677 animals.",
+                "Imports of products, derivatives and taxidermy specimens — 1,582 pieces.",
+                "Falcon travel documents — 2,288 documents.",
+                "Registration of falcon-breeding data — 12 transactions.",
+                "CITES certificates — 877 for imports, 10 for exports, 269 for re-exports and 52 for data registration.",
+                "Permits for species not listed under CITES — 248 for imports and 12 for exports.",
+                "Myna population control — 8,103 birds captured.",
+                "Treatment services — 164 transactions.",
+                "Examinations — 24 animals.",
+                "Captive breeding — 31 animal births and 9 birds hatched.",
+                "Reserve patrols — 1,890 patrols.",
+                "Reserve procedures — 330 violations, 11 reports and 191 permits.",
+                "On ivory trafficking, an announcement on 4 November reported implementation of 93% of the actions in the national plan adopted in 2018. The official assessment indicated a decline of more than 99% in illegal ivory quantities seized in other countries and linked to shipments that had transited Qatar, compared with the eight years before the plan began.",
+                "The Official Gazette also published Law No. 18 of 2026 on Animal Welfare on 18 November, following its issuance on 4 November. Article 16 addresses hunting activities using animals and birds of prey, exempting events organised by accredited institutions and individuals registered with accredited associations or institutions from the animal-fighting prohibition set out in that article."
+              ],
+              "heading": "Qatar: thousands of animals and documents in the third-quarter figures"
+            },
+            {
+              "paragraphs": [
+                "November brought the launch of a Mediterranean platform documenting the illegal killing, capture and trade of birds, aimed at standardising evidence collection and identifying hotspots along migration routes.",
+                "According to Tour du Valat's announcement on 17 November, the platform covers eight countries: Morocco, Algeria, Tunisia, Libya, Albania, Serbia, North Macedonia and Türkiye.",
+                "On 23 November, the Tunis Afrique Presse news agency presented a common monitoring protocol developed at a workshop held in Tunisia on 16–18 October, as part of efforts to advance cooperation and data sharing against offences targeting birds."
+              ],
+              "heading": "Tunisia and Mediterranean cooperation: a platform to document offences against birds"
+            },
+            {
+              "paragraphs": [
+                "Italian authorities in Bologna confiscated Common Blackbirds and Common Nightingales from a traveller arriving from Morocco because the required permits and health documents were missing. The Carabinieri command said in its statement on 27 November that the birds were quarantined before being entrusted to a rescue centre run by LIPU."
+              ],
+              "heading": "Morocco: birds confiscated on a flight to Bologna"
+            },
+            {
+              "paragraphs": [
+                "On 4 November, the Royal Society for the Conservation of Nature and the Arab Potash Company launched a project to restore tamarisk woodland at Fifa Nature Reserve in the southern Jordan Valley, supporting habitat for the Dead Sea Sparrow and the Nubian Nightjar.",
+                "The project includes surveys of tamarisk distribution, health and natural regeneration, a study of grazing impacts, and stronger habitat monitoring."
+              ],
+              "heading": "Jordan: restoring tamarisk woodland for Fifa's birds"
+            },
+            {
+              "paragraphs": [
+                "On 24 November, Banc d'Arguin National Park announced a Dorcas gazelle survey programme on Tidra Island scheduled for 21–26 November. Work was divided among five observation teams based in Tessot and Iwik, as part of wildlife monitoring in the park."
+              ],
+              "heading": "Mauritania: five teams to survey Dorcas gazelles on Tidra"
+            },
+            {
+              "paragraphs": [
+                "The Egyptian Environmental Affairs Agency seized two sea turtles inside a fish shop in Minyat al-Nasr, Dakahlia Governorate, and transferred them to the sea turtle rescue centre at Ashtum al-Gamil Protected Area in Port Said, according to its announcement on 9 November.",
+                "The response included examination, care and tagging ahead of their release into their natural environment."
+              ],
+              "heading": "Egypt: two sea turtles rescued from a fish shop"
+            }
+          ],
+          "sources": [
+            {
+              "label": "1 — Original source",
+              "url": "https://www.spa.gov.sa/N2715390"
+            },
+            {
+              "label": "2 — Original source",
+              "url": "https://www.spa.gov.sa/N2717138"
+            },
+            {
+              "label": "3 — Original source",
+              "url": "https://www.spa.gov.sa/N2718770"
+            },
+            {
+              "label": "4 — Original source",
+              "url": "https://spa.gov.sa/N2725086"
+            },
+            {
+              "label": "5 — Original source",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf"
+            },
+            {
+              "label": "6 — Original source",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-16.pdf"
+            },
+            {
+              "label": "7 — Original source",
+              "url": "https://spa.gov.sa/ar/N2731572?type=news&uuid=N2731572"
+            },
+            {
+              "label": "8 — Original source",
+              "url": "https://www.spa.gov.sa/N2718039"
+            },
+            {
+              "label": "9 — Original source",
+              "url": "https://spa.gov.sa/N2729509"
+            },
+            {
+              "label": "10 — Original source",
+              "url": "https://spa.gov.sa/N2736744"
+            },
+            {
+              "label": "11 — Original source",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/mewa-sectors-development-indicators-2026.aspx"
+            },
+            {
+              "label": "12 — Original source",
+              "url": "https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl"
+            },
+            {
+              "label": "13 — Original source",
+              "url": "https://www.mecshap.org/articles/night-hunting-violations-addressed-in-naameh-suspects-arrested-vehicles-impounded-and-hunting-weapons-and-equipment-seized"
+            },
+            {
+              "label": "14 — Original source",
+              "url": "https://www.mecshap.org/articles/night-hunting-crackdown-in-koura-arrests-vehicles-impounded-and-hunting-equipment-seized/ar"
+            },
+            {
+              "label": "15 — Original source",
+              "url": "https://www.mecshap.org/articles/joint-operations-by-the-isf-north-investigation-unit-and-the-anti-poaching-unit-in-arida-and-bino"
+            },
+            {
+              "label": "16 — Original source",
+              "url": "https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl"
+            },
+            {
+              "label": "17 — Original source",
+              "url": "https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil"
+            },
+            {
+              "label": "18 — Original source",
+              "url": "https://sayd-magazine.com/posts/المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026/index.html"
+            },
+            {
+              "label": "19 — Original source",
+              "url": "https://lebarmy.gov.lb/ar/content/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%AE%D8%AA%D9%85-%D8%A8%D8%A7%D9%84%D8%B4%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D8%AE%D8%B1%D8%B7%D9%88%D8%B4-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D9%82-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A8%D9%8A%D8%B9%D9%87-%D9%81%D9%8A"
+            },
+            {
+              "label": "20 — Original source",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "21 — Original source",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "22 — Original source",
+              "url": "https://sayd-magazine.com/posts/وفد-مكشاب-بري-رفع-غرامات-الصيد-2026/index.html"
+            },
+            {
+              "label": "23 — Original source",
+              "url": "https://sana.sy/locals/2633829/"
+            },
+            {
+              "label": "24 — Original source",
+              "url": "https://sana.sy/en/syria/2359680/"
+            },
+            {
+              "label": "25 — Original source",
+              "url": "https://www.homsmd.sy/news/fy-itar-aljhwd-almshtrkh-lhmayh-altnwa-alhywy-walhyah-albryh-qamt-mdyryh-albyeh-fy-hms-baltaawn-ma-alhyeh-alaamh-llmnafth-waljmark-mdyryh-aldhabth-aljmrkyh-almntqh-alwsta-bitlaq-nhw-1000-tyr-mn-tywr-alhswn-alawrasy-fy-byetha-altbyayh"
+            },
+            {
+              "label": "26 — Original source",
+              "url": "https://sana.sy/locals/2631189/"
+            },
+            {
+              "label": "27 — Original source",
+              "url": "https://t.me/moiiraqi/73996"
+            },
+            {
+              "label": "28 — Original source",
+              "url": "https://news.imn.iq/42406-عقوبات-تصل-للسجن-3-سنوات-شرطة-البيئة-87-حالة-صيد-جائر-خلال-2026.html"
+            },
+            {
+              "label": "29 — Original source",
+              "url": "https://www.lananews.com/ar/?p=511943"
+            },
+            {
+              "label": "30 — Original source",
+              "url": "https://www.w.almustaqbal.ly/news/6044"
+            },
+            {
+              "label": "31 — Original source",
+              "url": "https://lana.gov.ly/post.php?id=370557&lang=ar"
+            },
+            {
+              "label": "32 — Original source",
+              "url": "https://www.aim-council.org/accidents-and-issues/accidents-and-issues/71051/"
+            },
+            {
+              "label": "33 — Original source",
+              "url": "https://epa.gov.kw/ar-KW/NewsArchive/Id/3627"
+            },
+            {
+              "label": "34 — Original source",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=17%2F11%2F2026&id=%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-58-%D8%A7%D9%84%D9%81-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1-%D9%88%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D9%86-2026"
+            },
+            {
+              "label": "35 — Original source",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=4%2F11%2F2026&id=اللجنة-الدايمة-لاتفاقية-سايتس-تثمن-جهود-قطر-الدولية-في-مكافحة-جرايم-الحياة-الفطرية"
+            },
+            {
+              "label": "36 — Original source",
+              "url": "https://officialgazette.gov.qa/legislations/0fb1ec3c-e766-4b49-8d88-1f0911617b29"
+            },
+            {
+              "label": "37 — Original source",
+              "url": "https://tourduvalat.org/en/actualites-en/launch-of-the-first-web-platform-dedicated-to-illegal-killing-of-birds-ikb-in-the-mediterranean/"
+            },
+            {
+              "label": "38 — Original source",
+              "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20831616-environnement"
+            },
+            {
+              "label": "39 — Original source",
+              "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/cites-importava-illegalmente-dal-marocco-avifauna-selvatica-denunciato"
+            },
+            {
+              "label": "40 — Original source",
+              "url": "https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا"
+            },
+            {
+              "label": "41 — Original source",
+              "url": "https://pnba.mr/comptage-des-gazelles-dorcas-au-pnba/"
+            },
+            {
+              "label": "42 — Original source",
+              "url": "https://www.eeaa.gov.eg/News/24179/Details"
+            }
+          ],
+          "photo_credit": "Photo sources: Syria’s Al-Thawra, 18 November; SPA and the relevant Saudi authorities; Sétif Forest Conservation, 30 November; MECShap, Hbaline 14 November and Dinniyeh 24 November; Libyan News Agency, 22 November; Petra, 4 November; Egyptian Environmental Affairs Agency, 9 November 2026.",
+          "ticker_title": "Sayd Arab Radar / November 2026 — Enforcement against violations and illegal trade, and the release of thousands of wild animals."
+        },
+        "fr": {
+          "title": "Radar arabe Sayd / Novembre 2026",
+          "subtitle": "Contrôles des infractions, lutte contre le commerce illégal et remise en liberté de milliers d’animaux sauvages.",
+          "meta_description": "Contrôles des infractions, lutte contre le commerce illégal et remise en liberté de milliers d’animaux sauvages. Annonces de novembre 2026 sur les contrôles, les lâchers et la protection de la faune dans les pays arabes.",
+          "sections": [
+            {
+              "paragraphs": [
+                "De la saisie de centaines de chardonnerets en Algérie au retour des faucons dans la vallée du Yarmouk en Syrie, l'actualité de la faune sauvage dans les pays arabes a conjugué, en novembre, application de la loi, sauvetage d'animaux et restauration des habitats. Parmi les faits marquants figurent la saisie de 743 chardonnerets à Sétif, celle de 107 animaux sauvages chassés dans sept affaires annoncées par les autorités saoudiennes, des opérations libanaises contre la chasse nocturne et les filets de capture, ainsi que des programmes de lâcher de gazelles, de suivi des oiseaux et de réglementation des permis de chasse.",
+                "Dans cette édition, le Radar arabe de Sayd rassemble les principales annonces des autorités officielles et des organisations de terrain au cours de novembre 2026, des saisies et remises en liberté à la reproduction, aux recensements et aux mesures législatives."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Les Forces spéciales de sécurité environnementale ont annoncé en novembre sept affaires de chasse sans permis à Médine, Haïl, dans la province Orientale et dans la Réserve royale de l'imam Turki ben Abdallah. Les saisies ont totalisé 107 animaux sauvages chassés, dix carabines à air comprimé et 1 367 munitions pour armes à air comprimé, auxquels s'ajoutent un pistolet et 645 munitions diverses.",
+                "Communiqué du 1er novembre — Médine : Personnes : 1 ; animaux sauvages chassés : 20 ; carabines à air comprimé : 2 ; munitions : 123 pour armes à air comprimé.",
+                "Communiqué du 3 novembre — Haïl : Personnes : 1 ; animaux sauvages chassés : 20 ; carabines à air comprimé : 1 ; munitions : 250 pour armes à air comprimé.",
+                "Communiqué du 5 novembre — Province Orientale : Personnes : 4 ; animaux sauvages chassés : 8 ; carabines à air comprimé : 1 ; munitions : 450 pour armes à air comprimé.",
+                "Communiqué du 8 novembre — Médine : Personnes : 1 ; animaux sauvages chassés : 30 ; carabines à air comprimé : 1 ; munitions : 44 pour armes à air comprimé.",
+                "Communiqué du 12 novembre — Haïl : Personnes : 2 ; animaux sauvages chassés : 19 ; carabines à air comprimé : 1 ; munitions : 500 pour armes à air comprimé.",
+                "Communiqué du 15 novembre — Province Orientale : Personnes : 3 ; animaux sauvages chassés : 6 ; carabines à air comprimé : 3 ; munitions : 645 diverses.",
+                "Communiqué du 19 novembre — Réserve royale de l'imam Turki ben Abdallah : Personnes : 1 ; animaux sauvages chassés : 4 ; carabines à air comprimé : 1.",
+                "Dans la Réserve royale du roi Salman ben Abdelaziz, l'autorité gestionnaire a annoncé, le 4 novembre, l'enregistrement de 296 espèces d'oiseaux. Elle a fait état, le 17 novembre, de deux naissances de gazelles d'Arabie observées au cours du mois. Le 26 novembre, les Forces spéciales de sécurité environnementale ont également annoncé l'interpellation de trois citoyens saoudiens entrés dans la réserve sans autorisation.",
+                "Dans le cadre des programmes consacrés à la faune sauvage, le ministère de l'Environnement, de l'Eau et de l'Agriculture a présenté le 26 novembre un bilan comprenant la réintroduction et la remise en liberté de plus de 10 731 animaux sauvages de plus de 80 espèces sur plus de 60 sites. Ce bilan fait également état de la régularisation et de la documentation de la situation légale de plus de 17 030 animaux, ainsi que de la délivrance de 68 298 licences et autorisations pour les activités liées à la faune sauvage via la plateforme « Fitri »."
+              ],
+              "heading": "Arabie saoudite : 107 animaux sauvages chassés dans sept affaires"
+            },
+            {
+              "paragraphs": [
+                "La Conservation des forêts de la wilaya de Sétif a annoncé, le 30 novembre, la saisie de 743 oiseaux désignés dans son communiqué comme des « chardonnerets épineux », dans un magasin de vente d'oiseaux d'ornement. L'opération a été menée par la circonscription forestière d'El Eulma en coordination avec la brigade de l'environnement et de l'urbanisme de la Sûreté nationale. Les procédures légales ont été engagées en présence d'officiers de police judiciaire et en coordination avec le procureur de la République."
+              ],
+              "heading": "Algérie : 743 chardonnerets saisis dans un magasin d'oiseaux à Sétif"
+            },
+            {
+              "paragraphs": [
+                "Des opérations conjointes des forces de sécurité, de l'Unité de lutte contre le braconnage et de ses partenaires ont concerné Naameh, le Koura, Arida, Bino et le Dinniyeh. Le Centre du Moyen-Orient pour la chasse durable et la lutte contre le braconnage, MECShap, a documenté des interpellations, des mises en fourrière de véhicules et des saisies d'armes et de matériel de chasse dans des publications des 5, 13 et 17 novembre.",
+                "Dans le Dinniyeh, le centre a annoncé le 24 novembre les résultats d'une opération du détachement d'investigation du Nord en coopération avec l'équipe APU–CABS. Elle a donné lieu à des interpellations, à la confiscation de fusils et d'équipements de chasse nocturne, ainsi qu'à l'établissement de dizaines de documents de sécurité.",
+                "À Hbaline–Jbeil, l'équipe de terrain, avec le concours de la brigade de Jbeil, a retiré 350 mètres carrés de filets illégaux de capture d'oiseaux, selon l'annonce de MECShap du 14 novembre.",
+                "À Mseilha, un signalement de chasseurs de Ras Nhach a conduit au sauvetage d'une hyène prise dans un piège à sangliers. L'intervention a été coordonnée avec le ministère de l'Agriculture et a mobilisé un vétérinaire pour soigner l'animal avant son retour dans la nature, selon l'article publié par Sayd le 17 novembre.",
+                "Concernant les munitions, l'armée libanaise a annoncé, le 28 novembre, la mise sous scellés d'une fabrique de cartouches de chasse à Jdita, d'un entrepôt lui appartenant à Shtoura et d'un commerce à Bourj al-Barajneh, après la découverte de cartouches non conformes aux spécifications légales.",
+                "Le mois a également apporté des changements aux droits de chasse, avec la publication au Journal officiel, le 5 novembre, des décisions 907 et 908 prises le 28 octobre. Elles fixent les droits des permis annuels et du timbre de chasse comme suit :",
+                "Permis annuel de chasse aux oiseaux — 6 000 000 livres libanaises.",
+                "Permis annuel de chasse au gibier à poil — 9 000 000 livres libanaises.",
+                "Timbre de chasse — 3 000 000 livres libanaises.",
+                "Une délégation de MECShap a également discuté avec le président du Parlement, Nabih Berri, du relèvement des amendes sanctionnant les infractions à la chasse, dans un article publié par Sayd le 23 novembre, dans le cadre des efforts visant à renforcer la dissuasion et la protection de la faune sauvage."
+              ],
+              "heading": "Liban : opérations contre la chasse nocturne et retrait de 350 mètres carrés de filets"
+            },
+            {
+              "paragraphs": [
+                "Neuf faucons ont retrouvé la nature dans la vallée du Yarmouk, dans le gouvernorat de Daraa, après des soins et une réhabilitation consécutifs à l'interception d'une tentative de trafic de rapaces au poste-frontière de Jousiyeh, en direction du Liban. L'interception et l'arrestation du conducteur ont été annoncées le 12 novembre, puis la remise en liberté des faucons le 18.",
+                "À Homs, la Direction de l'information a annoncé le 23 novembre le lâcher d'environ mille chardonnerets élégants à Dahr al-Qusayr après leur confiscation, dans le cadre d'une coopération entre la Direction de l'environnement et les services douaniers pour protéger la biodiversité et lutter contre le trafic d'oiseaux.",
+                "Sur le plan de l'application de la loi, le ministère de l'Administration locale et de l'Environnement a adressé, le 10 novembre, une circulaire aux gouverneurs pour lutter contre le braconnage pendant la migration automnale et engager les procédures légales contre les contrevenants, en coordination avec les autorités concernées."
+              ],
+              "heading": "Syrie : des faucons retrouvent le Yarmouk et environ mille chardonnerets la région de Homs"
+            },
+            {
+              "paragraphs": [
+                "Le ministère irakien de l'Intérieur a annoncé le 14 novembre que la police de l'environnement avait saisi 4 500 oiseaux et animaux sauvages depuis le début de 2026, dans le cadre de la lutte contre le braconnage et le trafic de faune sauvage.",
+                "Parallèlement, la police de l'environnement a fait état de son projet d'aménager des centres d'accueil pour les animaux confisqués dans les gouvernorats de Dhi Qar, d'Anbar, de Ninive et de Bagdad, dans des déclarations publiées le 11 novembre par le Réseau des médias irakiens. Ces déclarations mentionnent également environ 87 affaires de chasse et de pêche enregistrées durant l'année à Najaf et à Salah al-Din, comprenant des infractions de pêche par décharge électrique."
+              ],
+              "heading": "Irak : 4 500 oiseaux et animaux sauvages saisis en 2026"
+            },
+            {
+              "paragraphs": [
+                "Une interdiction de chasser les animaux et les oiseaux sauvages à Syrte et dans ses environs a été annoncée pour une durée de trois ans à compter de la décision. Elle couvre les espaces naturels, les zones côtières et les réserves, selon une information publiée le 5 novembre. Une annonce du 6 novembre a ensuite fait état d'un lâcher d'outardes houbara dans les réserves de Syrte.",
+                "Dans les vallées de Bani Walid, 20 gazelles ont été relâchées dans le cadre de la cinquième opération d'un programme de réintroduction, selon l'annonce de l'Agence de presse libyenne du 22 novembre."
+              ],
+              "heading": "Libye : interdiction de trois ans à Syrte et lâcher de 20 gazelles à Bani Walid"
+            },
+            {
+              "paragraphs": [
+                "Le ministère de l'Intérieur a annoncé l'interpellation de dix suspects et la saisie de six véhicules et de six oiseaux dans la réserve d'Oum Qoudair, dans une affaire d'entrée non autorisée et de dégradation de la réserve. Les mesures prises comprenaient la destruction des véhicules par compactage, la remise en liberté des oiseaux et le renvoi des suspects devant l'autorité compétente après leur placement à la prison centrale, selon le communiqué publié le 22 novembre par le Conseil des ministres arabes de l'Intérieur.",
+                "En matière de biodiversité, l'Autorité publique de l'environnement a annoncé le 5 novembre l'ajout du Guêpier d'Orient à la liste des oiseaux du Koweït."
+              ],
+              "heading": "Koweït : dix suspects interpellés et six oiseaux relâchés à Oum Qoudair"
+            },
+            {
+              "paragraphs": [
+                "Les indicateurs du secteur de la protection et des réserves naturelles pour le troisième trimestre de 2026 font état d'activités de réglementation du commerce de la faune sauvage, de soins et de reproduction. L'Agence de presse du Qatar a publié le 17 novembre le bilan du ministère de l'Environnement et du Changement climatique pour la période de juillet à septembre, comprenant les chiffres suivants :",
+                "Importation d'animaux sauvages vivants — 23 677 animaux.",
+                "Importation de produits, de dérivés et de spécimens naturalisés — 1 582 pièces.",
+                "Documents de voyage des faucons — 2 288 documents.",
+                "Enregistrement des données d'élevage des faucons — 12 opérations administratives.",
+                "Certificats CITES — 877 pour l'importation, 10 pour l'exportation, 269 pour la réexportation et 52 pour l'enregistrement des données.",
+                "Autorisations pour les espèces non inscrites à la CITES — 248 pour l'importation et 12 pour l'exportation.",
+                "Régulation des populations de mainates — Capture de 8 103 oiseaux.",
+                "Soins — 164 prestations administratives de traitement.",
+                "Examens — 24 animaux.",
+                "Reproduction en captivité — 31 naissances animales et 9 oiseaux éclos.",
+                "Patrouilles dans les réserves — 1 890 patrouilles.",
+                "Procédures dans les réserves — 330 infractions, 11 procès-verbaux et 191 autorisations.",
+                "Dans la lutte contre le trafic d'ivoire, une annonce du 4 novembre a fait état de la mise en œuvre de 93 % des actions du plan national adopté en 2018. L'évaluation officielle a indiqué une baisse de plus de 99 % des quantités d'ivoire illégal saisies dans d'autres pays et liées à des cargaisons ayant transité par le Qatar, par rapport aux huit années précédant le lancement du plan.",
+                "Le Journal officiel a par ailleurs publié, le 18 novembre, la loi n° 18 de 2026 relative au bien-être animal, promulguée le 4 novembre. Son article 16 traite des activités de chasse pratiquées avec des animaux et des rapaces, en exemptant les manifestations organisées par les institutions agréées et les personnes inscrites auprès d'associations ou d'institutions agréées de l'interdiction des combats d'animaux prévue par cet article."
+              ],
+              "heading": "Qatar : des milliers d'animaux et de documents dans le bilan du troisième trimestre"
+            },
+            {
+              "paragraphs": [
+                "Le lancement d'une plateforme méditerranéenne de documentation des mises à mort, captures et échanges illégaux d'oiseaux a été annoncé en novembre. Elle vise à harmoniser la collecte des preuves et à repérer les foyers d'infractions le long des voies migratoires.",
+                "Selon l'annonce de Tour du Valat du 17 novembre, la plateforme couvre huit pays : le Maroc, l'Algérie, la Tunisie, la Libye, l'Albanie, la Serbie, la Macédoine du Nord et la Turquie.",
+                "Le 23 novembre, l'agence Tunis Afrique Presse a présenté un protocole commun de suivi issu d'un atelier organisé en Tunisie du 16 au 18 octobre, dans le cadre des efforts visant à développer la coopération et le partage de données contre les atteintes aux oiseaux."
+              ],
+              "heading": "Tunisie et coopération méditerranéenne : une plateforme pour documenter les atteintes aux oiseaux"
+            },
+            {
+              "paragraphs": [
+                "Les autorités italiennes à Bologne ont confisqué des Merles noirs et des Rossignols philomèles transportés par un voyageur en provenance du Maroc, en raison de l'absence des autorisations et documents sanitaires requis. Le commandement des Carabiniers a précisé, dans son communiqué du 27 novembre, que les oiseaux avaient été placés en quarantaine avant d'être confiés à un centre de sauvegarde géré par la LIPU."
+              ],
+              "heading": "Maroc : des oiseaux confisqués à l'arrivée d'un vol à Bologne"
+            },
+            {
+              "paragraphs": [
+                "La Société royale pour la conservation de la nature et la Compagnie arabe de potasse ont lancé, le 4 novembre, un projet de restauration des boisements de tamaris dans la réserve de Fifa, au sud de la vallée du Jourdain, afin de soutenir les habitats du Moineau de la mer Morte et de l'Engoulevent de Nubie.",
+                "Le projet comprend des relevés sur la répartition, l'état sanitaire et la régénération naturelle des tamaris, une étude de l'incidence du pâturage et un renforcement du suivi des habitats."
+              ],
+              "heading": "Jordanie : restaurer les tamaris pour les oiseaux de Fifa"
+            },
+            {
+              "paragraphs": [
+                "Le Parc national du Banc d'Arguin a annoncé le 24 novembre un programme de recensement des gazelles dorcas sur l'île de Tidra, prévu du 21 au 26 novembre. Le travail a été réparti entre cinq équipes d'observation basées à Tessot et à Iwik, dans le cadre du suivi de la faune du parc."
+              ],
+              "heading": "Mauritanie : cinq équipes pour recenser les gazelles dorcas à Tidra"
+            },
+            {
+              "paragraphs": [
+                "L'Agence égyptienne des affaires environnementales a saisi deux tortues marines dans une poissonnerie de Minyat al-Nasr, dans le gouvernorat de Dakahlia, et les a transférées au centre de sauvetage des tortues marines de l'aire protégée d'Ashtoum al-Gamil, à Port-Saïd, selon son annonce du 9 novembre.",
+                "L'intervention comprenait l'examen, les soins et le marquage des deux tortues en vue de leur remise en liberté dans leur milieu naturel."
+              ],
+              "heading": "Égypte : deux tortues marines sauvées dans une poissonnerie"
+            }
+          ],
+          "sources": [
+            {
+              "label": "1 — Source originale",
+              "url": "https://www.spa.gov.sa/N2715390"
+            },
+            {
+              "label": "2 — Source originale",
+              "url": "https://www.spa.gov.sa/N2717138"
+            },
+            {
+              "label": "3 — Source originale",
+              "url": "https://www.spa.gov.sa/N2718770"
+            },
+            {
+              "label": "4 — Source originale",
+              "url": "https://spa.gov.sa/N2725086"
+            },
+            {
+              "label": "5 — Source originale",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-09.pdf"
+            },
+            {
+              "label": "6 — Source originale",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/PressReleases/PressFiles/2026-11-16.pdf"
+            },
+            {
+              "label": "7 — Source originale",
+              "url": "https://spa.gov.sa/ar/N2731572?type=news&uuid=N2731572"
+            },
+            {
+              "label": "8 — Source originale",
+              "url": "https://www.spa.gov.sa/N2718039"
+            },
+            {
+              "label": "9 — Source originale",
+              "url": "https://spa.gov.sa/N2729509"
+            },
+            {
+              "label": "10 — Source originale",
+              "url": "https://spa.gov.sa/N2736744"
+            },
+            {
+              "label": "11 — Source originale",
+              "url": "https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/mewa-sectors-development-indicators-2026.aspx"
+            },
+            {
+              "label": "12 — Source originale",
+              "url": "https://www.facebook.com/Cons.foret.setif/posts/pfbid0FX8Hw6EVsvwDpt6p5Ewon3kZv4kMu1fEFXNpj7MV6eNJD7k3uteyjwAZMvRmdB6gl"
+            },
+            {
+              "label": "13 — Source originale",
+              "url": "https://www.mecshap.org/articles/night-hunting-violations-addressed-in-naameh-suspects-arrested-vehicles-impounded-and-hunting-weapons-and-equipment-seized"
+            },
+            {
+              "label": "14 — Source originale",
+              "url": "https://www.mecshap.org/articles/night-hunting-crackdown-in-koura-arrests-vehicles-impounded-and-hunting-equipment-seized/ar"
+            },
+            {
+              "label": "15 — Source originale",
+              "url": "https://www.mecshap.org/articles/joint-operations-by-the-isf-north-investigation-unit-and-the-anti-poaching-unit-in-arida-and-bino"
+            },
+            {
+              "label": "16 — Source originale",
+              "url": "https://www.facebook.com/MECSHAP/posts/pfbid02j4RzVcoq6vRhTSHT84jCs13BkwsoptGbp8Zcc1sNUnFXctnZCwSmtRkqbwjGyXcFl"
+            },
+            {
+              "label": "17 — Source originale",
+              "url": "https://www.mecshap.org/articles/350-square-meters-of-illegal-bird-trapping-nets-removed-in-hbaline-jbeil"
+            },
+            {
+              "label": "18 — Source originale",
+              "url": "https://sayd-magazine.com/posts/المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026/index.html"
+            },
+            {
+              "label": "19 — Source originale",
+              "url": "https://lebarmy.gov.lb/ar/content/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%AE%D8%AA%D9%85-%D8%A8%D8%A7%D9%84%D8%B4%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D8%AE%D8%B1%D8%B7%D9%88%D8%B4-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D9%82-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A8%D9%8A%D8%B9%D9%87-%D9%81%D9%8A"
+            },
+            {
+              "label": "20 — Source originale",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma907-1.pdf"
+            },
+            {
+              "label": "21 — Source originale",
+              "url": "https://pcm.gov.lb/wp-content/uploads/2026/11/gz2026-j48-kma908-1.pdf"
+            },
+            {
+              "label": "22 — Source originale",
+              "url": "https://sayd-magazine.com/posts/وفد-مكشاب-بري-رفع-غرامات-الصيد-2026/index.html"
+            },
+            {
+              "label": "23 — Source originale",
+              "url": "https://sana.sy/locals/2633829/"
+            },
+            {
+              "label": "24 — Source originale",
+              "url": "https://sana.sy/en/syria/2359680/"
+            },
+            {
+              "label": "25 — Source originale",
+              "url": "https://www.homsmd.sy/news/fy-itar-aljhwd-almshtrkh-lhmayh-altnwa-alhywy-walhyah-albryh-qamt-mdyryh-albyeh-fy-hms-baltaawn-ma-alhyeh-alaamh-llmnafth-waljmark-mdyryh-aldhabth-aljmrkyh-almntqh-alwsta-bitlaq-nhw-1000-tyr-mn-tywr-alhswn-alawrasy-fy-byetha-altbyayh"
+            },
+            {
+              "label": "26 — Source originale",
+              "url": "https://sana.sy/locals/2631189/"
+            },
+            {
+              "label": "27 — Source originale",
+              "url": "https://t.me/moiiraqi/73996"
+            },
+            {
+              "label": "28 — Source originale",
+              "url": "https://news.imn.iq/42406-عقوبات-تصل-للسجن-3-سنوات-شرطة-البيئة-87-حالة-صيد-جائر-خلال-2026.html"
+            },
+            {
+              "label": "29 — Source originale",
+              "url": "https://www.lananews.com/ar/?p=511943"
+            },
+            {
+              "label": "30 — Source originale",
+              "url": "https://www.w.almustaqbal.ly/news/6044"
+            },
+            {
+              "label": "31 — Source originale",
+              "url": "https://lana.gov.ly/post.php?id=370557&lang=ar"
+            },
+            {
+              "label": "32 — Source originale",
+              "url": "https://www.aim-council.org/accidents-and-issues/accidents-and-issues/71051/"
+            },
+            {
+              "label": "33 — Source originale",
+              "url": "https://epa.gov.kw/ar-KW/NewsArchive/Id/3627"
+            },
+            {
+              "label": "34 — Source originale",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=17%2F11%2F2026&id=%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-58-%D8%A7%D9%84%D9%81-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1-%D9%88%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%85%D9%86-2026"
+            },
+            {
+              "label": "35 — Source originale",
+              "url": "https://qna.org.qa/ar-QA/news/news-details?date=4%2F11%2F2026&id=اللجنة-الدايمة-لاتفاقية-سايتس-تثمن-جهود-قطر-الدولية-في-مكافحة-جرايم-الحياة-الفطرية"
+            },
+            {
+              "label": "36 — Source originale",
+              "url": "https://officialgazette.gov.qa/legislations/0fb1ec3c-e766-4b49-8d88-1f0911617b29"
+            },
+            {
+              "label": "37 — Source originale",
+              "url": "https://tourduvalat.org/en/actualites-en/launch-of-the-first-web-platform-dedicated-to-illegal-killing-of-birds-ikb-in-the-mediterranean/"
+            },
+            {
+              "label": "38 — Source originale",
+              "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20831616-environnement"
+            },
+            {
+              "label": "39 — Source originale",
+              "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/cites-importava-illegalmente-dal-marocco-avifauna-selvatica-denunciato"
+            },
+            {
+              "label": "40 — Source originale",
+              "url": "https://pt1.petra.gov.jo/ar/upload/mobile/index.php/ar/news/البوتاس-العربية-والجمعية-الملكية-تطلقان-مشروعا-لتعافي-غابات-الإثل-في-فيفا"
+            },
+            {
+              "label": "41 — Source originale",
+              "url": "https://pnba.mr/comptage-des-gazelles-dorcas-au-pnba/"
+            },
+            {
+              "label": "42 — Source originale",
+              "url": "https://www.eeaa.gov.eg/News/24179/Details"
+            }
+          ],
+          "photo_credit": "Sources des photographies : Al-Thawra (Syrie), 18 novembre ; SPA et les autorités saoudiennes concernées ; Conservation des forêts de Sétif, 30 novembre ; MECShap, Hbaline le 14 novembre et Dinniyeh le 24 novembre ; Agence de presse libyenne, 22 novembre ; Petra, 4 novembre ; Agence égyptienne des affaires environnementales, 9 novembre 2026.",
+          "ticker_title": "Radar arabe Sayd / Novembre 2026 — Contrôles des infractions, lutte contre le commerce illégal et remise en liberté de milliers d’animaux sauvages."
+        }
+      },
+      "distribution": {
+        "placement": "lead",
+        "ticker": true
+      },
+      "related": [
+        "رادار-صيد-العربي-تشرين-الأول-2026",
+        "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور"
+      ]
+    }
+  ]
+}
