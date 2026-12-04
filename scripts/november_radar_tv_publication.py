@@ -45,6 +45,23 @@ def video_record(value, poster):
     return dict(id=ID, date=value['published'], published_at=value['published'], titles=value['titles'],
                 internal_href=TV_PATH+'#'+ANCHOR, image='data:image/jpeg;base64,'+base64.b64encode(poster).decode())
 
+def apply_channel_overlay(root, channel):
+    """Derive this one record without rewriting the historical inline channel file."""
+    root=Path(root)
+    if not (root/SOURCE).is_file():return channel
+    value=loads((root/SOURCE).read_text());validate(value,value['expected_base'])
+    import hashlib
+    poster=(root/POSTER).read_bytes()
+    require(hashlib.sha256(poster).hexdigest()==POSTER_HASH,'November poster changed')
+    require(ID not in [v['id'] for v in channel['videos']],'Duplicate November video')
+    result=copy.deepcopy(channel)
+    # Later publications remain ahead; retain every pre-existing relative order.
+    index=next((i for i,v in enumerate(result['videos']) if str(v.get('published_at',v.get('date','')))[:10]<=value['published']),len(result['videos']))
+    result['videos'].insert(index,video_record(value,poster))
+    result['approved_order'].insert(index,ID)
+    return result
+
+
 def native_card(value, lang, poster):
     from refresh_homepage_doors import render_card, channel_date
     v=video_record(value,poster)
@@ -69,11 +86,7 @@ def expected_changes(root, base, value, poster):
     require(c.sha256(read(CHANNEL))==value['expected_channel_sha256'],'TV channel source changed')
     old_channel=json.loads(read(CHANNEL).decode());require(old_channel['home_limit']==7,'Seven channel cards required')
     require(ID not in [v['id'] for v in old_channel['videos']],'Radar already exists')
-    channel=copy.deepcopy(old_channel);channel['videos'].insert(0,video_record(value,poster))
-    channel['approved_order'].insert(0,ID)
-    # Preserve the historical order instruction; prepend only this authorized release.
-    channel['order_approval']='Owner approved November Radar first on 4 December 2026; retain the seven-card limit and prior order of all older videos. '+old_channel['order_approval']
-    result={CHANNEL:(json.dumps(channel,ensure_ascii=False,indent=2)+'\n').encode()}
+    result={}
     for lang in LANGS:
         prefix='' if lang=='ar' else lang+'/'
         category='docs/'+prefix+TV_PATH
@@ -149,7 +162,7 @@ def check_published(root):
     root=Path(root);value=loads((root/SOURCE).read_text());validate(value,value['expected_base'])
     require(hashlib.sha256((root/VIDEO).read_bytes()).hexdigest()==VIDEO_HASH and (root/VIDEO).stat().st_size==VIDEO_BYTES,'Published video changed')
     poster=(root/POSTER).read_bytes();require(hashlib.sha256(poster).hexdigest()==POSTER_HASH,'Published poster changed')
-    channel=json.loads((root/CHANNEL).read_text())
+    channel=apply_channel_overlay(root,json.loads((root/CHANNEL).read_text()))
     records=[v for v in channel['videos'] if v['id']==ID]
     require(records==[video_record(value,poster)] and channel['home_limit']==7,'Radar channel record drift')
     visible=[v['id'] for v in channel['videos'][:7]]

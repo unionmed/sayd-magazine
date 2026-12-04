@@ -149,7 +149,8 @@ def check_published(root):
     root=Path(root);value=loads((root/SOURCE).read_text());validate(value,value['expected_base'])
     require(hashlib.sha256((root/VIDEO).read_bytes()).hexdigest()==VIDEO_HASH and (root/VIDEO).stat().st_size==VIDEO_BYTES,'Published video changed')
     poster=(root/POSTER).read_bytes();require(hashlib.sha256(poster).hexdigest()==POSTER_HASH,'Published poster changed')
-    channel=json.loads((root/CHANNEL).read_text())
+    from november_radar_tv_publication import apply_channel_overlay
+    channel=apply_channel_overlay(root,json.loads((root/CHANNEL).read_text()))
     records=[v for v in channel['videos'] if v['id']==ID]
     require(records==[video_record(value,poster)] and channel['home_limit']==7,'Radar channel record drift')
     visible=[v['id'] for v in channel['videos'][:7]]

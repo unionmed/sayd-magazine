@@ -32,7 +32,8 @@ def config():
     return json.loads(CONFIG.read_text())
 
 def channel_config():
-    c=json.loads((ROOT/'content/tv-channel.json').read_text())
+    from november_radar_tv_publication import apply_channel_overlay
+    c=apply_channel_overlay(ROOT,json.loads((ROOT/'content/tv-channel.json').read_text()))
     assert c['home_limit']==7 and len(c['videos'])>=7
     ids=[v['id'] for v in c['videos']]
     assert len(ids)==len(set(ids)), 'Duplicate channel video'

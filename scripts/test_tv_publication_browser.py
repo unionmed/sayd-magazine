@@ -35,7 +35,8 @@ def check_jiad_playback(browser, base, out):
     import jiad_tv_publication as jiad
     if not (ROOT/jiad.SOURCE).is_file():return
     record=jiad.check_published(ROOT)
-    channel=json.loads((ROOT/jiad.CHANNEL).read_text())
+    from november_radar_tv_publication import apply_channel_overlay
+    channel=apply_channel_overlay(ROOT,json.loads((ROOT/jiad.CHANNEL).read_text()))
     visible=[v['id'] for v in channel['videos'][:channel['home_limit']]]
     assert len(visible)==7
     results=[]
@@ -101,6 +102,80 @@ def check_jiad_playback(browser, base, out):
             finally:page.close()
     (out/'jiad-tv.json').write_text(json.dumps({'status':'passed','results':results},indent=2))
 
+def check_november_playback(browser, base, out):
+    """Exercise current channel placement and the approved vertical November video."""
+    from urllib.parse import unquote, urljoin
+    import november_radar_tv_publication as november
+    if not (ROOT/november.SOURCE).is_file():return
+    record=november.check_published(ROOT)
+    from november_radar_tv_publication import apply_channel_overlay
+    channel=apply_channel_overlay(ROOT,json.loads((ROOT/november.CHANNEL).read_text()))
+    visible=[v['id'] for v in channel['videos'][:channel['home_limit']]]
+    assert len(visible)==7
+    results=[]
+    for lang in november.LANGS:
+        prefix='' if lang=='ar' else '/'+lang
+        target=base+prefix+'/'+november.TV_PATH+'#'+november.ANCHOR
+        for width in (320,390,820,1440):
+            page=browser.new_page(viewport={'width':width,'height':900})
+            # Keep local assets/media, but never issue external analytics requests.
+            page.route('**/*',lambda route: route.continue_() if route.request.url.startswith(base+'/') else route.abort())
+            def open_from_home(screenshot=False):
+                assert unquote(page.url)==base+prefix+'/index.html'
+                cards=page.locator('[data-tv-group="sayd-channel"] article')
+                assert cards.count()==7
+                assert cards.evaluate_all('(nodes)=>nodes.map(n=>n.dataset.videoId)')==visible
+                card=page.locator('[data-tv-group="sayd-channel"] article[data-video-id="'+november.ID+'"]')
+                assert card.count()==int(november.ID in visible)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                if november.ID in visible:
+                    card.scroll_into_view_if_needed()
+                    page.wait_for_function('(id)=>{const i=document.querySelector(\'[data-video-id="\'+id+\'"] img\');return i && i.complete && i.naturalWidth>0}',arg=november.ID)
+                    assert card.locator('img').evaluate('(i)=>i.complete && i.naturalWidth>0')
+                    assert card.locator('h3 a').inner_text()==record['titles'][lang]
+                    assert unquote(urljoin(page.url,card.locator('h3 a').get_attribute('href')))==target
+                    if screenshot:card.screenshot(path=str(out/f'november-{lang}-{width}-home-card.png'))
+                    card.locator('h3 a').click()
+                else:
+                    # Approved future rotation may remove Jiad from the seven cards.
+                    if screenshot:page.screenshot(path=str(out/f'november-{lang}-{width}-home-archive-only.png'))
+                    page.goto(target,wait_until='domcontentloaded')
+            def play_archive():
+                section=page.locator('section[data-november-radar-video="'+november.ID+'"]')
+                section.wait_for();assert section.count()==1
+                assert unquote(page.url)==target
+                assert section.locator('h2').inner_text()==record['titles'][lang]
+                assert section.locator('p').first.inner_text()==record['description'][lang]
+                assert november.ARTICLE[lang] in section.locator('p a').get_attribute('href')
+                video=section.locator('video')
+                video.evaluate('(v)=>{v.muted=true;v.load()}')
+                page.wait_for_function('(()=>{const v=document.querySelector("[data-november-radar-video] video");return v.readyState>=1||v.error})()')
+                facts=video.evaluate('(v)=>({duration:v.duration,width:v.videoWidth,height:v.videoHeight,src:v.currentSrc,controls:v.controls,inline:v.playsInline,error:v.error&&v.error.message})')
+                assert not facts['error'] and facts['controls'] and facts['inline']
+                assert abs(facts['duration']-51)<0.1 and (facts['width'],facts['height'])==(1080,1920),facts
+                assert facts['src']==base+'/'+november.VIDEO[5:]
+                video.evaluate('(v)=>{v.currentTime=0;return v.play()}')
+                page.wait_for_function('document.querySelector("[data-november-radar-video] video").currentTime>0.2')
+                video.evaluate('(v)=>v.pause()');assert video.evaluate('(v)=>v.paused')
+                section.scroll_into_view_if_needed()
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+                return section,facts
+            try:
+                page.goto(base+prefix+'/index.html',wait_until='domcontentloaded')
+                open_from_home(screenshot=True)
+                section,facts=play_archive()
+                section.screenshot(path=str(out/f'november-{lang}-{width}-player.png'))
+                page.go_back(wait_until='domcontentloaded')
+                open_from_home()
+                play_archive()
+                results.append({'language':lang,'viewport':width,'visible_on_homepage':november.ID in visible,'video':facts,'playback':'passed','history_navigation':'passed','reopen_playback':'passed'})
+            except Exception as exc:
+                (out/f'november-{lang}-{width}-failure.json').write_text(json.dumps({'error':str(exc),'url':page.url,'results':results},indent=2))
+                page.screenshot(path=str(out/f'november-{lang}-{width}-failure.png'))
+                raise
+            finally:page.close()
+    (out/'november-tv.json').write_text(json.dumps({'status':'passed','results':results},indent=2))
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--output',required=True);args=parser.parse_args()
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
@@ -110,8 +185,12 @@ def main():
     head=c.git(ROOT,'rev-parse','HEAD').decode().strip()
     message=c.git(ROOT,'show','-s','--format=%B',head).decode().strip()
     if message.endswith('Sayd-Publication-Request: v1\nDistribution-Review-Scope: true'):
+        import november_radar_tv_publication as november
         import jiad_tv_publication as jiad
-        if (ROOT/jiad.SOURCE).is_file() and c.git(ROOT,'diff','--name-only',head+'^',head,'--',jiad.SOURCE).strip():
+        if (ROOT/november.SOURCE).is_file() and c.git(ROOT,'diff','--name-only',head+'^',head,'--',november.SOURCE).strip():
+            november_record=november.loads((ROOT/november.SOURCE).read_text())
+            november.source_input(ROOT,november_record['expected_base'],head)
+        elif (ROOT/jiad.SOURCE).is_file() and c.git(ROOT,'diff','--name-only',head+'^',head,'--',jiad.SOURCE).strip():
             jiad_record=jiad.loads((ROOT/jiad.SOURCE).read_text())
             jiad.source_input(ROOT,jiad_record['expected_base'],head)
         else:
@@ -173,6 +252,7 @@ def main():
                     results.append({'language':lang,'viewport':width,'video':facts,'history_navigation':'passed'})
                     page.close()
             check_jiad_playback(browser,base,out)
+            check_november_playback(browser,base,out)
             browser.close()
     finally:server.shutdown()
     (out/'native-tv.json').write_text(json.dumps({'status':'passed','results':results},indent=2))
