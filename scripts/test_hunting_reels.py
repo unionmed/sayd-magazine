@@ -49,10 +49,11 @@ def check_reels():
     # Validate each explicitly supported insertion before removing only its
     # record for the unchanged historical order assertions below.
     import radar_tv_publication as radar
+    import november_radar_tv_publication as november
     import jiad_tv_publication as jiad
     visible=[v['id'] for v in channel['videos'][:7]]
     has_native=False
-    for native in (jiad, radar):
+    for native in (november, jiad, radar):
         if (ROOT/native.SOURCE).exists():
             native.check_published(ROOT)
             channel=dict(channel, videos=[v for v in channel['videos'] if v['id']!=native.ID])
