@@ -51,6 +51,7 @@ def check_reels():
     import radar_tv_publication as radar
     import november_radar_tv_publication as november
     import jiad_tv_publication as jiad
+    channel=november.apply_channel_overlay(ROOT,channel)
     visible=[v['id'] for v in channel['videos'][:7]]
     has_native=False
     for native in (november, jiad, radar):

@@ -147,7 +147,7 @@ def validate_report(site, report, expected_base, expected_source, expected_compi
                 'Exact approved maintenance required for update registry')
         require({e['path'] for e in report['changes']} == set(registry_outputs), 'Exact update registry maintenance outputs required')
     radar_outputs = None
-    if any(e.get('path') == 'content/tv-channel.json' for e in report['changes']):
+    if any(e.get('path') in {'content/tv-channel.json', 'content/tv-publications/arab-radar-november-2026-video.json'} for e in report['changes']):
         import radar_tv_publication, jiad_tv_publication, november_radar_tv_publication
         module = november_radar_tv_publication if any(e.get('path') == november_radar_tv_publication.SOURCE for e in report['changes']) else jiad_tv_publication if any(e.get('path') == jiad_tv_publication.SOURCE for e in report['changes']) else radar_tv_publication
         _, radar_outputs = module.source_input(site, expected_base, expected_source)

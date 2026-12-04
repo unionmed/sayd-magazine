@@ -36,8 +36,9 @@ class RadarTVTests(unittest.TestCase):
             self.assertIn(tv.ARTICLE[lang],node.xpath('.//a/@href')[-1])
     def test_exact_seven_home_cards_and_unchanged_archive(self):
         changes=tv.expected_changes(ROOT,BASE,self.value,self.poster)
-        self.assertEqual(set(changes),{tv.CHANNEL,*('docs/'+p+x for p in ('','en/','fr/') for x in ('index.html',tv.TV_PATH))})
-        old=json.loads(c.git(ROOT,'show',BASE+':'+tv.CHANNEL));new=json.loads(changes[tv.CHANNEL])
+        self.assertEqual(set(changes),{*('docs/'+p+x for p in ('','en/','fr/') for x in ('index.html',tv.TV_PATH))})
+        old=json.loads(c.git(ROOT,'show',BASE+':'+tv.CHANNEL));new=dict(old,videos=[tv.video_record(self.value,self.poster)]+old['videos'],approved_order=[tv.ID]+old['approved_order'])
+        self.assertNotIn(tv.CHANNEL,changes)
         self.assertEqual(new['videos'][1:],old['videos']);self.assertEqual(new['approved_order'][1:],old['approved_order'])
         self.assertEqual(new['home_limit'],7)
         import re
@@ -55,23 +56,21 @@ class RadarTVTests(unittest.TestCase):
             self.assertEqual(changes[path].decode().replace(tv.player(self.value,lang),'',1),old)
     def test_stale_channel_rejected(self):
         with self.assertRaises(ValueError):tv.expected_changes(ROOT,BASE,dict(self.value,expected_channel_sha256='a'*64),self.poster)
-    def test_future_approved_rotation_not_permanently_pinned(self):
-        value=dict(self.value,poster_sha256=c.sha256(self.poster))
-        with patch.object(tv,'POSTER_HASH',c.sha256(self.poster)),patch.object(tv,'VIDEO_HASH',c.sha256(b'video')),patch.object(tv,'VIDEO_BYTES',5):
-            changes=tv.expected_changes(ROOT,BASE,value,self.poster)
-            with tempfile.TemporaryDirectory() as d:
-                root=Path(d)
-                for p,data in dict(changes,**{tv.SOURCE:json.dumps(value).encode(),tv.POSTER:self.poster,tv.VIDEO:b'video'}).items():
-                    q=root/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes(data)
-                tv.check_published(root)
-                channel=json.loads((root/tv.CHANNEL).read_text());radar=channel['videos'].pop(0);channel['videos'].append(radar)
-                channel['approved_order']=[v['id'] for v in channel['videos']]
-                (root/tv.CHANNEL).write_text(json.dumps(channel))
-                # Restore the previous approved seven homepage cards; archive player remains.
-                for prefix in ('','en/','fr/'):
-                    path='docs/'+prefix+'index.html'
-                    (root/path).write_bytes(c.git(ROOT,'show',BASE+':'+path))
-                tv.check_published(root)
+    def test_overlay_preserves_raw_channel_and_keeps_later_videos_ahead(self):
+        poster=self.poster;value=dict(self.value,poster_sha256=c.sha256(poster))
+        old=json.loads(c.git(ROOT,'show',BASE+':'+tv.CHANNEL))
+        future=dict(old['videos'][0],id='future-video',published_at='2026-12-05')
+        old['videos'].insert(0,future);old['approved_order'].insert(0,'future-video')
+        original=copy.deepcopy(old)
+        with tempfile.TemporaryDirectory() as d,patch.object(tv,'POSTER_HASH',c.sha256(poster)):
+            root=Path(d)
+            for p,data in {tv.SOURCE:json.dumps(value).encode(),tv.POSTER:poster}.items():
+                q=root/p;q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes(data)
+            new=tv.apply_channel_overlay(root,old)
+            self.assertEqual(old,original)
+            self.assertEqual([v['id'] for v in new['videos'][:2]],['future-video',tv.ID])
+            self.assertEqual(new['videos'][2:],old['videos'][1:])
+            self.assertEqual(new['home_limit'],7)
 
     def test_request_routes_radar_before_legacy_native(self):
         import publication_request as r
@@ -80,8 +79,8 @@ class RadarTVTests(unittest.TestCase):
 
     def test_report_cannot_expand_channel_scope(self):
         # A channel change must be reconstructed by the exact source-only module.
-        report={'schema':c.SCHEMA,'base_commit':BASE,'source_commit':'b'*40,'compiler_commit':BASE,'policy':{'allow_distribution':True},'changes':[{'path':tv.CHANNEL},{'path':tv.SOURCE}]}
+        report={'schema':c.SCHEMA,'base_commit':BASE,'source_commit':'b'*40,'compiler_commit':BASE,'policy':{'allow_distribution':True},'changes':[{'path':tv.SOURCE}]}
         report['plan_sha256']=c.sha256(c.canonical(report))
         with patch.object(tv,'source_input',side_effect=ValueError('not exact source')):
-            with self.assertRaises(ValueError):c.validate_report(ROOT,report,BASE,'b'*40,BASE,True)
+            with self.assertRaisesRegex(ValueError,'not exact source'):c.validate_report(ROOT,report,BASE,'b'*40,BASE,True)
 if __name__=='__main__':unittest.main()
