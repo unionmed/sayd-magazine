@@ -1,0 +1,19 @@
+{
+  "schema": "sayd-november-radar-tv-publication-v1",
+  "id": "arab-radar-november-2026-video",
+  "expected_base": "d8e8c6b1ae64d9668eb0175a48b25651a900f0c9",
+  "approval_reference": "private:owner-radar-video-social-tv-20261204",
+  "published": "2026-12-04",
+  "titles": {
+    "ar": "رادار صيد العربي / نوفمبر 2026",
+    "en": "Sayd Arab Radar / November 2026",
+    "fr": "Radar arabe Sayd / Novembre 2026"
+  },
+  "description": {
+    "ar": "أبرز أرقام الصيد والحياة البرية في الدول العربية خلال نوفمبر 2026. شاهد الفيديو واقرأ التقرير الكامل.",
+    "en": "Key hunting and wildlife figures from Arab countries in November 2026. Watch the video and read the full report.",
+    "fr": "Les principaux chiffres de la chasse et de la faune dans les pays arabes en novembre 2026. Regardez la vidéo et lisez le rapport complet."
+  },
+  "poster_sha256": "f23ae915c2a7901fbcab1260ccf0a947bedaf4b6ac5b5e5d6a829ca30cfd3125",
+  "expected_channel_sha256": "ff243892415f0e0d0c82f3bc9eaf4d6f58de59a8116dc9a486a5ad9d53868e33"
+}
