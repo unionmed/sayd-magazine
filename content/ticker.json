@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
+      "titles": {
+        "ar": "أكسل هيرشفيلد لـ«صيد»: فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين",
+        "en": "Axel Hirschfeld to Sayd: more trapping nets dismantled in Lebanon than collected in Italy and Cyprus over two years",
+        "fr": "Axel Hirschfeld à Sayd : plus de filets démontés au Liban que collectés en Italie et à Chypre en deux ans"
+      },
+      "title": "أكسل هيرشفيلد لـ«صيد»: فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين"
+    },
+    {
       "slug": "رادار-صيد-العربي-نوفمبر-2026",
       "titles": {
         "ar": "رادار صيد العربي / نوفمبر 2026 — ضبط مخالفات ومكافحة الاتجار غير القانوني واطلاق الاف الطيور.",
@@ -81,15 +90,6 @@
         "fr": "Jbeil : retrait de 350 mètres carrés de filets de chasse illégaux à Hbaline."
       },
       "title": "جبيل: إزالة 350 مترًا مربعًا من شباك الصيد غير القانونية في حبالين."
-    },
-    {
-      "slug": "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
-      "titles": {
-        "ar": "توقيف مخالفين وحجز سيارات وضبط أسلحة ومعدات صيد في الكورة- شمال لبنان",
-        "en": "Suspects arrested, vehicles impounded and hunting weapons and equipment seized in Koura, North Lebanon",
-        "fr": "Interpellations, véhicules immobilisés et armes et matériel de chasse saisis dans le Koura, au Liban-Nord"
-      },
-      "title": "توقيف مخالفين وحجز سيارات وضبط أسلحة ومعدات صيد في الكورة- شمال لبنان"
     }
   ]
 }
