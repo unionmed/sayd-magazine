@@ -1,21 +1,21 @@
 {
   "memory_after_door": "science",
   "featured": [
+    "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
     "رادار-صيد-العربي-نوفمبر-2026",
     "لبنان-رسوم-رخص-الصيد-والطابع-2026",
     "العين-الصيد-والفروسية-2026",
-    "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
-    "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026"
+    "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور"
   ],
   "latest": [
     "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
+    "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
     "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
     "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
     "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
     "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
     "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
-    "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs",
-    "رادار-صيد-العربي-تشرين-الأول-2026"
+    "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs"
   ],
   "omit_from_home": [
     "صيد-تعود-بحلة-جديدة-ورؤية-اوسع",
@@ -523,8 +523,8 @@
       "بطولة-السلوقي-العربي-العين-الظفرة-2026-2027",
       "ليبيا-حظر-الصيد-في-سرت-ثلاث-سنوات",
       "كرنفال-دبي-ميدان-2026-2027",
-      "بن-حرمش-دارك-سافرون-بريدرز-كاب-2026",
-      "الصيد-السياحي-في-مصر-والعراق-والأردن"
+      "رادار-صيد-العربي-تشرين-الأول-2026",
+      "بن-حرمش-دارك-سافرون-بريدرز-كاب-2026"
     ],
     "رماية وعتاد": [
       "أسلحة-الصيد-في-معرض-الرياض-2026",
@@ -553,8 +553,8 @@
       "arabian-saluki-championship-al-ain-al-dhafra-2026-2027",
       "libya-sirte-three-year-hunting-ban",
       "dubai-racing-carnival-2026-2027",
-      "bin-harmash-dark-saffron-breeders-cup-2026",
-      "hunting-tourism-egypt-iraq-jordan"
+      "sayd-arab-radar-october-2026",
+      "bin-harmash-dark-saffron-breeders-cup-2026"
     ],
     "Shooting & Gear": [
       "riyadh-hunting-firearms-exhibition-2026",
@@ -662,22 +662,22 @@
   ],
   "taxonomy_note": "قوانين is for legislative hunting-law texts only. Season open/close executive decisions stay under صيد. Do not recategorize season stories into قوانين. While the قوانين landing has no post-2022 texts, it stays out of nav, the footer category cloud, and the sitemap. The door returns when those texts exist.",
   "ia_slots": {
-    "main": "رادار-صيد-العربي-نوفمبر-2026",
+    "main": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
     "important": [
+      "رادار-صيد-العربي-نوفمبر-2026",
       "لبنان-رسوم-رخص-الصيد-والطابع-2026",
       "العين-الصيد-والفروسية-2026",
-      "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
-      "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026"
+      "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور"
     ],
     "latest": [
       "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
+      "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
       "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
       "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
       "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
       "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
       "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
-      "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs",
-      "رادار-صيد-العربي-تشرين-الأول-2026"
+      "الناعمة-إزالة-مخالفات-الصيد-الليلي-استقصاء-apu-cabs"
     ]
   },
   "ia_door_sections": [
@@ -690,8 +690,8 @@
         "بطولة-السلوقي-العربي-العين-الظفرة-2026-2027",
         "ليبيا-حظر-الصيد-في-سرت-ثلاث-سنوات",
         "كرنفال-دبي-ميدان-2026-2027",
-        "بن-حرمش-دارك-سافرون-بريدرز-كاب-2026",
-        "الصيد-السياحي-في-مصر-والعراق-والأردن"
+        "رادار-صيد-العربي-تشرين-الأول-2026",
+        "بن-حرمش-دارك-سافرون-بريدرز-كاب-2026"
       ]
     },
     {
@@ -1054,7 +1054,8 @@
     "العين-الصيد-والفروسية-2026": "hunting",
     "لبنان-رسوم-رخص-الصيد-والطابع-2026": "hunting",
     "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة": "science",
-    "رادار-صيد-العربي-نوفمبر-2026": "hunting"
+    "رادار-صيد-العربي-نوفمبر-2026": "hunting",
+    "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة": "hunting"
   },
   "demotion": "Approved trafficking main lead. Former main retained beneath main alongside Riyadh, Adonis and European warning, ordered by original publication date; displaced Malwah moved into eight Updates.",
   "approved_home_repeats": [],
@@ -1073,6 +1074,7 @@
     "tv_selections": 3
   },
   "ticker_slugs": [
+    "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
     "رادار-صيد-العربي-نوفمبر-2026",
     "لبنان-رسوم-رخص-الصيد-والطابع-2026",
     "العين-الصيد-والفروسية-2026",
@@ -1081,8 +1083,7 @@
     "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026",
     "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
     "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
-    "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
-    "الكورة-توقيف-مخالفين-الصيد-الليلي-2026"
+    "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026"
   ],
   "card_image_overrides": {
     "الصمت-الذي-يتكلمه-الخيل": {
@@ -3301,11 +3302,28 @@
         "en": "A falcon released in the Yarmouk Valley, from the images published with the 18 November announcement.",
         "fr": "Remise en liberté d'un faucon dans la vallée du Yarmouk, parmi les images publiées avec le communiqué du 18 novembre."
       }
+    },
+    "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة": {
+      "image": "media/publications/axel-hirschfeld-cabs-interview-20261209/cover.jpg",
+      "position": "50% 50%",
+      "alt": {
+        "ar": "أكسل هيرشفيلد يحمل منظارًا خلال نشاط ميداني.",
+        "en": "Axel Hirschfeld with binoculars during fieldwork.",
+        "fr": "Axel Hirschfeld, jumelles à la main, sur le terrain."
+      }
     }
   },
   "tv_channel_config": "content/tv-channel.json",
   "video_cards": {},
   "ticker_entries": [
+    {
+      "slug": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
+      "titles": {
+        "ar": "أكسل هيرشفيلد لـ«صيد»: فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين",
+        "en": "Axel Hirschfeld to Sayd: more trapping nets dismantled in Lebanon than collected in Italy and Cyprus over two years",
+        "fr": "Axel Hirschfeld à Sayd : plus de filets démontés au Liban que collectés en Italie et à Chypre en deux ans"
+      }
+    },
     {
       "slug": "رادار-صيد-العربي-نوفمبر-2026",
       "titles": {
@@ -3376,14 +3394,6 @@
         "ar": "جبيل: إزالة 350 مترًا مربعًا من شباك الصيد غير القانونية في حبالين.",
         "en": "Jbeil: 350 square metres of illegal hunting nets removed in Hbaline.",
         "fr": "Jbeil : retrait de 350 mètres carrés de filets de chasse illégaux à Hbaline."
-      }
-    },
-    {
-      "slug": "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
-      "titles": {
-        "ar": "توقيف مخالفين وحجز سيارات وضبط أسلحة ومعدات صيد في الكورة- شمال لبنان",
-        "en": "Suspects arrested, vehicles impounded and hunting weapons and equipment seized in Koura, North Lebanon",
-        "fr": "Interpellations, véhicules immobilisés et armes et matériel de chasse saisis dans le Koura, au Liban-Nord"
       }
     }
   ],
