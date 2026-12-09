@@ -42,7 +42,17 @@ for (const [lang,label] of [['ar','مقابلات'],['en','Interviews'],['fr','E
  const matches=search(rows,'',{category:label});
  assert.equal(matches.length,expected.length);
  assert.deepEqual(matches.map(row=>decodeURIComponent(row.url).split('/').filter(Boolean).at(-1)).sort(),expected);
- assert.equal(search(rows,'CABS',{category:label,year:'2026'}).length,2);
+ // The approved interview corpus grows; verify identities instead of freezing
+ // the historical two-result count. Derive the oracle from raw registry/index
+ // records, independently of prepare/search and their category/year filtering.
+ const eligible2026=new Set(eligible.filter(row=>row.published_at.startsWith('2026-')).map(row=>row.languages[lang]));
+ const expectedCabs=data.articles.filter(article=>
+  eligible2026.has(decodeURIComponent(article.url).split('/').filter(Boolean).at(-1)) &&
+  article.date.startsWith('2026-') &&
+  /\bcabs\b/i.test([article.title,article.body,article.keywords].join(' '))
+ ).map(article=>article.url).sort();
+ assert(expectedCabs.length>=2,'Retain the existing approved CABS interviews');
+ assert.deepEqual(search(rows,'CABS',{category:label,year:'2026'}).map(row=>row.url).sort(),expectedCabs);
  assert.equal(data.categories.length,11);
  assert(data.categories.every(value=>!value.includes(' · ')));
 }
