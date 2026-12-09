@@ -1,0 +1,399 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "axel-hirschfeld-cabs-interview-20261209",
+  "expected_base": "7597c22396df1730a50f1caf971df6f5265de9c0",
+  "approval_reference": "private:nayef-axel-interview-cover-publish-20261209",
+  "bank_search_reference": "Reviewed saved Axel preparation package libfile_b0a97a58cd50819191ceeef51a1ce99f with its four original editor-supplied photographs; confirmed originating forwarded email 1a228717038d5ac7. Drive searches for Sayd picture for use and Axel returned no accessible matching bank items. Selected supplied binoculars cover and two fieldwork originals; formal portrait retained in source package; no substitute or external event image.",
+  "photos": [
+    {
+      "id": "cover",
+      "path": "docs/media/publications/axel-hirschfeld-cabs-interview-20261209/cover.jpg",
+      "sha256": "9834260af1f8d00c8391d26a6c071bfcddbcee6e084f8cd17f7ab716dc5f1267",
+      "source_sha256": "9834260af1f8d00c8391d26a6c071bfcddbcee6e084f8cd17f7ab716dc5f1267",
+      "source_reference": "Original 1002732300.jpg, supplied by Editor-in-Chief Adonis El Khatib for the Axel interview, forwarded by Nayef; Gmail message 1a228717038d5ac7; preserved byte-for-byte in libfile_b0a97a58cd50819191ceeef51a1ce99f.",
+      "rights": {
+        "status": "permission",
+        "statement": "Photographs supplied by the editor-in-chief as the editorial materials for this interview, selected and expressly authorised by Nayef for this publication. Permission is limited to illustrating this interview; no ownership, open licence, photographer identity, location, event date or unrestricted reuse is claimed.",
+        "evidence_reference": "private:nayef-axel-interview-cover-publish-20261209; private:adonis-supplied-axel-photos-gmail-1a228717038d5ac7"
+      },
+      "alt": {
+        "ar": "أكسل هيرشفيلد يحمل منظارًا خلال نشاط ميداني.",
+        "en": "Axel Hirschfeld with binoculars during fieldwork.",
+        "fr": "Axel Hirschfeld, jumelles à la main, sur le terrain."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "raptor-care",
+      "path": "docs/media/publications/axel-hirschfeld-cabs-interview-20261209/raptor-care.jpg",
+      "sha256": "5c294125096dcc8f94f16a7b8abae4751bdbabbac7a13b3ffbd09162ebc644e2",
+      "source_sha256": "5c294125096dcc8f94f16a7b8abae4751bdbabbac7a13b3ffbd09162ebc644e2",
+      "source_reference": "Original 1002732302.jpg, supplied by Editor-in-Chief Adonis El Khatib for the Axel interview, forwarded by Nayef; Gmail message 1a228717038d5ac7; preserved byte-for-byte in libfile_b0a97a58cd50819191ceeef51a1ce99f.",
+      "rights": {
+        "status": "permission",
+        "statement": "Photographs supplied by the editor-in-chief as the editorial materials for this interview, selected and expressly authorised by Nayef for this publication. Permission is limited to illustrating this interview; no ownership, open licence, photographer identity, location, event date or unrestricted reuse is claimed.",
+        "evidence_reference": "private:nayef-axel-interview-cover-publish-20261209; private:adonis-supplied-axel-photos-gmail-1a228717038d5ac7"
+      },
+      "alt": {
+        "ar": "أكسل هيرشفيلد يعتني بطائر جارح خلال العمل الميداني.",
+        "en": "Axel Hirschfeld caring for a raptor during fieldwork.",
+        "fr": "Axel Hirschfeld apporte des soins à un rapace sur le terrain."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    },
+    {
+      "id": "fieldwork",
+      "path": "docs/media/publications/axel-hirschfeld-cabs-interview-20261209/fieldwork.jpg",
+      "sha256": "bca747597350b57141d21af38b7a4ef301b906fb8217d6c680a454352eeeda9d",
+      "source_sha256": "bca747597350b57141d21af38b7a4ef301b906fb8217d6c680a454352eeeda9d",
+      "source_reference": "Original 1002732303.jpg, supplied by Editor-in-Chief Adonis El Khatib for the Axel interview, forwarded by Nayef; Gmail message 1a228717038d5ac7; preserved byte-for-byte in libfile_b0a97a58cd50819191ceeef51a1ce99f.",
+      "rights": {
+        "status": "permission",
+        "statement": "Photographs supplied by the editor-in-chief as the editorial materials for this interview, selected and expressly authorised by Nayef for this publication. Permission is limited to illustrating this interview; no ownership, open licence, photographer identity, location, event date or unrestricted reuse is claimed.",
+        "evidence_reference": "private:nayef-axel-interview-cover-publish-20261209; private:adonis-supplied-axel-photos-gmail-1a228717038d5ac7"
+      },
+      "alt": {
+        "ar": "أكسل هيرشفيلد ورجل آخر يحملان طائرًا جارحًا بأجنحة ممدودة.",
+        "en": "Axel Hirschfeld and another man holding a raptor with its wings spread.",
+        "fr": "Axel Hirschfeld et un autre homme tiennent un rapace aux ailes déployées."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
+        "en": "axel-hirschfeld-cabs-lebanon-interview",
+        "fr": "axel-hirschfeld-cabs-liban-entretien"
+      },
+      "published": "2026-12-09",
+      "author": {
+        "ar": "حوار: رئيس التحرير أدونيس الخطيب",
+        "en": "Interview: Editor-in-Chief Adonis El Khatib",
+        "fr": "Entretien : Adonis El Khatib, rédacteur en chef"
+      },
+      "primary_door": "hunting",
+      "archives": [
+        "hunting"
+      ],
+      "kind": "article",
+      "format": "interview",
+      "photos": [
+        "cover",
+        "raptor-care",
+        "fieldwork"
+      ],
+      "photo_placements": [
+        {
+          "photo_id": "raptor-care",
+          "after_section": 3
+        },
+        {
+          "photo_id": "fieldwork",
+          "after_section": 6
+        }
+      ],
+      "translations": {
+        "ar": {
+          "title": "فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين",
+          "kicker": "أكسل هيرشفيلد في حوار خاص مع «صيد»",
+          "subtitle": "مسؤول الإعلام وعضو مجلس إدارة CABS يتحدث عن المتطوعين، وشراكة «مكشاب» والصيادين المسؤولين، ودور قوى الأمن الداخلي في حماية الطيور المهاجرة.",
+          "meta_description": "حوار خاص مع أكسل هيرشفيلد من CABS عن حماية الطيور المهاجرة، وشراكة مكشاب والصيادين المسؤولين وقوى الأمن الداخلي، وتحديات العمل في لبنان.",
+          "sections": [
+            {
+              "paragraphs": [
+                "لا يمكن الحديث عن مكافحة الصيد الجائر في العالم من دون أن يُذكر اسم منظمة CABS، ولا يمكن الحديث عن هذه المنظمة من دون التوقف عند أكسل هيرشفيلد، الرجل الذي مهّد لدخولها إلى لبنان عبر التعاون مع جمعية حماية الطبيعة في لبنان (SPNL)، ثم أسّس لشراكة استراتيجية مع مركز الشرق الأوسط للصيد المستدام ومكافحة الصيد الجائر «مكشاب» (MECSHAP).",
+                "ما يميّز أكسل ليس شغفه الاستثنائي بحماية الطيور فحسب، بل أيضًا حرصه على التعلّم المستمر، واستعداده لفهم الواقع الذي يعمل فيه، والتكيّف مع خصوصيات كل بيئة وجغرافيا وثقافة.",
+                "إنه واحد من أولئك المناضلين الحقيقيين من أجل حماية الطيور، الذين يخوضون معاركهم في الميدان، في قلب الحدث. وفي هذا اللقاء الخاص مع «صيد»، نتعرّف إلى تجربته ورؤيته لمستقبل مكافحة الصيد الجائر في لبنان والعالم."
+              ]
+            },
+            {
+              "heading": "المتطوعون... أصحاب التكريم",
+              "paragraphs": [
+                "يعيد أكسل هيرشفيلد، مسؤول الإعلام وعضو مجلس إدارة CABS، الفضل في التكريم الذي حظيت به المنظمة إلى متطوعيها. يقول: «شعرت بفخر واعتزاز كبيرين بتسلّم هذه الجائزة باسم CABS وجميع متطوعيها الشجعان والمخلصين في أوروبا ولبنان. إنهم الأبطال الحقيقيون؛ يخصصون أوقات فراغهم ويعملون بكل إخلاص في مخيماتنا، ويتحملون المشقات، بل والعنف أحيانًا، لحماية الطيور وإنقاذها».",
+                "وكانت المنظمة قد نالت جائزة «يورو ناتور» لعام 2026، التي تسلّمها هيرشفيلد وكارل هاينز كرويتسر باسمها في جزيرة مايناو الألمانية، يوم 15 تشرين الأول 2026.",
+                "بالنسبة إلى هيرشفيلد، يمنح النجاح الفريق دافعًا إلى مواصلة العمل، ويؤكد أن أساليبه واستراتيجيات حملاته تسير في الاتجاه الصحيح. لكنه يشدد على أن التغيير الحقيقي يحتاج إلى صبر ومثابرة: «نواجه تقاليد متجذّرة، وقد يستغرق تغييرها عقودًا. كل خطوة إلى الأمام انتصار، وخصوصًا في لبنان، حيث يُمارس الصيد الجائر على نطاق هائل، أشبه بالنشاط الصناعي»."
+              ]
+            },
+            {
+              "heading": "نصف قرن من العمل لحماية الطيور",
+              "paragraphs": [
+                "يعرّف هيرشفيلد CABS بأنها منظمة دولية غير حكومية تُعنى بحماية الطيور، وتركز بصورة خاصة على مكافحة الصيد الجائر على امتداد مسارات هجرتها في حوض البحر المتوسط. وقد راكمت خلال نحو خمسين عامًا خبرة متخصصة، واكتسبت تقديرًا واسعًا في المنطقة.",
+                "ويؤكد أن المتطوعين هم عماد المنظمة والقوة المحركة لكل عملية تنفذها. فكثيرون منهم يعملون معها منذ عقود، وقد نشأت بينهم روابط وثيقة عززتها مواجهة الأخطار والنجاحات التي حققوها معًا. ويقول: «شجاعتهم وتفانيهم هما سر نجاحنا الحقيقي».",
+                "تنشط CABS، بحسب هيرشفيلد، في نحو عشر دول. وكانت مخيمات حماية الطيور في شمال إيطاليا منطلقًا لعملها الميداني. فمنذ منتصف ثمانينيات القرن الماضي، خاضت هناك مواجهة طويلة مع ممارسات أسر الطيور، نجحت خلالها، وفق تقديره، في خفض الصيد الجائر بأكثر من 90%.",
+                "ويشير إلى نتائج مهمة في مالطا وقبرص، حيث بدأت المنظمة العمل عام 2001، وأسهم تعاونها مع شركائها المحليين في الحد بصورة كبيرة من أسر الطيور والصيد غير القانوني. وفي فرنسا، نفذت فرقها بالتعاون مع الشرطة مئات العمليات لمكافحة الأسر غير القانوني لطيور الأورطولان، حتى باتت هذه الممارسة، على حد تعبيره، تلفظ أنفاسها الأخيرة.",
+                "ويوضح أن المنظمة تعيد توجيه الموارد التي تصبح متاحة في مناطق عملها المستقرة إلى بؤر جديدة، كما فعلت في لبنان منذ عام 2017، وفي اليونان خلال العامين الأخيرين."
+              ]
+            },
+            {
+              "heading": "لبنان... تحديات مجتمعة ونتائج مشجعة",
+              "paragraphs": [
+                "يقول هيرشفيلد إن اختيار لبنان جاء لأنه، بحسب تقديره، البلد الذي تتكبّد فيه الطيور الأوروبية أكبر خسائرها خلال الهجرة. ففيه تجتمع الممارسات التي واجهتها CABS في بلدان مختلفة: أسر الطيور بالشباك والعصي المطلية بالغراء، وإطلاق النار على الجوارح المحمية واللقالق، والصيد الليلي، والاتجار غير القانوني بالطيور على نطاق واسع.",
+                "ويضيف: «كل ذلك يحدث بحجم يفوق ما شاهدته في أي مكان آخر. ومع ذلك، نحقق تقدمًا جيدًا بفضل شراكتنا الممتازة مع مكشاب ووحدة مكافحة الصيد الجائر APU».",
+                "ويستشهد بممر الهجرة في إغبة، حيث نجحت الجهود المشتركة في كبح الصيد الجائر، وبسرعة يقول إنها تجاوزت توقعاته. كما يلمس تحسنًا في ممرات أخرى تعبرها الطيور المهاجرة في وسط جبل لبنان، ويرى في ذلك دليلًا مشجعًا على إمكان تغيير الواقع."
+              ],
+              "pullquote": "كل ممارسات الصيد المدمرة للطيور موجودة في لبنان"
+            },
+            {
+              "heading": "الصيادون المسؤولون... شركاء في الحماية",
+              "paragraphs": [
+                "ما يميز التجربة اللبنانية، في نظر هيرشفيلد، هو التعاون الوثيق مع الصيادين المسؤولين، وانضمام بعضهم إلى فرق مكافحة الصيد الجائر. ويصف شبكة العلاقات التي بناها «مكشاب» خلال السنوات الماضية بأنها لافتة: «في كل قرية تقريبًا، نجد من هو مستعد لمساعدتنا ودعم عملياتنا. هذا أمر لم أختبره في أي بلد آخر».",
+                "ومن هذه التجربة، استخلص أن الحوار والعمل مع المجتمعات المحلية من أقوى أدوات حماية الطيور. ويلخّص فكرته بالقول: «إذا أردت تفكيك الشباك، فعليك بناء شبكات من التعاون».",
+                "وتكتسب الشراكة مع «مكشاب» خصوصيتها أيضًا من نشأة المركز من داخل مجتمع الصيادين نفسه. ويصف هيرشفيلد التعاون معه ومع أعضائه بأنه متميز وفريد. ويقارن ذلك بتجربته في عدد من دول الاتحاد الأوروبي، حيث تقف، بحسب قوله، جمعيات صيد كبيرة إلى جانب رماة غير مسؤولين يرون في CABS تهديدًا لهوايتهم، بينما يفضل صيادون يدعمون المنظمة بالمال أو بالمعلومات إبقاء هوياتهم طي الكتمان.",
+                "أما في لبنان، فيقول: «كانت تجربة جديدة ومفرحة أن نأتي إلى هنا ونجد صيادين يهتمون فعلًا بحماية الطيور. بل أستطيع القول إننا كنا سنجد أنفسنا شبه عاجزين عن العمل لولا هذه الشراكة»."
+              ]
+            },
+            {
+              "heading": "شباك لبنان تفوق حصيلة عامين في إيطاليا وقبرص",
+              "paragraphs": [
+                "وفي معرض الحديث عن حجم العمل الميداني، تناول الحوار العمليات المشتركة لوحدة مكافحة الصيد الجائر APU التابعة لـ«مكشاب»، وCABS، وقوى الأمن الداخلي اللبنانية، والتي أسفرت عن إزالة 63,030 مترًا مربعًا من شباك أسر الطيور غير القانونية في البقاع وشمال لبنان. وشمل هذا الإجمالي 24,750 مترًا مربعًا أزيلت خلال أربع ساعات فقط في الشمال.",
+                "يقول هيرشفيلد: «هذه العمليات وحدها أنقذت عشرات آلاف الطيور التي كانت ستنتهي في الثلاجات أو الأقفاص الصغيرة. وعدد الشباك التي فككتها فرقنا في لبنان يفوق مجموع ما جمعناه في إيطاليا وقبرص معًا خلال العامين الأخيرين».",
+                "ويرى أن هذه العمليات كشفت أن حجم أسر الطيور غير القانوني أكبر بكثير مما كان الخبراء يقدّرونه، مضيفًا: «نحن نتحدث هنا عن مقتل ملايين الطيور»."
+              ]
+            },
+            {
+              "heading": "قوى الأمن الداخلي... مؤازرة في أبعد المناطق",
+              "paragraphs": [
+                "يُبدي هيرشفيلد تقديرًا كبيرًا لتعاون قوى الأمن الداخلي اللبنانية مع فرق مكافحة الصيد الجائر، وخصوصًا في ظل الظروف الاقتصادية والأمنية الصعبة التي تعيشها البلاد.",
+                "ويقول: «ندرك أن لدى لبنان مشكلات كثيرة تستدعي اهتمام الأجهزة الأمنية، ولذلك يزداد تقديرنا للجهد الذي تبذله قوى الأمن الداخلي لتطبيق قوانين حماية الطيور ومؤازرة فرقنا في الميدان».",
+                "ويضيف أن الرغبة في حماية الطبيعة واضحة لدى القيادات والعناصر على السواء: «نلمس ذلك في لقاءاتنا مع كبار الضباط، كما نلمسه أثناء العمل مع العناصر في الميدان. والاستجابة سريعة، وغالبًا ما تكون أسرع مما نختبره في بعض الدول الأخرى، حيث لا ترسل الشرطة أحيانًا أحدًا لمساعدتنا».",
+                "ويعدّ تطور هذا التعاون مع قوى الأمن الداخلي وسائر السلطات من الإنجازات التي يعتز بها، لأنه يتيح للفرق الحصول على المؤازرة حتى في أبعد المناطق وفي منتصف الليل."
+              ],
+              "pullquote": "قوى الأمن الداخلي تؤازرنا بكثافة رغم انشغالاتها"
+            },
+            {
+              "heading": "مشهد يبقى في الذاكرة",
+              "paragraphs": [
+                "حين يُسأل عن اللحظات التي جعلته يشعر بقيمة ما يبذله من جهد، يستعيد هيرشفيلد مشهدًا من مطلع تشرين الأول. فقد أدت ظروف جوية إلى تأخر عبور الطيور وتجمّعها، ثم انطلقت موجة هجرة كثيفة ضمت عشرات الآلاف من العقبان واللقالق والكراكي والبجع.",
+                "كان الفريق يتابع هذا العبور من موقع عُرف سابقًا بكثافة الصيد غير القانوني فيه. ويقول: «على الرغم من هذا العدد الهائل من الطيور، لم تُطلق إلا طلقات قليلة جدًا. أن تعيش لحظة كهذه إلى جانب أصدقائنا اللبنانيين في APU، فهذا يمس القلب ويخلق رابطة تدوم مدى الحياة»."
+              ]
+            },
+            {
+              "heading": "عمل طويل يحتاج إلى إمكانات أكبر",
+              "paragraphs": [
+                "مع ما تحقق في إغبة وممرات أخرى، يشير هيرشفيلد إلى بقاء عشرات بؤر الصيد الجائر التي تعجز الفرق عن تغطيتها، وخصوصًا في الشمال، لأسباب أمنية أو بسبب نقص الموارد. ويعتبر الوصول إلى هذه المواقع من أبرز تحديات السنوات المقبلة.",
+                "ويؤكد أن مكافحة الصيد غير القانوني في لبنان ستظل تشغل المنظمة لعقود، وأن توسيع عملها إلى بلدان جديدة يتطلب تمويلًا إضافيًا. وإذا توافرت الإمكانات، يرجح أن تتجه CABS إلى مصر أو المغرب، حيث يشكل الصيد غير القانوني، بحسب قوله، تهديدًا واسعًا للطيور المهاجرة. كما يلفت إلى خطورة جنوب تركيا على كثير من الطيور المحلّقة، ومنها العقاب الأرقط الصغير.",
+                "ويقول إن تجربة نحو عقد من العمل في لبنان أثبتت أن اختيار الاستراتيجية المناسبة والشركاء المناسبين يتيح إحداث فارق كبير وإنقاذ عشرات آلاف الطيور كل عام. ومن هنا، يشدد على مواصلة الشراكة مع «مكشاب» وتعزيزها، لأنها كانت أساسية في تحقيق النتائج التي وصلت إليها الفرق حتى الآن، وعلى توفير موارد مالية إضافية تسمح بتوسيع شبكة APU.",
+                "ويختتم بالقول: «نشعر بامتنان عميق لأن لنا في لبنان شركاء وأصدقاء بهذه الشجاعة والثبات، نستطيع الاعتماد عليهم دائمًا، سواء كأفراد أو كمنظمة»."
+              ],
+              "pullquote": "الشراكة مع مكشاب تنقذ عشرات آلاف الطيور سنويًا"
+            }
+          ],
+          "sources": [
+            {
+              "label": "جائزة يورو ناتور 2026",
+              "url": "https://www.euronatur.org/en/what-we-do/news/euronatur-award-2026-honouring-courageous-bird-conservationists"
+            }
+          ],
+          "photo_credit": "الصور: من المواد التي زوّد بها رئيس التحرير أدونيس الخطيب «صيد» للمقابلة.",
+          "ticker_title": "أكسل هيرشفيلد لـ«صيد»: فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين"
+        },
+        "en": {
+          "title": "We dismantled more bird-trapping nets in Lebanon than we collected in Italy and Cyprus over two years",
+          "kicker": "Axel Hirschfeld in an exclusive interview with Sayd",
+          "subtitle": "CABS’ Chief Press Officer and board member discusses volunteers, MECSHAP, responsible hunters and the ISF’s role in protecting migratory birds.",
+          "meta_description": "An exclusive interview on migratory birds, MECSHAP, responsible hunters, Lebanon’s ISF and the resources needed to strengthen anti-poaching work.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Any discussion of the global fight against illegal hunting inevitably brings up CABS. And any discussion of the organisation must pause at Axel Hirschfeld, the man who helped bring its work to Lebanon through cooperation with the Society for the Protection of Nature in Lebanon (SPNL), then helped establish a strategic partnership with the Middle East Center for Sustainable Hunting and Anti-Poaching (MECSHAP).",
+                "What distinguishes Axel is not only his exceptional passion for protecting birds, but also his commitment to continuous learning, his willingness to understand the realities of his work and his ability to adapt to each environment, geography and culture.",
+                "He is one of those committed bird protection campaigners who fight their battles in the field, at the heart of the action. In this exclusive interview with Sayd, we explore his experience and his vision for the future of the fight against illegal hunting in Lebanon and around the world."
+              ]
+            },
+            {
+              "heading": "The volunteers deserve the recognition",
+              "paragraphs": [
+                "Axel Hirschfeld, CABS’ Chief Press Officer and a board member, credits the organisation’s volunteers for the recognition it has received. “I felt deeply honoured and proud to receive this award on behalf of CABS and all its brave and dedicated volunteers across Europe and in Lebanon. They are the true heroes, dedicating their spare time and working wholeheartedly at our camps, enduring hardships and sometimes even violence to protect and save birds,” he says.",
+                "CABS received the 2026 EuroNatur Award, accepted on its behalf by Hirschfeld and Karl-Heinz Kreutzer on the German island of Mainau on 15 October 2026.",
+                "For Hirschfeld, success motivates the team to continue and shows that its methods and campaign strategies are on the right track. He stresses, however, that lasting change requires patience and perseverance: “We are fighting deeply ingrained traditions, and changing them may take decades. Every step forward is a victory, especially in Lebanon, where poaching operates on a staggering, almost industrial scale.”"
+              ]
+            },
+            {
+              "heading": "Half a century of work to protect birds",
+              "paragraphs": [
+                "Hirschfeld describes CABS as an international bird protection NGO with a particular focus on combating poaching along Mediterranean migration routes. Over roughly fifty years, it has built specialist expertise and earned widespread recognition across the region.",
+                "Volunteers, he stresses, are the organisation’s backbone and the driving force behind every operation. Many have worked with CABS for decades, forming close bonds through the dangers they have faced and the successes they have shared. “Their courage and dedication are the true secret to our success,” he says.",
+                "CABS operates in around ten countries, according to Hirschfeld. Its fieldwork began with bird protection camps in northern Italy. Since the mid-1980s, it has maintained a long campaign against bird trapping there, reducing poaching by more than 90%, in his assessment.",
+                "He also points to important results in Malta and Cyprus, where the organisation began working in 2001 and, alongside local partners, helped substantially reduce trapping and illegal hunting. In France, its teams and the police carried out hundreds of operations against the illegal trapping of Ortolan buntings, a practice he describes as now being on its last legs.",
+                "As resources become available in established areas, he explains, CABS redirects them to new hotspots, as it has done in Lebanon since 2017 and in Greece over the past two years."
+              ]
+            },
+            {
+              "heading": "Lebanon: converging challenges and encouraging results",
+              "paragraphs": [
+                "Hirschfeld says Lebanon was chosen because, in his assessment, it is the country where European birds suffer their greatest losses during migration. The practices CABS has confronted in different countries converge there: trapping with nets and limesticks, shooting protected raptors and storks, night hunting and extensive illegal trade in birds.",
+                "“All of this happens on a scale greater than I have seen anywhere else. Yet we are making good progress thanks to our excellent partnership with MECSHAP and the Anti-Poaching Unit, APU,” he adds.",
+                "He cites the Eghbe migration bottleneck, where joint efforts have suppressed poaching at a speed that exceeded his expectations. He also sees improvement at other migration bottlenecks in central Mount Lebanon, an encouraging sign that change is possible."
+              ],
+              "pullquote": "All the practices that devastate birds through illegal hunting are found in Lebanon"
+            },
+            {
+              "heading": "Responsible hunters: partners in protection",
+              "paragraphs": [
+                "For Hirschfeld, what distinguishes the Lebanese experience is close cooperation with responsible hunters, some of whom have joined anti-poaching teams. He describes the network MECSHAP has built in recent years as impressive: “In practically every village, there is someone ready to help and support our operations. This is something I have never experienced in any other country.”",
+                "The experience has taught him that dialogue and work with local communities are among the strongest tools for protecting birds. He sums up the idea: “If you want to tear down nets, you have to build up networks.”",
+                "The MECSHAP partnership is also distinctive because the centre emerged from within the hunting community itself. Hirschfeld describes cooperation with the centre and its members as outstanding and unique. He compares it with his experience in several EU countries, where, he says, large hunting organisations side with irresponsible shooters who see CABS as a threat to their pastime, while hunters who support the organisation financially or with information prefer to remain anonymous.",
+                "In Lebanon, he says: “It was a new and welcome experience to come here and find hunters who truly care about protecting birds. I would even argue that we would have been largely stranded without this partnership.”"
+              ]
+            },
+            {
+              "heading": "Lebanon’s nets exceed two years’ collections in Italy and Cyprus",
+              "paragraphs": [
+                "Discussing the scale of fieldwork, the interview addressed joint operations by MECSHAP’s APU, CABS and Lebanon’s Internal Security Forces (ISF), which removed 63,030 square metres of illegal bird-trapping nets in the Bekaa Valley and northern Lebanon. This total included 24,750 square metres removed in just four hours in the north.",
+                "“These operations alone saved tens of thousands of birds that would otherwise have ended up in freezers or tiny cages. The number of nets dismantled by our teams in Lebanon exceeds all those we collected in Italy and Cyprus combined over the past two years,” Hirschfeld says.",
+                "He believes these operations revealed that illegal bird trapping is far more extensive than experts had estimated, adding: “We are talking here about the killing of millions of birds.”"
+              ]
+            },
+            {
+              "heading": "The ISF: support even in remote areas",
+              "paragraphs": [
+                "Hirschfeld expresses deep appreciation for the Lebanese ISF’s cooperation with anti-poaching teams, particularly amid the country’s difficult economic and security conditions.",
+                "“We know that Lebanon has many problems requiring the security forces’ attention. That makes us all the more appreciative of the ISF’s efforts to enforce bird protection laws and support our teams in the field,” he says.",
+                "The desire to protect nature is evident among senior officers and field personnel alike, he adds: “We feel it in our meetings with senior officers, just as we do when working with individual officers in the field. Response times are excellent, often faster than we experience in some other countries, where the police sometimes do not send anyone to help us.”",
+                "He regards the development of this cooperation with the ISF and other authorities as one of the achievements that make him proud, allowing teams to receive support even in the most remote places and in the middle of the night."
+              ],
+              "pullquote": "The ISF gives us intensive support despite its many other responsibilities"
+            },
+            {
+              "heading": "A moment that stays in the memory",
+              "paragraphs": [
+                "Asked about moments that made him feel his efforts were worthwhile, Hirschfeld recalls a scene from early October. Weather conditions had delayed the birds’ passage and caused them to gather, before a massive wave of migration brought tens of thousands of eagles, storks, cranes and pelicans.",
+                "The team watched from a former illegal hunting hotspot. “Despite the huge number of birds, hardly any shots were fired. Experiencing a moment like this alongside our Lebanese friends in the APU touches the heart and creates a lifelong bond,” he says."
+              ]
+            },
+            {
+              "heading": "A long task requiring greater resources",
+              "paragraphs": [
+                "Despite the progress in Eghbe and other bottlenecks, Hirschfeld points to dozens of poaching hotspots that the teams cannot cover, especially in the north, because of security concerns or inadequate resources. Reaching these places is among the key challenges for the coming years.",
+                "He expects the fight against illegal hunting in Lebanon to occupy CABS for decades, and says expansion into new countries requires additional funding. If resources allowed, he would probably turn to Egypt or Morocco, where, he says, illegal hunting poses a widespread threat to migratory birds. He also highlights the danger facing many soaring birds in southern Turkey, including the Lesser Spotted Eagle.",
+                "He says roughly a decade of work in Lebanon has shown that the right strategy and partners can make a substantial difference and save tens of thousands of birds each year. He therefore stresses the need to continue and strengthen the MECSHAP partnership, which has been essential to the teams’ achievements so far, and to secure additional funding to expand the APU network.",
+                "He concludes: “We are deeply grateful to have such courageous and steadfast partners and friends in Lebanon, on whom we can always rely, both as individuals and as an organisation.”"
+              ],
+              "pullquote": "The MECSHAP partnership saves tens of thousands of birds every year"
+            }
+          ],
+          "sources": [
+            {
+              "label": "EuroNatur Award 2026",
+              "url": "https://www.euronatur.org/en/what-we-do/news/euronatur-award-2026-honouring-courageous-bird-conservationists"
+            }
+          ],
+          "photo_credit": "Photographs supplied for this interview by Editor-in-Chief Adonis El Khatib.",
+          "ticker_title": "Axel Hirschfeld to Sayd: more trapping nets dismantled in Lebanon than collected in Italy and Cyprus over two years"
+        },
+        "fr": {
+          "title": "Nous avons démonté plus de filets de capture au Liban que nous n’en avons collecté en Italie et à Chypre en deux ans",
+          "kicker": "Axel Hirschfeld dans un entretien exclusif avec Sayd",
+          "subtitle": "Le responsable de la presse et membre du conseil d’administration de CABS évoque les bénévoles, MECSHAP, les chasseurs responsables et le rôle des FSI dans la protection des migrateurs.",
+          "meta_description": "Entretien exclusif sur les migrateurs, MECSHAP, les chasseurs responsables, les FSI libanaises et les moyens nécessaires à la lutte contre le braconnage.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Évoquer la lutte contre la chasse illégale dans le monde conduit inévitablement à parler de CABS. Et parler de cette organisation impose de s’arrêter sur Axel Hirschfeld, l’homme qui a contribué à son implantation au Liban grâce à la coopération avec la Société pour la protection de la nature au Liban (SPNL), avant de contribuer à un partenariat stratégique avec le Centre du Moyen-Orient pour la chasse durable et la lutte contre le braconnage, MECSHAP.",
+                "Axel se distingue par sa passion exceptionnelle pour la protection des oiseaux, mais aussi par sa volonté d’apprendre continuellement, de comprendre les réalités de son travail et de s’adapter aux particularités de chaque environnement, géographie et culture.",
+                "Il fait partie de ces défenseurs des oiseaux qui mènent leurs combats sur le terrain, au cœur de l’action. Dans cet entretien exclusif avec Sayd, nous découvrons son expérience et sa vision de l’avenir de la lutte contre la chasse illégale au Liban et dans le monde."
+              ]
+            },
+            {
+              "heading": "Les bénévoles, premiers destinataires de la reconnaissance",
+              "paragraphs": [
+                "Axel Hirschfeld, responsable de la presse et membre du conseil d’administration de CABS, attribue aux bénévoles le mérite de la distinction reçue par l’organisation. « J’ai ressenti un profond honneur et une grande fierté en recevant ce prix au nom de CABS et de tous ses bénévoles courageux et dévoués en Europe et au Liban. Ce sont eux les véritables héros : ils consacrent leur temps libre et toute leur énergie à nos camps, affrontant les difficultés et parfois même la violence pour protéger et sauver les oiseaux », explique-t-il.",
+                "CABS a reçu le prix EuroNatur 2026, accepté en son nom par Hirschfeld et Karl-Heinz Kreutzer sur l’île allemande de Mainau, le 15 octobre 2026.",
+                "Pour Hirschfeld, le succès encourage l’équipe à poursuivre et confirme la pertinence de ses méthodes et de ses stratégies de campagne. Il souligne toutefois qu’un changement durable exige patience et persévérance : « Nous affrontons des traditions profondément enracinées, dont l’évolution peut prendre des décennies. Chaque pas en avant est une victoire, particulièrement au Liban, où le braconnage se pratique à une échelle immense, presque industrielle. »"
+              ]
+            },
+            {
+              "heading": "Un demi-siècle de travail pour protéger les oiseaux",
+              "paragraphs": [
+                "Hirschfeld présente CABS comme une ONG internationale de protection des oiseaux, particulièrement engagée contre le braconnage le long des voies migratoires méditerranéennes. En une cinquantaine d’années, elle a acquis une expertise spécialisée et une large reconnaissance dans la région.",
+                "Il insiste sur le rôle central des bénévoles, piliers de l’organisation et moteurs de chacune de ses opérations. Beaucoup travaillent avec elle depuis des décennies et ont tissé des liens étroits, renforcés par les dangers affrontés et les réussites partagées. « Leur courage et leur dévouement sont le véritable secret de notre réussite », dit-il.",
+                "CABS intervient dans une dizaine de pays, selon Hirschfeld. Ses camps de protection des oiseaux dans le nord de l’Italie ont été le point de départ de son action de terrain. Depuis le milieu des années 1980, elle y mène une longue lutte contre la capture des oiseaux, qui aurait permis, selon son évaluation, de réduire le braconnage de plus de 90 %.",
+                "Il évoque également des résultats importants à Malte et à Chypre, où l’organisation a commencé à travailler en 2001 et où sa coopération avec les partenaires locaux a contribué à réduire fortement les captures et la chasse illégale. En France, ses équipes et la police ont mené des centaines d’opérations contre la capture illégale des bruants ortolans, une pratique qu’il décrit comme désormais à l’agonie.",
+                "L’organisation réaffecte les ressources devenues disponibles dans ses zones d’intervention établies vers de nouveaux foyers de braconnage, explique-t-il, comme au Liban depuis 2017 et en Grèce ces deux dernières années."
+              ]
+            },
+            {
+              "heading": "Liban : des défis réunis et des résultats encourageants",
+              "paragraphs": [
+                "Hirschfeld explique le choix du Liban par son évaluation selon laquelle les oiseaux européens y subissent leurs pertes les plus importantes pendant la migration. Les pratiques combattues par CABS dans différents pays s’y trouvent réunies : capture au filet et à la glu, tirs sur les rapaces protégés et les cigognes, chasse nocturne et vaste commerce illégal d’oiseaux.",
+                "« Tout cela se produit à une échelle supérieure à ce que j’ai vu ailleurs. Pourtant, nous progressons bien grâce à notre excellent partenariat avec MECSHAP et l’Unité de lutte contre le braconnage, APU », ajoute-t-il.",
+                "Il cite le couloir migratoire d’Eghbe, où les efforts conjoints ont permis de freiner le braconnage à une vitesse qui a dépassé ses attentes. Il constate aussi une amélioration dans d’autres passages migratoires du centre du Mont-Liban, signe encourageant qu’un changement est possible."
+              ],
+              "pullquote": "Toutes les pratiques de chasse illégale qui dévastent les oiseaux existent au Liban"
+            },
+            {
+              "heading": "Les chasseurs responsables, partenaires de la protection",
+              "paragraphs": [
+                "Pour Hirschfeld, l’expérience libanaise se distingue par la coopération étroite avec les chasseurs responsables, dont certains ont rejoint les équipes de lutte contre le braconnage. Il juge remarquable le réseau construit par MECSHAP ces dernières années : « Dans presque chaque village, nous trouvons quelqu’un prêt à nous aider et à soutenir nos opérations. Je n’ai connu cela dans aucun autre pays. »",
+                "Il en a retenu que le dialogue et le travail avec les communautés locales figurent parmi les outils les plus puissants pour protéger les oiseaux. Il résume son idée ainsi : « Pour démonter les filets, il faut construire des réseaux de coopération. »",
+                "Le partenariat avec MECSHAP est également particulier parce que le centre est né au sein même du milieu de la chasse. Hirschfeld décrit sa coopération avec le centre et ses membres comme exceptionnelle et unique. Il la compare à son expérience dans plusieurs pays de l’Union européenne, où, selon lui, de grandes organisations de chasse soutiennent des tireurs irresponsables qui considèrent CABS comme une menace pour leur loisir, tandis que les chasseurs qui aident l’organisation financièrement ou par des informations préfèrent rester anonymes.",
+                "Au Liban, explique-t-il : « Venir ici et découvrir des chasseurs qui se soucient vraiment de la protection des oiseaux a été une expérience nouvelle et réjouissante. Je dirais même que nous aurions été pratiquement démunis sans ce partenariat. »"
+              ]
+            },
+            {
+              "heading": "Les filets du Liban dépassent deux années de collecte en Italie et à Chypre",
+              "paragraphs": [
+                "À propos de l’ampleur du travail de terrain, l’entretien a abordé les opérations conjointes de l’APU de MECSHAP, de CABS et des Forces de sécurité intérieure libanaises (FSI), qui ont permis de retirer 63 030 mètres carrés de filets illégaux dans la Bekaa et le nord du Liban. Ce total comprend 24 750 mètres carrés retirés en seulement quatre heures dans le nord.",
+                "« Ces opérations à elles seules ont sauvé des dizaines de milliers d’oiseaux qui auraient fini dans des congélateurs ou de minuscules cages. Le nombre de filets démontés par nos équipes au Liban dépasse tous ceux que nous avons collectés en Italie et à Chypre réunies au cours des deux dernières années », dit Hirschfeld.",
+                "Il estime que ces opérations ont révélé une ampleur des captures illégales bien supérieure aux estimations antérieures des experts, ajoutant : « Nous parlons ici de la mort de millions d’oiseaux. »"
+              ]
+            },
+            {
+              "heading": "Les FSI : un appui jusque dans les régions les plus éloignées",
+              "paragraphs": [
+                "Hirschfeld exprime sa profonde reconnaissance pour la coopération des FSI libanaises avec les équipes de lutte contre le braconnage, particulièrement dans les conditions économiques et sécuritaires difficiles du pays.",
+                "« Nous savons que le Liban connaît de nombreux problèmes qui mobilisent les forces de sécurité. Nous apprécions d’autant plus les efforts des FSI pour faire appliquer les lois de protection des oiseaux et soutenir nos équipes sur le terrain », explique-t-il.",
+                "La volonté de protéger la nature est perceptible chez les responsables comme chez les agents, ajoute-t-il : « Nous la ressentons dans nos rencontres avec les hauts gradés, comme dans le travail avec les agents sur le terrain. Les interventions sont rapides, souvent plus rapides que dans certains autres pays, où la police n’envoie parfois personne pour nous aider. »",
+                "Il considère le développement de cette coopération avec les FSI et les autres autorités comme l’une des réussites dont il est fier : elle permet aux équipes d’obtenir un appui jusque dans les régions les plus éloignées et au milieu de la nuit."
+              ],
+              "pullquote": "Les FSI nous apportent un soutien intensif malgré leurs nombreuses autres responsabilités"
+            },
+            {
+              "heading": "Une scène qui reste en mémoire",
+              "paragraphs": [
+                "Interrogé sur les moments qui lui ont fait sentir la valeur de ses efforts, Hirschfeld se rappelle une scène du début du mois d’octobre. Les conditions météorologiques avaient retardé le passage des oiseaux et provoqué leur rassemblement, avant une vague migratoire massive de dizaines de milliers d’aigles, de cigognes, de grues et de pélicans.",
+                "L’équipe observait ce passage depuis un ancien foyer de chasse illégale. « Malgré cet immense nombre d’oiseaux, les tirs ont été extrêmement rares. Vivre un tel moment aux côtés de nos amis libanais de l’APU touche le cœur et crée un lien pour la vie », dit-il."
+              ]
+            },
+            {
+              "heading": "Un travail de longue haleine qui exige davantage de moyens",
+              "paragraphs": [
+                "Malgré les progrès à Eghbe et dans d’autres passages migratoires, Hirschfeld souligne que des dizaines de foyers de braconnage restent hors de portée des équipes, surtout dans le nord, pour des raisons de sécurité ou de manque de ressources. Atteindre ces sites figure parmi les grands défis des prochaines années.",
+                "Il estime que la lutte contre la chasse illégale au Liban occupera encore l’organisation pendant des décennies et que son expansion dans de nouveaux pays exige des financements supplémentaires. Si les moyens le permettaient, CABS se tournerait probablement vers l’Égypte ou le Maroc, où, selon lui, la chasse illégale constitue une menace répandue pour les oiseaux migrateurs. Il souligne également les dangers du sud de la Turquie pour de nombreux oiseaux planeurs, dont l’aigle pomarin.",
+                "Il explique qu’environ une décennie de travail au Liban a montré qu’une stratégie adaptée et les bons partenaires permettent de changer la situation et de sauver des dizaines de milliers d’oiseaux par an. Il insiste donc sur la poursuite et le renforcement du partenariat avec MECSHAP, essentiel aux résultats obtenus jusqu’ici, ainsi que sur des ressources financières supplémentaires pour étendre le réseau de l’APU.",
+                "Il conclut : « Nous sommes profondément reconnaissants d’avoir au Liban des partenaires et des amis aussi courageux et constants, sur lesquels nous pouvons toujours compter, à titre individuel comme en tant qu’organisation. »"
+              ],
+              "pullquote": "Le partenariat avec MECSHAP sauve des dizaines de milliers d’oiseaux chaque année"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Prix EuroNatur 2026",
+              "url": "https://www.euronatur.org/en/what-we-do/news/euronatur-award-2026-honouring-courageous-bird-conservationists"
+            }
+          ],
+          "photo_credit": "Photographies fournies pour cet entretien par Adonis El Khatib, rédacteur en chef.",
+          "ticker_title": "Axel Hirschfeld à Sayd : plus de filets démontés au Liban que collectés en Italie et à Chypre en deux ans"
+        }
+      },
+      "distribution": {
+        "placement": "lead",
+        "ticker": true
+      }
+    }
+  ]
+}
