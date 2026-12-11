@@ -1,0 +1,184 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "algeria-gheicha-anti-poaching-appeal-20261211",
+  "expected_base": "074abbe17b637c774fa89e70016e63db4ac48c44",
+  "approval_reference": "private:nayef-gheicha-news-and-ticker-publication-20261211; explicit instruction to publish the supplied appeal and exact attached image in Updates and the news ticker. No social publication requested.",
+  "bank_search_reference": "Owner supplied and selected the exact image 1000583950.jpg with this publication instruction; no replacement or additional image selection was needed. Text supplied by owner attributes the appeal to the El Ghicha hunters association Facebook page. Public web searches did not locate the exact original post; no direct reading or independent verification of allegations is claimed.",
+  "photos": [
+    {
+      "id": "gheicha-poster",
+      "path": "docs/media/publications/algeria-gheicha-anti-poaching-appeal-20261211/gheicha-awareness-poster.jpg",
+      "sha256": "77c4e294cc18bc93ff86aca676d90ee8714fdb0ffee9e7640b381c3632ef9e2f",
+      "source_sha256": "77c4e294cc18bc93ff86aca676d90ee8714fdb0ffee9e7640b381c3632ef9e2f",
+      "source_reference": "Exact user attachment 1000583950.jpg, supplied with the appeal and selected for this article on 11 December 2026. Original bytes preserved. An awareness composite/poster, not photographic evidence of an incident. Creator, production method and external copyright unresolved.",
+      "rights": {
+        "status": "user_selected_source_unresolved",
+        "statement": "Owner supplied and explicitly selected this exact awareness poster for the appeal. External rights and authenticity have not been independently verified; no open licence, ownership, field-documentary authenticity or future reuse permission is asserted.",
+        "evidence_reference": "private:nayef-gheicha-poster-selection-20261211-1000583950",
+        "user_supplied": true,
+        "external_rights_verified": false,
+        "authenticity_verified": false,
+        "editorial_authorization_reference": "private:nayef-gheicha-poster-selection-20261211-1000583950"
+      },
+      "alt": {
+        "ar": "ملصق توعوي عن جبال الغيشة يدعو إلى وقف الصيد الجائر بمناسبة اليوم الدولي للجبال في 11 ديسمبر.",
+        "en": "Awareness poster calling for an end to poaching in the El Ghicha mountains on International Mountain Day, 11 December.",
+        "fr": "Affiche appelant à mettre fin au braconnage dans les montagnes d’El Ghicha pour la Journée internationale de la montagne, le 11 décembre."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
+        "en": "algeria-el-ghicha-appeal-against-poaching",
+        "fr": "algerie-el-ghicha-appel-contre-braconnage"
+      },
+      "published": "2026-12-11",
+      "author": {
+        "ar": "صيد",
+        "en": "Sayd",
+        "fr": "Sayd"
+      },
+      "primary_door": "hunting",
+      "archives": [
+        "hunting"
+      ],
+      "kind": "article",
+      "photos": [
+        "gheicha-poster"
+      ],
+      "translations": {
+        "ar": {
+          "title": "نداء من الجزائر ضد الصيد الجائر",
+          "subtitle": "أبناء الغيشة يناشدون السلطات حماية الحياة البرية في جبال كاف ميمونة والزيراري.",
+          "meta_description": "أبناء الغيشة يناشدون السلطات حماية الحياة البرية في جبال كاف ميمونة والزيراري.",
+          "ticker_title": "الجزائر: نداء من أبناء الغيشة لحماية الحياة البرية من الصيد الجائر.",
+          "sections": [
+            {
+              "paragraphs": [
+                "وجّه أبناء بلدية الغيشة في الجزائر نداءً عاجلًا لحماية الحياة البرية في جبال كاف ميمونة والزيراري من الصيد الجائر، داعين السلطات الأمنية والمحلية والولائية إلى التدخل لوقف الممارسات التي تهدد التوازن الطبيعي للمنطقة."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وجاء النداء، المنسوب إلى صفحة جمعية الصيادين ببلدية الغيشة على فايسبوك، بالتزامن مع اليوم الدولي للجبال في 11 ديسمبر. وعبّر أصحابه عن ألمهم لما وصفوه بفقدان الجبال الحياة البرية التي عمل السكان لسنوات على رعايتها وحمايتها."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وبحسب النداء، فإن صيادين قادمين من خارج الولاية يستهدفون الكائنات البرية، ويحملون أسلحة من دون وثائق أو تراخيص قانونية. كما انتقد النداء ما اعتبره غيابًا للرقابة من محافظة ومقاطعة الغابات. وتبقى هذه الاتهامات منسوبة إلى أصحاب النداء."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وناشد أصحاب النداء السلطات الأمنية والمحلية والولائية، وعلى رأسها والي الولاية والمديرية العامة للغابات، التدخل لوضع حد للصيد الجائر وحمل السلاح غير المرخص، وإنقاذ ما تبقى من الحياة البرية في جبال الغيشة."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وحذّر النداء من أن استمرار هذه الممارسات يهدد إرثًا طبيعيًا حافظ عليه الأهالي، داعيًا إلى التحرك قبل أن تتحول الجبال إلى «صخور صمّاء بلا حياة»."
+              ]
+            },
+            {
+              "paragraphs": [
+                "المصدر: نداء منسوب إلى صفحة جمعية الصيادين، بلدية الغيشة، على فايسبوك؛ النص كما ورد إلى «صيد»."
+              ]
+            }
+          ],
+          "sources": [],
+          "photo_credit": "الصورة: الملصق التوعوي المرفق بالنداء؛ لا يوثّق واقعة صيد محددة."
+        },
+        "en": {
+          "title": "An appeal from Algeria against poaching",
+          "subtitle": "El Ghicha residents urge the authorities to protect wildlife in the mountains of Kef Mimouna and Zerari.",
+          "meta_description": "El Ghicha residents urge the authorities to protect wildlife in the mountains of Kef Mimouna and Zerari.",
+          "ticker_title": "Algeria: El Ghicha residents appeal for wildlife protection against poaching.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Residents of El Ghicha in Algeria have issued an urgent appeal to protect wildlife in the mountains of Kef Mimouna and Zerari from poaching, calling on security services and local and provincial authorities to stop practices that threaten the area’s natural balance."
+              ]
+            },
+            {
+              "paragraphs": [
+                "The appeal, attributed to the Facebook page of the El Ghicha hunters’ association, coincides with International Mountain Day on 11 December. Its authors voiced their distress at what they described as the loss of wildlife that residents had spent years caring for and protecting."
+              ]
+            },
+            {
+              "paragraphs": [
+                "According to the appeal, hunters arriving from outside the province are targeting wild animals and carrying firearms without legal documents or permits. The appeal also criticised what it described as a lack of oversight by the forestry authorities and local forestry district. These allegations remain attributed to the appeal’s authors."
+              ]
+            },
+            {
+              "paragraphs": [
+                "The authors urged security services and local and provincial authorities, particularly the provincial governor and the Directorate-General of Forests, to intervene against poaching and the carrying of unlicensed firearms, and to safeguard the remaining wildlife in the mountains of El Ghicha."
+              ]
+            },
+            {
+              "paragraphs": [
+                "The appeal warned that continued abuses threaten a natural heritage protected by local residents, calling for action before the mountains become “lifeless, silent rocks”."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Source: an appeal attributed to the Facebook page of the El Ghicha hunters’ association; text supplied to Sayd."
+              ]
+            }
+          ],
+          "sources": [],
+          "photo_credit": "Image: awareness poster accompanying the appeal; it does not document a specific hunting incident."
+        },
+        "fr": {
+          "title": "Un appel d’Algérie contre le braconnage",
+          "subtitle": "Des habitants d’El Ghicha demandent aux autorités de protéger la faune de Kef Mimouna et de Zerari.",
+          "meta_description": "Des habitants d’El Ghicha demandent aux autorités de protéger la faune de Kef Mimouna et de Zerari.",
+          "ticker_title": "Algérie : des habitants d’El Ghicha appellent à protéger la faune contre le braconnage.",
+          "sections": [
+            {
+              "paragraphs": [
+                "Des habitants de la commune d’El Ghicha, en Algérie, ont lancé un appel urgent pour protéger la faune des montagnes de Kef Mimouna et de Zerari contre le braconnage. Ils demandent aux services de sécurité et aux autorités locales et de wilaya d’intervenir contre les pratiques qui menacent l’équilibre naturel de la région."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Cet appel, attribué à la page Facebook de l’association des chasseurs de la commune d’El Ghicha, coïncide avec la Journée internationale de la montagne, le 11 décembre. Ses auteurs expriment leur douleur face à ce qu’ils décrivent comme la disparition d’une faune que les habitants ont pris soin de protéger pendant des années."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Selon l’appel, des chasseurs venant de l’extérieur de la wilaya s’en prennent aux animaux sauvages et portent des armes sans documents ni autorisations légales. Le texte dénonce également ce qu’il présente comme une absence de contrôle de la conservation et de la circonscription des forêts. Ces accusations restent attribuées aux auteurs de l’appel."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Les auteurs exhortent les services de sécurité et les autorités locales et de wilaya, en particulier le wali et la Direction générale des forêts, à intervenir contre le braconnage et le port d’armes non autorisées, afin de préserver la faune restante dans les montagnes d’El Ghicha."
+              ]
+            },
+            {
+              "paragraphs": [
+                "L’appel avertit que la poursuite de ces pratiques menace un patrimoine naturel préservé par les habitants et demande d’agir avant que les montagnes ne deviennent des « rochers silencieux et sans vie »."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Source : appel attribué à la page Facebook de l’association des chasseurs de la commune d’El Ghicha ; texte transmis à Sayd."
+              ]
+            }
+          ],
+          "sources": [],
+          "photo_credit": "Image : affiche de sensibilisation accompagnant l’appel ; elle ne documente pas un acte de chasse précis."
+        }
+      },
+      "distribution": {
+        "placement": "latest",
+        "ticker": true
+      }
+    }
+  ]
+}
