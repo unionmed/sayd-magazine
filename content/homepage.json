@@ -2,20 +2,20 @@
   "memory_after_door": "science",
   "featured": [
     "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
+    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
     "رادار-صيد-العربي-نوفمبر-2026",
     "لبنان-رسوم-رخص-الصيد-والطابع-2026",
-    "العين-الصيد-والفروسية-2026",
-    "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور"
+    "العين-الصيد-والفروسية-2026"
   ],
   "latest": [
     "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
+    "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
     "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
     "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
     "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
     "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
-    "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
-    "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026"
+    "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026"
   ],
   "omit_from_home": [
     "صيد-تعود-بحلة-جديدة-ورؤية-اوسع",
@@ -664,20 +664,20 @@
   "ia_slots": {
     "main": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
     "important": [
+      "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
       "رادار-صيد-العربي-نوفمبر-2026",
       "لبنان-رسوم-رخص-الصيد-والطابع-2026",
-      "العين-الصيد-والفروسية-2026",
-      "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور"
+      "العين-الصيد-والفروسية-2026"
     ],
     "latest": [
       "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
+      "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
       "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
       "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
       "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
       "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
       "الكورة-توقيف-مخالفين-الصيد-الليلي-2026",
-      "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026",
-      "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026"
+      "سوريا-الرقابة-الصيد-الجائر-هجرة-الطيور-2026"
     ]
   },
   "ia_door_sections": [
@@ -717,8 +717,8 @@
       "slugs": [
         "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026",
         "أبوظبي-الجولة-الثالثة-للإبحار-الشراعي-8-نوفمبر-2026",
-        "٢٩٦-نوعا-من-الطيور-في-محمية-الملك-سلمان",
-        "عمان-تنظم-زيارة-المحميات-والتخييم"
+        "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
+        "٢٩٦-نوعا-من-الطيور-في-محمية-الملك-سلمان"
       ]
     },
     {
@@ -1056,7 +1056,8 @@
     "الحيوانات-الكهربائية-الطبيعة-تولد-الطاقة": "science",
     "رادار-صيد-العربي-نوفمبر-2026": "hunting",
     "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة": "hunting",
-    "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر": "hunting"
+    "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر": "hunting",
+    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026": "hunting"
   },
   "demotion": "Approved trafficking main lead. Former main retained beneath main alongside Riyadh, Adonis and European warning, ordered by original publication date; displaced Malwah moved into eight Updates.",
   "approved_home_repeats": [],
@@ -1075,6 +1076,7 @@
     "tv_selections": 3
   },
   "ticker_slugs": [
+    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
     "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
     "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
     "رادار-صيد-العربي-نوفمبر-2026",
@@ -1083,8 +1085,7 @@
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
     "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026",
-    "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
-    "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026"
+    "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026"
   ],
   "card_image_overrides": {
     "الصمت-الذي-يتكلمه-الخيل": {
@@ -3321,11 +3322,28 @@
         "en": "Awareness poster calling for an end to poaching in the El Ghicha mountains on International Mountain Day, 11 December.",
         "fr": "Affiche appelant à mettre fin au braconnage dans les montagnes d’El Ghicha pour la Journée internationale de la montagne, le 11 décembre."
       }
+    },
+    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026": {
+      "image": "media/publications/egypt-bird-protection-community-dialogue-20261211/community-dialogue.jpg",
+      "position": "50% 50%",
+      "alt": {
+        "ar": "منال عوض تترأس اجتماعًا بحضور مشاركين حول طاولة بمقر الوزارة.",
+        "en": "Manal Awad chairs a meeting with participants seated around a table at the ministry.",
+        "fr": "Manal Awad préside une réunion avec des participants autour d’une table au ministère."
+      }
     }
   },
   "tv_channel_config": "content/tv-channel.json",
   "video_cards": {},
   "ticker_entries": [
+    {
+      "slug": "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
+      "titles": {
+        "ar": "مصر: حوار مجتمعي برئاسة منال عوض لحماية الطيور وتنظيم الصيد ومكافحة الصيد الجائر.",
+        "en": "Egypt: Manal Awad leads a community dialogue on bird protection, hunting regulation and combating poaching.",
+        "fr": "Égypte : Manal Awad réunit la société civile sur la protection des oiseaux, l’encadrement de la chasse et la lutte contre le braconnage."
+      }
+    },
     {
       "slug": "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
       "titles": {
@@ -3396,14 +3414,6 @@
         "ar": "وفد «مكشاب» يبحث مع نبيه بري رفع غرامات مخالفات الصيد لتعزيز مكافحة الصيد الجائر.",
         "en": "MECSHAP delegation discusses higher hunting fines with Nabih Berri to strengthen action against poaching.",
         "fr": "Une délégation de MECSHAP évoque avec Nabih Berri le relèvement des amendes pour renforcer la lutte contre le braconnage."
-      }
-    },
-    {
-      "slug": "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
-      "titles": {
-        "ar": "المسيلحة: إنقاذ ضبع عالق في فخ للخنازير البرية وإعادته إلى الطبيعة.",
-        "en": "Mseilha: hyena rescued from a wild-boar trap and returned to the wild.",
-        "fr": "Mseilha : une hyène sauvée d’un piège à sangliers et remise en liberté."
       }
     }
   ],
