@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
+      "titles": {
+        "ar": "الجزائر: نداء من أبناء الغيشة لحماية الحياة البرية من الصيد الجائر.",
+        "en": "Algeria: El Ghicha residents appeal for wildlife protection against poaching.",
+        "fr": "Algérie : des habitants d’El Ghicha appellent à protéger la faune contre le braconnage."
+      },
+      "title": "الجزائر: نداء من أبناء الغيشة لحماية الحياة البرية من الصيد الجائر."
+    },
+    {
       "slug": "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
       "titles": {
         "ar": "أكسل هيرشفيلد لـ«صيد»: فككنا شباك صيد في لبنان أكثر مما جمعنا في إيطاليا وقبرص على مدى عامين",
@@ -81,15 +90,6 @@
         "fr": "Mseilha : une hyène sauvée d’un piège à sangliers et remise en liberté."
       },
       "title": "المسيلحة: إنقاذ ضبع عالق في فخ للخنازير البرية وإعادته إلى الطبيعة."
-    },
-    {
-      "slug": "حبالين-جبيل-إزالة-350-متر-شباك-الصيد-2026",
-      "titles": {
-        "ar": "جبيل: إزالة 350 مترًا مربعًا من شباك الصيد غير القانونية في حبالين.",
-        "en": "Jbeil: 350 square metres of illegal hunting nets removed in Hbaline.",
-        "fr": "Jbeil : retrait de 350 mètres carrés de filets de chasse illégaux à Hbaline."
-      },
-      "title": "جبيل: إزالة 350 مترًا مربعًا من شباك الصيد غير القانونية في حبالين."
     }
   ]
 }
