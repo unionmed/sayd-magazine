@@ -715,10 +715,10 @@
     {
       "door": "wildlife",
       "slugs": [
+        "الأرض-لبنان-حماية-قمم-الجبال-2026",
         "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026",
         "أبوظبي-الجولة-الثالثة-للإبحار-الشراعي-8-نوفمبر-2026",
-        "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026",
-        "٢٩٦-نوعا-من-الطيور-في-محمية-الملك-سلمان"
+        "فرنسا-ترفع-خطر-إنفلونزا-الطيور-2026"
       ]
     },
     {
@@ -1057,7 +1057,8 @@
     "رادار-صيد-العربي-نوفمبر-2026": "hunting",
     "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة": "hunting",
     "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر": "hunting",
-    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026": "hunting"
+    "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026": "hunting",
+    "الأرض-لبنان-حماية-قمم-الجبال-2026": "wildlife"
   },
   "demotion": "Approved trafficking main lead. Former main retained beneath main alongside Riyadh, Adonis and European warning, ordered by original publication date; displaced Malwah moved into eight Updates.",
   "approved_home_repeats": [],
@@ -1076,6 +1077,7 @@
     "tv_selections": 3
   },
   "ticker_slugs": [
+    "الأرض-لبنان-حماية-قمم-الجبال-2026",
     "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
     "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
     "أكسل-هيرشفيلد-شباك-الصيد-لبنان-مقابلة",
@@ -1084,8 +1086,7 @@
     "العين-الصيد-والفروسية-2026",
     "منصة-متوسطية-رصد-الصيد-غير-القانوني-للطيور",
     "باتسيورا-لاميا-قرية-الإمارات-القدرة-اليونان-2026",
-    "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026",
-    "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026"
+    "ليبيا-غزلان-بني-وليد-دفعة-خامسة-2026"
   ],
   "card_image_overrides": {
     "الصمت-الذي-يتكلمه-الخيل": {
@@ -3331,11 +3332,28 @@
         "en": "Manal Awad chairs a meeting with participants seated around a table at the ministry.",
         "fr": "Manal Awad préside une réunion avec des participants autour d’une table au ministère."
       }
+    },
+    "الأرض-لبنان-حماية-قمم-الجبال-2026": {
+      "image": "media/publications/terre-liban-mountain-summits-appeal-20261211/mountain-summits.webp",
+      "position": "50% 50%",
+      "alt": {
+        "ar": "ملصق مصوّر لقمم مكسوّة بالثلج يحمل عبارة «قمم جبال لبنان هويتنا ومصدر مياهنا» بمناسبة اليوم العالمي للجبال.",
+        "en": "A poster showing snow-covered summits, with the Arabic message “Lebanon’s mountain summits: our identity and source of water” for International Mountain Day.",
+        "fr": "Une affiche montrant des sommets enneigés et le message en arabe « Les sommets du Liban : notre identité et notre source d’eau », pour la Journée internationale de la montagne."
+      }
     }
   },
   "tv_channel_config": "content/tv-channel.json",
   "video_cards": {},
   "ticker_entries": [
+    {
+      "slug": "الأرض-لبنان-حماية-قمم-الجبال-2026",
+      "titles": {
+        "ar": "جمعية الأرض لبنان تجدّد الدعوة لإقرار قانون حماية قمم الجبال في اليوم العالمي للجبال.",
+        "en": "TERRE Liban renews its call for adoption of a mountain summit protection law on International Mountain Day.",
+        "fr": "TERRE Liban renouvelle son appel à l’adoption d’une loi protégeant les sommets pour la Journée internationale de la montagne."
+      }
+    },
     {
       "slug": "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
       "titles": {
@@ -3406,14 +3424,6 @@
         "ar": "ليبيا: إطلاق دفعة خامسة تضم 20 غزالًا في أودية بني وليد لدعم عودتها إلى البرية.",
         "en": "Libya: a fifth batch of 20 gazelles is released in Bani Walid’s valleys to support their return to the wild.",
         "fr": "Libye : un cinquième groupe de 20 gazelles relâché dans les vallées de Bani Walid pour soutenir leur retour dans la nature."
-      }
-    },
-    {
-      "slug": "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
-      "titles": {
-        "ar": "وفد «مكشاب» يبحث مع نبيه بري رفع غرامات مخالفات الصيد لتعزيز مكافحة الصيد الجائر.",
-        "en": "MECSHAP delegation discusses higher hunting fines with Nabih Berri to strengthen action against poaching.",
-        "fr": "Une délégation de MECSHAP évoque avec Nabih Berri le relèvement des amendes pour renforcer la lutte contre le braconnage."
       }
     }
   ],
