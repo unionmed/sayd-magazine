@@ -1,0 +1,199 @@
+{
+  "schema": "sayd-publication-v1",
+  "id": "terre-liban-mountain-summits-appeal-20261211",
+  "expected_base": "72275746508f262b3b4572a80115b3e5fd0be5b3",
+  "approval_reference": "private:nayef-terre-liban-mountain-appeal-20261211; explicit request to publish the supplied statement with attached image in Land & Sea and news ticker. No lead, side, Updates or social posting requested.",
+  "bank_search_reference": "Owner supplied and selected attachment 1000584301.jpg; no alternative image needed. Original is a WebP despite attachment filename and is preserved byte-for-byte with a .webp site suffix. Current statement supplied by owner; no claim of independently locating its exact 2026 original post. Registration date 26 March 2024 corroborated in the National Human Rights Commission article https://nhrclb.org/archives/10721. Earlier TERRE Liban appeal dated 11 December 2024 at https://newsite.terreliban.org/en/lord-make-me-an-instrument-of-your-peace/ is background only, not the source of a verified fresh 2026 post. Ninth-place ranking remains explicitly attributed to the association and is not independently certified.",
+  "photos": [
+    {
+      "id": "mountain-summits",
+      "path": "docs/media/publications/terre-liban-mountain-summits-appeal-20261211/mountain-summits.webp",
+      "sha256": "3be00f60aaf7a254d1167193d4db71c1f5e1a63c87d220b4e9f69c8cb8df4e63",
+      "source_sha256": "3be00f60aaf7a254d1167193d4db71c1f5e1a63c87d220b4e9f69c8cb8df4e63",
+      "source_reference": "Exact owner-supplied image 1000584301.jpg accompanying the TERRE Liban statement and selected for this publication. Original bytes retained; no exact summit identity, photographer, capture date or photographic authenticity independently verified. Existing logo and overlaid text preserved.",
+      "alt": {
+        "ar": "ملصق مصوّر لقمم مكسوّة بالثلج يحمل عبارة «قمم جبال لبنان هويتنا ومصدر مياهنا» بمناسبة اليوم العالمي للجبال.",
+        "en": "A poster showing snow-covered summits, with the Arabic message “Lebanon’s mountain summits: our identity and source of water” for International Mountain Day.",
+        "fr": "Une affiche montrant des sommets enneigés et le message en arabe « Les sommets du Liban : notre identité et notre source d’eau », pour la Journée internationale de la montagne."
+      },
+      "caption": {
+        "ar": "",
+        "en": "",
+        "fr": ""
+      },
+      "rights": {
+        "status": "user_selected_source_unresolved",
+        "statement": "Owner supplied and explicitly selected this exact awareness image for this publication. External rights and authenticity are not independently verified. No open licence, ownership or unrestricted future reuse is asserted.",
+        "evidence_reference": "private:nayef-terre-liban-image-selection-20261211-1000584301",
+        "user_supplied": true,
+        "external_rights_verified": false,
+        "authenticity_verified": false,
+        "editorial_authorization_reference": "private:nayef-terre-liban-image-selection-20261211-1000584301"
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slugs": {
+        "ar": "الأرض-لبنان-حماية-قمم-الجبال-2026",
+        "en": "terre-liban-mountain-summits-protection-law-2026",
+        "fr": "terre-liban-loi-protection-sommets-montagnes-2026"
+      },
+      "published": "2026-12-11",
+      "author": {
+        "ar": "صيد",
+        "en": "Sayd",
+        "fr": "Sayd"
+      },
+      "primary_door": "wildlife",
+      "archives": [
+        "wildlife"
+      ],
+      "kind": "article",
+      "photos": [
+        "mountain-summits"
+      ],
+      "translations": {
+        "ar": {
+          "title": "جمعية الأرض تجدّد الدعوة لإقرار قانون حماية قمم لبنان في اليوم العالمي للجبال",
+          "subtitle": "الجمعية تحذّر من الأخطار التي تهدّد القمم وغطاءها الثلجي، وتشدّد على دورها في تغذية المياه الجوفية والينابيع والأنهار.",
+          "meta_description": "الجمعية تحذّر من الأخطار التي تهدّد القمم وغطاءها الثلجي، وتشدّد على دورها في تغذية المياه الجوفية والينابيع والأنهار.",
+          "ticker_title": "جمعية الأرض لبنان تجدّد الدعوة لإقرار قانون حماية قمم الجبال في اليوم العالمي للجبال.",
+          "sections": [
+            {
+              "paragraphs": [
+                "جدّدت جمعية الأرض لبنان، بمناسبة اليوم العالمي للجبال في 11 كانون الأول، دعوتها إلى إقرار اقتراح قانون «حماية قمم جبال لبنان» الذي أعدّته، والمقدّم إلى المجلس النيابي بتاريخ 26 آذار 2024، مؤكدة الأهمية البيئية والمائية والاقتصادية والوطنية لهذه القمم."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وشدّدت الجمعية على أن الجبال تشكّل جزءًا أساسيًا من الهوية الوطنية والتراث الطبيعي والثقافي للبنان، وتربط اللبنانيين بها علاقة وجدانية عميقة. وأشارت في بيانها إلى أن لبنان يحتل المرتبة التاسعة عالميًا بين الدول الأكثر جبلية."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وأوضحت أن قمم جبال لبنان تؤدي دورًا أساسيًا في تأمين الموارد المائية، إذ تشكّل الثلوج المتراكمة على المرتفعات خزانًا طبيعيًا يغذّي المياه الجوفية والينابيع والأنهار."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وحذّرت الجمعية من تهديدات متزايدة تطاول القمم وغطاءها الثلجي، من تداعيات التغيّر المناخي إلى التوسّع العمراني العشوائي وشقّ الطرقات غير المدروس، والأنشطة السياحية غير المنظّمة والملوّثة، ورمي النفايات وتدمير الغطاء النباتي، فضلًا عن انتشار المقالع والكسّارات والمرامل."
+              ]
+            },
+            {
+              "paragraphs": [
+                "وجدّدت مطالبتها بإقرار الاقتراح، انطلاقًا من ضرورة حماية هذا الإرث الطبيعي وصون الدور الذي تؤديه القمم في حياة لبنان وموارده المائية."
+              ]
+            },
+            {
+              "paragraphs": [
+                "المصدر: بيان جمعية الأرض لبنان."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "مرجع لتاريخ تسجيل اقتراح القانون: الهيئة الوطنية لحقوق الإنسان",
+              "url": "https://nhrclb.org/archives/10721"
+            }
+          ],
+          "photo_credit": "الصورة التوعوية المرفقة بالبيان."
+        },
+        "en": {
+          "title": "TERRE Liban renews call for mountain summit protection law on International Mountain Day",
+          "subtitle": "The association warns of threats to mountain summits and their snow cover, highlighting their role in feeding groundwater, springs and rivers.",
+          "meta_description": "The association warns of threats to mountain summits and their snow cover, highlighting their role in feeding groundwater, springs and rivers.",
+          "ticker_title": "TERRE Liban renews its call for adoption of a mountain summit protection law on International Mountain Day.",
+          "sections": [
+            {
+              "paragraphs": [
+                "On International Mountain Day, 11 December, TERRE Liban renewed its call for the adoption of the proposed Law for the Protection of Lebanon’s Mountain Summits, which it drafted and which was submitted to Parliament on 26 March 2024. The association emphasised the summits’ environmental, water-related, economic and national importance."
+              ]
+            },
+            {
+              "paragraphs": [
+                "The association stressed that mountains are an essential part of Lebanon’s national identity and natural and cultural heritage, with a deep emotional connection to the Lebanese people. Its statement described Lebanon as the world’s ninth most mountainous country."
+              ]
+            },
+            {
+              "paragraphs": [
+                "It explained that Lebanon’s mountain summits play a vital role in securing water resources: snow accumulating at high elevations forms a natural reservoir that feeds groundwater, springs and rivers."
+              ]
+            },
+            {
+              "paragraphs": [
+                "TERRE Liban warned of growing threats to the summits and their snow cover, from climate change to unplanned urban expansion and poorly planned road construction, unregulated and polluting tourism, waste dumping and the destruction of vegetation, as well as the spread of quarries, rock-crushing operations and sand extraction sites."
+              ]
+            },
+            {
+              "paragraphs": [
+                "The association reiterated its demand for the proposal’s adoption to protect this natural heritage and safeguard the role the summits play in Lebanon’s life and water resources."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Source: statement by TERRE Liban."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Reference for the proposal’s registration date: National Human Rights Commission",
+              "url": "https://nhrclb.org/archives/10721"
+            }
+          ],
+          "photo_credit": "Awareness image accompanying the statement."
+        },
+        "fr": {
+          "title": "TERRE Liban renouvelle son appel à une loi protégeant les sommets du Liban pour la Journée internationale de la montagne",
+          "subtitle": "L’association alerte sur les menaces visant les sommets et leur couverture neigeuse, essentiels à l’alimentation des nappes, des sources et des rivières.",
+          "meta_description": "L’association alerte sur les menaces visant les sommets et leur couverture neigeuse, essentiels à l’alimentation des nappes, des sources et des rivières.",
+          "ticker_title": "TERRE Liban renouvelle son appel à l’adoption d’une loi protégeant les sommets pour la Journée internationale de la montagne.",
+          "sections": [
+            {
+              "paragraphs": [
+                "À l’occasion de la Journée internationale de la montagne, le 11 décembre, l’association TERRE Liban a renouvelé son appel à l’adoption de la proposition de loi sur la protection des sommets des montagnes du Liban, qu’elle a élaborée et qui a été déposée au Parlement le 26 mars 2024. Elle souligne l’importance environnementale, hydrique, économique et nationale de ces sommets."
+              ]
+            },
+            {
+              "paragraphs": [
+                "L’association rappelle que les montagnes constituent une part essentielle de l’identité nationale et du patrimoine naturel et culturel du Liban, auquel les Libanais sont profondément attachés. Dans son communiqué, elle présente le Liban comme le neuvième pays le plus montagneux au monde."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Elle explique que les sommets des montagnes du Liban jouent un rôle essentiel dans l’approvisionnement en eau : la neige accumulée en altitude forme un réservoir naturel qui alimente les eaux souterraines, les sources et les rivières."
+              ]
+            },
+            {
+              "paragraphs": [
+                "TERRE Liban met en garde contre les menaces croissantes qui pèsent sur les sommets et leur couverture neigeuse : effets du changement climatique, urbanisation anarchique, ouverture de routes mal planifiées, tourisme non encadré et polluant, dépôts de déchets et destruction du couvert végétal, auxquels s’ajoute la multiplication des carrières, des installations de concassage et des sites d’extraction de sable."
+              ]
+            },
+            {
+              "paragraphs": [
+                "L’association renouvelle sa demande d’adoption de la proposition afin de préserver ce patrimoine naturel et le rôle des sommets dans la vie du Liban et ses ressources en eau."
+              ]
+            },
+            {
+              "paragraphs": [
+                "Source : communiqué de TERRE Liban."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Référence pour la date de dépôt : Commission nationale des droits de l’homme",
+              "url": "https://nhrclb.org/archives/10721"
+            }
+          ],
+          "photo_credit": "Visuel de sensibilisation accompagnant le communiqué."
+        }
+      },
+      "distribution": {
+        "placement": "door",
+        "ticker": true
+      }
+    }
+  ]
+}
