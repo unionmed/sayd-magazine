@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
+      "titles": {
+        "ar": "مصر: حوار مجتمعي برئاسة منال عوض لحماية الطيور وتنظيم الصيد ومكافحة الصيد الجائر.",
+        "en": "Egypt: Manal Awad leads a community dialogue on bird protection, hunting regulation and combating poaching.",
+        "fr": "Égypte : Manal Awad réunit la société civile sur la protection des oiseaux, l’encadrement de la chasse et la lutte contre le braconnage."
+      },
+      "title": "مصر: حوار مجتمعي برئاسة منال عوض لحماية الطيور وتنظيم الصيد ومكافحة الصيد الجائر."
+    },
+    {
       "slug": "الجزائر-الغيشة-نداء-ضد-الصيد-الجائر",
       "titles": {
         "ar": "الجزائر: نداء من أبناء الغيشة لحماية الحياة البرية من الصيد الجائر.",
@@ -81,15 +90,6 @@
         "fr": "Une délégation de MECSHAP évoque avec Nabih Berri le relèvement des amendes pour renforcer la lutte contre le braconnage."
       },
       "title": "وفد «مكشاب» يبحث مع نبيه بري رفع غرامات مخالفات الصيد لتعزيز مكافحة الصيد الجائر."
-    },
-    {
-      "slug": "المسيلحة-إنقاذ-ضبع-عالق-في-فخ-2026",
-      "titles": {
-        "ar": "المسيلحة: إنقاذ ضبع عالق في فخ للخنازير البرية وإعادته إلى الطبيعة.",
-        "en": "Mseilha: hyena rescued from a wild-boar trap and returned to the wild.",
-        "fr": "Mseilha : une hyène sauvée d’un piège à sangliers et remise en liberté."
-      },
-      "title": "المسيلحة: إنقاذ ضبع عالق في فخ للخنازير البرية وإعادته إلى الطبيعة."
     }
   ]
 }
