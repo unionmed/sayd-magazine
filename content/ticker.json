@@ -2,6 +2,15 @@
   "label": "من كل وادي خبر",
   "items": [
     {
+      "slug": "الأرض-لبنان-حماية-قمم-الجبال-2026",
+      "titles": {
+        "ar": "جمعية الأرض لبنان تجدّد الدعوة لإقرار قانون حماية قمم الجبال في اليوم العالمي للجبال.",
+        "en": "TERRE Liban renews its call for adoption of a mountain summit protection law on International Mountain Day.",
+        "fr": "TERRE Liban renouvelle son appel à l’adoption d’une loi protégeant les sommets pour la Journée internationale de la montagne."
+      },
+      "title": "جمعية الأرض لبنان تجدّد الدعوة لإقرار قانون حماية قمم الجبال في اليوم العالمي للجبال."
+    },
+    {
       "slug": "مصر-حوار-مجتمعي-حماية-الطيور-تنظيم-الصيد-2026",
       "titles": {
         "ar": "مصر: حوار مجتمعي برئاسة منال عوض لحماية الطيور وتنظيم الصيد ومكافحة الصيد الجائر.",
@@ -81,15 +90,6 @@
         "fr": "Libye : un cinquième groupe de 20 gazelles relâché dans les vallées de Bani Walid pour soutenir leur retour dans la nature."
       },
       "title": "ليبيا: إطلاق دفعة خامسة تضم 20 غزالًا في أودية بني وليد لدعم عودتها إلى البرية."
-    },
-    {
-      "slug": "وفد-مكشاب-بري-رفع-غرامات-الصيد-2026",
-      "titles": {
-        "ar": "وفد «مكشاب» يبحث مع نبيه بري رفع غرامات مخالفات الصيد لتعزيز مكافحة الصيد الجائر.",
-        "en": "MECSHAP delegation discusses higher hunting fines with Nabih Berri to strengthen action against poaching.",
-        "fr": "Une délégation de MECSHAP évoque avec Nabih Berri le relèvement des amendes pour renforcer la lutte contre le braconnage."
-      },
-      "title": "وفد «مكشاب» يبحث مع نبيه بري رفع غرامات مخالفات الصيد لتعزيز مكافحة الصيد الجائر."
     }
   ]
 }
